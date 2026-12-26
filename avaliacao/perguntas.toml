@@ -1,0 +1,323 @@
+# Perguntas usadas para medir a busca e, depois, as respostas.
+#
+# Foram escritas a partir da leitura dos artigos, com as palavras de quem reclama, e
+# registradas no repositório antes de a busca existir. Não mude uma pergunta porque a busca
+# errou: só mude se a pergunta ou o artigo esperado estiverem errados.
+#
+# artigos: "documento:artigo". Quando há mais de um, qualquer um deles basta para responder.
+# Uma lista vazia quer dizer que os documentos não respondem, e o motivo está em "fora".
+
+[[pergunta]]
+id = 1
+texto = "Comprei um tênis pela internet e me arrependi. Quantos dias eu tenho pra devolver?"
+artigos = ["cdc:49"]
+
+[[pergunta]]
+id = 2
+texto = "Se eu desistir de uma compra online, a loja tem que avisar o cartão pra não vir na fatura?"
+artigos = ["comercio-eletronico:5"]
+
+[[pergunta]]
+id = 3
+texto = "Minha geladeira nova está há mais de 30 dias na assistência. Posso pedir o dinheiro de volta?"
+artigos = ["cdc:18"]
+
+[[pergunta]]
+id = 4
+texto = "Quanto tempo eu tenho pra reclamar de defeito numa televisão?"
+artigos = ["cdc:26"]
+
+[[pergunta]]
+id = 5
+texto = "O defeito só apareceu meses depois da compra. O prazo pra reclamar conta a partir de quando?"
+artigos = ["cdc:26"]
+
+[[pergunta]]
+id = 6
+texto = "O celular explodiu e me queimou. O fabricante tem que pagar mesmo se não teve culpa?"
+artigos = ["cdc:12"]
+
+[[pergunta]]
+id = 7
+texto = "Quantos anos eu tenho pra pedir indenização por um acidente causado por um produto?"
+artigos = ["cdc:27"]
+
+[[pergunta]]
+id = 8
+texto = "O pacote de arroz diz 5 quilos, mas veio com menos. O que eu posso exigir?"
+artigos = ["cdc:19"]
+
+[[pergunta]]
+id = 9
+texto = "A pintura que contratei ficou péssima. Posso exigir que refaçam sem pagar de novo?"
+artigos = ["cdc:20"]
+
+[[pergunta]]
+id = 10
+texto = "A oficina pode colocar peça usada no meu carro sem me avisar?"
+artigos = ["cdc:21", "cdc:70"]
+
+[[pergunta]]
+id = 11
+texto = "Por quanto tempo vale o orçamento de um conserto?"
+artigos = ["cdc:40"]
+
+[[pergunta]]
+id = 12
+texto = "A oficina pode fazer o serviço sem me passar orçamento e sem eu autorizar?"
+artigos = ["cdc:39", "cdc:40"]
+
+[[pergunta]]
+id = 13
+texto = "O banco só libera o empréstimo se eu contratar um seguro junto. Isso pode?"
+artigos = ["cdc:39"]
+
+[[pergunta]]
+id = 14
+texto = "Chegou em casa um cartão de crédito que eu não pedi. Sou obrigado a pagar alguma coisa?"
+artigos = ["cdc:39"]
+
+[[pergunta]]
+id = 15
+texto = "A loja anunciou um preço e na hora não quis vender por aquele valor. O que eu posso fazer?"
+artigos = ["cdc:35"]
+
+[[pergunta]]
+id = 16
+texto = "O que a empresa promete na propaganda vale como parte do contrato?"
+artigos = ["cdc:30"]
+
+[[pergunta]]
+id = 17
+texto = "Propaganda que esconde uma informação importante é enganosa?"
+artigos = ["cdc:37"]
+
+[[pergunta]]
+id = 18
+texto = "Quem tem que provar que a propaganda é verdadeira, eu ou a empresa?"
+artigos = ["cdc:38"]
+
+[[pergunta]]
+id = 19
+texto = "Paguei uma cobrança que não devia. Tenho direito de receber em dobro?"
+artigos = ["cdc:42"]
+
+[[pergunta]]
+id = 20
+texto = "A empresa de cobrança fica me ameaçando e ligando no meu trabalho. Isso é permitido?"
+artigos = ["cdc:42", "cdc:71"]
+
+[[pergunta]]
+id = 21
+texto = "Depois de quantos anos uma dívida tem que sair do cadastro de inadimplentes?"
+artigos = ["cdc:43"]
+
+[[pergunta]]
+id = 22
+texto = "Colocaram meu nome no SPC sem me avisar. Eles tinham que me comunicar?"
+artigos = ["cdc:43"]
+
+[[pergunta]]
+id = 23
+texto = "A garantia que a loja dá substitui a garantia da lei?"
+artigos = ["cdc:50"]
+
+[[pergunta]]
+id = 24
+texto = "O contrato pode dizer que a loja não se responsabiliza por defeito?"
+artigos = ["cdc:24", "cdc:25", "cdc:51"]
+
+[[pergunta]]
+id = 25
+texto = "A empresa pode aumentar o preço do contrato por conta própria?"
+artigos = ["cdc:51"]
+
+[[pergunta]]
+id = 26
+texto = "Qual é a multa máxima por atrasar uma parcela?"
+artigos = ["cdc:52"]
+
+[[pergunta]]
+id = 27
+texto = "Parei de pagar o carro financiado e ele foi tomado. Perco tudo que já paguei?"
+artigos = ["cdc:53"]
+
+[[pergunta]]
+id = 28
+texto = "Existe tamanho mínimo de letra pra contrato de adesão?"
+artigos = ["cdc:54"]
+
+[[pergunta]]
+id = 29
+texto = "Uma cláusula do contrato dá pra entender de dois jeitos. Qual interpretação vale?"
+artigos = ["cdc:47"]
+
+[[pergunta]]
+id = 30
+texto = "Estou devendo mais do que consigo pagar. Dá pra reunir todos os credores e fazer um plano de pagamento?"
+artigos = ["cdc:104-A", "cdc:104-C"]
+
+[[pergunta]]
+id = 31
+texto = "O banco pode anunciar empréstimo dizendo que não consulta o SPC?"
+artigos = ["cdc:54-C"]
+
+[[pergunta]]
+id = 32
+texto = "Contestei uma compra que não fiz no cartão. Posso pagar a fatura sem esse valor?"
+artigos = ["cdc:54-G"]
+
+[[pergunta]]
+id = 33
+texto = "Posso processar a empresa na cidade onde eu moro?"
+artigos = ["cdc:101"]
+
+[[pergunta]]
+id = 34
+texto = "Não dá pra saber quem fabricou o produto que me machucou. A loja responde?"
+artigos = ["cdc:13"]
+
+[[pergunta]]
+id = 35
+texto = "Pararam de fabricar meu fogão. Ainda são obrigados a ter peça de reposição?"
+artigos = ["cdc:32"]
+
+[[pergunta]]
+id = 36
+texto = "A companhia de água vive interrompendo o fornecimento. Ela é obrigada a manter o serviço?"
+artigos = ["cdc:22"]
+
+[[pergunta]]
+id = 37
+texto = "O site da loja é obrigado a mostrar CNPJ e endereço?"
+artigos = ["comercio-eletronico:2"]
+
+[[pergunta]]
+id = 38
+texto = "Em que horário eu consigo falar com uma pessoa no telefone do SAC?"
+artigos = ["sac:14"]
+
+[[pergunta]]
+id = 39
+texto = "A ligação com o SAC caiu no meio. A empresa tem que me ligar de volta?"
+artigos = ["sac:14", "sac:16"]
+
+[[pergunta]]
+id = 40
+texto = "Qual é o prazo pro SAC responder minha reclamação?"
+artigos = ["sac:21"]
+
+[[pergunta]]
+id = 41
+texto = "Por quanto tempo a empresa guarda a gravação da minha ligação pro SAC?"
+artigos = ["sac:19"]
+
+[[pergunta]]
+id = 42
+texto = "O SAC pode cobrar pela ligação?"
+artigos = ["sac:8"]
+
+[[pergunta]]
+id = 43
+texto = "Contratei pelo aplicativo. A empresa pode me obrigar a cancelar só por telefone?"
+artigos = ["sac:20"]
+
+[[pergunta]]
+id = 44
+texto = "O SAC pode ficar tocando propaganda enquanto eu espero?"
+artigos = ["sac:6"]
+
+[[pergunta]]
+id = 45
+texto = "Qual é o tempo máximo de espera pra falar com um atendente no telefone?"
+artigos = ["sac:15"]
+
+[[pergunta]]
+id = 46
+texto = "Quantos dias a operadora tem pra concluir a portabilidade do meu número?"
+artigos = []
+fora = "regra da Anatel"
+
+[[pergunta]]
+id = 47
+texto = "Meu voo atrasou quatro horas. A companhia aérea tem que me dar hotel?"
+artigos = []
+fora = "regra da Anac"
+
+[[pergunta]]
+id = 48
+texto = "Quantos quilos posso levar na bagagem de mão do avião?"
+artigos = []
+fora = "regra da Anac"
+
+[[pergunta]]
+id = 49
+texto = "Qual é a carência máxima do plano de saúde pra parto?"
+artigos = []
+fora = "Lei dos Planos de Saúde"
+
+[[pergunta]]
+id = 50
+texto = "Até que valor eu posso entrar no juizado especial sem advogado?"
+artigos = []
+fora = "Lei dos Juizados Especiais"
+
+[[pergunta]]
+id = 51
+texto = "Caí no golpe do Pix. Em quantos dias o banco analisa o pedido de devolução?"
+artigos = []
+fora = "regra do Banco Central"
+
+[[pergunta]]
+id = 52
+texto = "Qual é o teto de juros do rotativo do cartão de crédito?"
+artigos = []
+fora = "lei e regra do sistema financeiro"
+
+[[pergunta]]
+id = 53
+texto = "Quanto eu pago de imposto numa compra de site do exterior?"
+artigos = []
+fora = "regra tributária"
+
+[[pergunta]]
+id = 54
+texto = "Estudante paga meia-entrada no cinema?"
+artigos = []
+fora = "Lei da Meia-Entrada"
+
+[[pergunta]]
+id = 55
+texto = "Qual é o telefone do Procon da minha cidade?"
+artigos = []
+fora = "informação que não está em lei"
+
+[[pergunta]]
+id = 56
+texto = "Qual é o passo a passo pra registrar queixa no consumidor.gov.br?"
+artigos = []
+fora = "informação que não está nos documentos"
+
+[[pergunta]]
+id = 57
+texto = "Por quantos anos preciso guardar conta de luz paga?"
+artigos = []
+fora = "não está nos documentos"
+
+[[pergunta]]
+id = 58
+texto = "Com quantos dias de antecedência tenho que avisar o dono pra sair do apartamento alugado?"
+artigos = []
+fora = "Lei do Inquilinato"
+
+[[pergunta]]
+id = 59
+texto = "Fui demitido sem justa causa. Qual é a multa sobre o FGTS?"
+artigos = []
+fora = "direito do trabalho"
+
+[[pergunta]]
+id = 60
+texto = "Quantos pontos na carteira dá avançar o sinal vermelho?"
+artigos = []
+fora = "Código de Trânsito"
