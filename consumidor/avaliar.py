@@ -1,0 +1,65 @@
+"""Mede a busca com as perguntas de avaliação: python -m consumidor.avaliar
+
+Só entram as perguntas que têm resposta nos documentos. As outras servem para medir se o
+assistente sabe dizer que não encontrou, e isso depende da etapa de resposta.
+"""
+
+from __future__ import annotations
+
+import tomllib
+from dataclasses import dataclass
+from pathlib import Path
+
+from .busca import BuscaBM25
+
+PERGUNTAS = Path(__file__).resolve().parent.parent / "avaliacao" / "perguntas.toml"
+MODOS = {"artigo": "BM25, artigo inteiro", "paragrafo": "BM25, por parágrafo"}
+
+
+@dataclass(frozen=True)
+class Medida:
+    pergunta: dict
+    achados: list[str]
+
+    @property
+    def posicao(self) -> int | None:
+        """Posição, a partir de 1, do primeiro artigo que responde à pergunta."""
+        for i, achado in enumerate(self.achados, start=1):
+            if achado in self.pergunta["artigos"]:
+                return i
+        return None
+
+
+def ler_perguntas(caminho: Path = PERGUNTAS) -> list[dict]:
+    return tomllib.loads(caminho.read_text("utf-8"))["pergunta"]
+
+
+def medir(busca, perguntas: list[dict], k: int = 5) -> list[Medida]:
+    return [
+        Medida(p, [r.id for r in busca.buscar(p["texto"], k)]) for p in perguntas if p["artigos"]
+    ]
+
+
+def acertos(medidas: list[Medida], ate: int) -> int:
+    return sum(m.posicao is not None and m.posicao <= ate for m in medidas)
+
+
+def main() -> None:
+    perguntas = ler_perguntas()
+    for modo, nome in MODOS.items():
+        medidas = medir(BuscaBM25.da_base(modo=modo), perguntas)
+        total = len(medidas)
+        print(f"\n{nome} ({total} perguntas)")
+        for ate in (1, 3, 5):
+            n = acertos(medidas, ate)
+            print(f"  artigo certo entre os {ate} primeiros: {n} ({n / total:.0%})")
+        print("  não achou:")
+        for m in medidas:
+            if m.posicao is None:
+                esperado = " ou ".join(m.pergunta["artigos"])
+                print(f"    {m.pergunta['id']:>2}. {m.pergunta['texto']}")
+                print(f"        esperado {esperado}; veio {', '.join(m.achados) or 'nada'}")
+
+
+if __name__ == "__main__":
+    main()
