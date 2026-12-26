@@ -18,6 +18,11 @@ NIVEIS = {"T": 0, "C": 1, "S": 2}
 PARAGRAFO = re.compile(r"^(§|Par[áa]grafo [úu]nico|[IVXLC]+(?:-[A-Z])?\s*[-–]\s|[a-z]\)\s)")
 ASSINATURA = re.compile(r"^Bras[íi]lia,\s*(?:em\s+)?\d{1,2}\b")
 # Em "obriga-" + "se" o hífen é da palavra; em "consu-" + "midor" é só quebra de linha.
+# Um parágrafo novo só começa depois de pontuação. Sem isso, "o limite previsto no" + "§ 1º."
+# viraria dois parágrafos.
+FIM_DE_PARAGRAFO = re.compile(r"([.;:)\"”]|[;,]\s*(e|ou))$")
+# Notas da Câmara no nome da divisão: "(Capítulo acrescido pela Lei nº 14.181, de 1º/7/2021)".
+NOTA = re.compile(r"\s*\([^()]*\b(?:acrescid|reda[çc][ãa]o)[^()]*\)", re.I)
 PRONOME = re.compile(r"^(se|lhes?|l[oa]s?|n[oa]s|me)\b")
 
 
@@ -43,7 +48,7 @@ class Artigo:
 
     @property
     def vetado(self) -> bool:
-        return re.fullmatch(r"\(?vetado\)?\.?", self.texto.strip(), re.I) is not None
+        return re.fullmatch(r"\(?vetado\b[^()]*\)?\.?", self.texto.strip(), re.I) is not None
 
 
 def separar_artigos(linhas: list[Linha]) -> list[Artigo]:
@@ -68,7 +73,7 @@ def separar_artigos(linhas: list[Linha]) -> list[Artigo]:
         if m and _e_o_proximo(artigos, int(m[1]), m[2] or ""):
             nivel_aberto = None
             numero = f"{m[1]}-{m[2]}" if m[2] else m[1]
-            divisao = " > ".join(divisoes[n] for n in sorted(divisoes))
+            divisao = NOTA.sub("", " > ".join(divisoes[n] for n in sorted(divisoes)))
             artigos.append(Artigo(numero, divisao, [Paragrafo(linha.pagina, m[3])]))
         elif nivel_aberto is not None:
             separador = " " if ":" in divisoes[nivel_aberto] else ": "
@@ -95,7 +100,7 @@ def _e_o_proximo(artigos: list[Artigo], numero: int, letra: str) -> bool:
 
 def _acrescentar(paragrafos: list[Paragrafo], linha: Linha) -> None:
     ultimo = paragrafos[-1]
-    if PARAGRAFO.match(linha.texto):
+    if PARAGRAFO.match(linha.texto) and FIM_DE_PARAGRAFO.search(ultimo.texto):
         paragrafos.append(Paragrafo(linha.pagina, linha.texto))
     elif re.search(r"[^\W\d_]-$", ultimo.texto) and linha.texto[0].islower():
         inicio = ultimo.texto if PRONOME.match(linha.texto) else ultimo.texto[:-1]

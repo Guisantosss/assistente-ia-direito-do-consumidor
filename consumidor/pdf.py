@@ -49,12 +49,10 @@ def _sem_numeros(texto: str) -> str:
 
 def _cabecalhos_e_rodapes(paginas: list[list[str]]) -> set[str]:
     """Linhas de borda que se repetem em pelo menos metade das páginas."""
-    if len(paginas) < 3:
-        return set()
     bordas = Counter(
         borda for p in paginas if p for borda in {_sem_numeros(p[0]), _sem_numeros(p[-1])}
     )
-    return {texto for texto, vezes in bordas.items() if vezes >= len(paginas) / 2}
+    return {texto for texto, vezes in bordas.items() if vezes >= max(2, len(paginas) / 2)}
 
 
 def proporcao_de_letras_soltas(linhas: list[Linha]) -> float:

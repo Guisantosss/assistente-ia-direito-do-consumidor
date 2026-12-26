@@ -52,7 +52,7 @@ def test_hifen_de_quebra_de_linha():
 
 
 def test_paragrafo_guarda_a_propria_pagina():
-    linhas = [Linha(1, "Art. 1º Um."), Linha(2, "continua"), Linha(2, "§ 1º Dois.")]
+    linhas = [Linha(1, "Art. 1º Um."), Linha(2, "continua."), Linha(2, "§ 1º Dois.")]
     artigo = separar_artigos(linhas)[0]
     assert artigo.pagina == 1
     assert [p.pagina for p in artigo.paragrafos] == [1, 2]
@@ -82,5 +82,15 @@ def test_para_na_assinatura_e_ignora_o_preambulo():
 
 
 def test_vetado():
-    artigos = separar("Art. 1º (Vetado).\nArt. 2º Vale. (Vetado).")
-    assert [a.vetado for a in artigos] == [True, False]
+    artigos = separar("Art. 1º (Vetado).\nArt. 1º-A (VETADO na Lei nº 13.425)\nArt. 2º Vale. (Vetado).")
+    assert [a.vetado for a in artigos] == [True, True, False]
+
+
+def test_referencia_a_paragrafo_no_comeco_da_linha():
+    artigo = separar("Art. 1º Vale o limite previsto no\n§ 1º.\n§ 1º Limite.")[0]
+    assert [p.texto for p in artigo.paragrafos] == ["Vale o limite previsto no § 1º.", "§ 1º Limite."]
+
+
+def test_nota_de_alteracao_sai_do_nome_da_divisao():
+    artigo = separar("CAPÍTULO I\nDO CRÉDITO\n(Capítulo acrescido pela Lei nº 14.181, de\n1º/7/2021)\nArt. 1º Um.")[0]
+    assert artigo.divisao == "Capítulo I: DO CRÉDITO"

@@ -1,22 +1,23 @@
 # Documentos que o assistente conhece. "ultimo_artigo" e "com_letra" servem de gabarito:
 # se a separação não encontrar exatamente esses artigos, o preparo para com erro.
-# Conferidos com o texto do Planalto em 26/12/2026.
+# Textos obtidos no portal da Câmara dos Deputados em 26/12/2026.
 
 [[documento]]
 id = "cdc"
+# O art. 57 traz a Medida Provisória 1.393/2026, que é temporária. Conferir se virou lei.
 titulo = "Código de Defesa do Consumidor"
 norma = "Lei 8.078/1990"
 arquivo = "cdc.pdf"
-fonte = "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+fonte = "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.pdf"
 ultimo_artigo = 119
-com_letra = ["42-A", "54-A", "54-B", "54-C", "54-D", "54-E", "54-F", "54-G", "104-A", "104-B", "104-C"]
+com_letra = ["11-A", "42-A", "54-A", "54-B", "54-C", "54-D", "54-E", "54-F", "54-G", "104-A", "104-B", "104-C"]
 
 [[documento]]
 id = "comercio-eletronico"
 titulo = "Decreto do Comércio Eletrônico"
 norma = "Decreto 7.962/2013"
 arquivo = "decreto-7962.pdf"
-fonte = "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm"
+fonte = "https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html"
 ultimo_artigo = 9
 com_letra = []
 
@@ -25,6 +26,6 @@ id = "sac"
 titulo = "Decreto do SAC"
 norma = "Decreto 13.135/2026"
 arquivo = "decreto-13135.pdf"
-fonte = "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13135.htm"
+fonte = "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13135-9-outubro-2026-800053-publicacaooriginal-181591-pe.html"
 ultimo_artigo = 25
 com_letra = []

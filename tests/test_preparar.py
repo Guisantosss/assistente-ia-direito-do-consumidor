@@ -80,3 +80,8 @@ def test_limpar_tira_so_as_bordas_repetidas():
 def test_letras_soltas_aceita_texto_normal():
     linhas = [Linha(1, "É direito do consumidor: a) o acesso à informação e à escolha; TÍTULO V, art. 1º, Lei n. 8")]
     assert proporcao_de_letras_soltas(linhas) == 0
+
+
+def test_limpar_tira_rodape_de_documento_com_duas_paginas():
+    paginas = [["um", "Texto da Câmara. Página 1"], ["dois", "Texto da Câmara. Página 2"]]
+    assert limpar(paginas) == [Linha(1, "um"), Linha(2, "dois")]
