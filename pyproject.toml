@@ -1,0 +1,9 @@
+[project]
+name = "consumidor-com-fonte"
+version = "0.1.0"
+description = "Responde dúvidas de direito do consumidor citando o artigo da lei."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
