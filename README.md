@@ -22,7 +22,7 @@ O artigo é a unidade de citação, então a base é organizada por artigo, e ca
 
 Os textos vêm do portal da Câmara dos Deputados, e os endereços estão em `data/documentos.toml`. O CDC é o PDF oficial, gerado em 16/11/2026. Os decretos só existem lá como página, então `ferramentas/pagina_para_pdf.py` gerou os PDFs a partir dela.
 
-O art. 57 do CDC está com a redação da Medida Provisória 1.393/2026. Medida provisória é temporária, então esse artigo precisa ser conferido quando o prazo dela acabar.
+O art. 57 do CDC está com a redação da Medida Provisória 1.393/2026. O Congresso aprovou uma versão dela (PLV 17/2026) que, em 26/12/2026, aguardava sanção, com prazo até 11/01/2027. Depois disso, o CDC precisa ser baixado de novo.
 
 ## Avaliação da busca
 
