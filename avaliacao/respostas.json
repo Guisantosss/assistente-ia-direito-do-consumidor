@@ -1708,7 +1708,7 @@
   "afirmacoes": [],
   "problemas": []
  },
- "perguntas-do-autor:1": {
+ "perguntas-extras:1": {
   "versao": "4bda1f5b4b1328d0",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O que é o Código de Defesa do Consumidor (CDC)?",
@@ -1732,7 +1732,7 @@
   ],
   "problemas": []
  },
- "perguntas-do-autor:2": {
+ "perguntas-extras:2": {
   "versao": "2c6c646f55ee76fd",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Quem é considerado consumidor segundo o CDC?",
@@ -1765,7 +1765,7 @@
   ],
   "problemas": []
  },
- "perguntas-do-autor:3": {
+ "perguntas-extras:3": {
   "versao": "1ae9e49788e8ac3e",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Quem é considerado fornecedor?",
@@ -1798,7 +1798,7 @@
   ],
   "problemas": []
  },
- "perguntas-do-autor:4": {
+ "perguntas-extras:4": {
   "versao": "d3e3140378d66582",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Qual é o principal objetivo do Código de Defesa do Consumidor?",
@@ -1831,7 +1831,7 @@
   ],
   "problemas": []
  },
- "perguntas-do-autor:5": {
+ "perguntas-extras:5": {
   "versao": "73de946fccc8e335",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O consumidor tem direito de trocar um produto sem defeito simplesmente porque não gostou?",
@@ -1855,7 +1855,7 @@
   ],
   "problemas": []
  },
- "perguntas-do-autor:6": {
+ "perguntas-extras:6": {
   "versao": "165900b387f6d9c0",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Qual é o prazo para reclamar de um produto com defeito não aparente (vício oculto)?",
@@ -1879,7 +1879,7 @@
   ],
   "problemas": []
  },
- "perguntas-do-autor:7": {
+ "perguntas-extras:7": {
   "versao": "1549fbc9bc48dfdc",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Em compras realizadas pela internet, quantos dias o consumidor tem para desistir da compra?",
@@ -1903,7 +1903,7 @@
   ],
   "problemas": []
  },
- "perguntas-do-autor:8": {
+ "perguntas-extras:8": {
   "versao": "286ee60f8c19f566",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O que é venda casada? Ela é permitida?",
@@ -1936,7 +1936,7 @@
   ],
   "problemas": []
  },
- "perguntas-do-autor:9": {
+ "perguntas-extras:9": {
   "versao": "0535f4b6e1b9a234",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Uma loja pode se recusar a trocar um produto que apresentou defeito?",
@@ -1990,7 +1990,7 @@
   ],
   "problemas": []
  },
- "perguntas-do-autor:10": {
+ "perguntas-extras:10": {
   "versao": "74f719fbe34afb8d",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O que acontece quando um produto apresenta defeito e não é consertado no prazo legal?",
@@ -2026,7 +2026,7 @@
   ],
   "problemas": []
  },
- "perguntas-do-autor:11": {
+ "perguntas-extras:11": {
   "versao": "c78d303748a5760d",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O consumidor pode exigir nota fiscal ao realizar uma compra?",
@@ -2040,7 +2040,7 @@
   "afirmacoes": [],
   "problemas": []
  },
- "perguntas-do-autor:12": {
+ "perguntas-extras:12": {
   "versao": "9abdc06475e5e2a7",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Uma empresa pode divulgar o preço de um produto e cobrar outro no caixa?",
@@ -2054,7 +2054,7 @@
   "afirmacoes": [],
   "problemas": []
  },
- "perguntas-do-autor:13": {
+ "perguntas-extras:13": {
   "versao": "bfff3509831d36bf",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O que é propaganda enganosa?",
@@ -2082,7 +2082,7 @@
   ],
   "problemas": []
  },
- "perguntas-do-autor:14": {
+ "perguntas-extras:14": {
   "versao": "4c32810cbb4a59aa",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O consumidor pode ser cobrado por uma dívida que já pagou?",
@@ -2106,7 +2106,7 @@
   ],
   "problemas": []
  },
- "perguntas-do-autor:15": {
+ "perguntas-extras:15": {
   "versao": "80a731c74199c4ad",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Qual órgão pode ajudar o consumidor a resolver problemas com empresas?",

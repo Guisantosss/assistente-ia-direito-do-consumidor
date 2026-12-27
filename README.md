@@ -45,7 +45,7 @@ A meta era 90% entre os 5 primeiros. O assistente vai usar só os embeddings.
 
 ### Segundo conjunto
 
-Depois de escolhida a busca, enviei mais 15 perguntas, em `avaliacao/perguntas-do-autor.toml`. Os artigos esperados foram definidos lendo a lei e registrados antes da medição. 14 têm resposta nos documentos:
+Depois de escolhida a busca, juntei mais 15 perguntas, escritas pelo ChatGPT, em `avaliacao/perguntas-extras.toml`. Os artigos esperados foram definidos lendo a lei e registrados antes da medição. 14 têm resposta nos documentos:
 
 | Busca | Certo em 1º | Entre os 3 primeiros | Entre os 5 primeiros |
 | --- | --- | --- | --- |

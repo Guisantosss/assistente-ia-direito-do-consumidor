@@ -1,0 +1,275 @@
+# Terceiro conjunto: 20 casos contados como um cliente contaria a um advogado, escritos pelo
+# ChatGPT a pedido do autor do projeto. Os textos estão como vieram, só sem as linhas em branco.
+#
+# As questões de cada caso e os artigos que servem para cada uma foram definidos lendo a lei e
+# registrados antes de rodar o assistente com eles. Quem definiu foi o Claude, não um advogado.
+# Uma questão conta como coberta quando a resposta cita pelo menos um dos artigos dela. "falta"
+# diz que lei fora dos documentos também pesa no caso.
+
+[[caso]]
+id = 1
+titulo = "Celular com defeito"
+texto = """
+Doutor, comprei um celular Samsung no dia 10 de outubro de 2026, numa loja aqui de Porto Alegre. Paguei R$ 2.899,00 no cartão de crédito, em 10 parcelas.
+Só que, depois de uns 20 dias, o aparelho começou a desligar sozinho e esquentar muito. Levei na loja no dia 5 de novembro e eles disseram que eu precisava procurar a assistência técnica.
+Fui até a assistência, deixei o celular por 15 dias e ele voltou com o mesmo problema. Quando reclamei novamente, a loja disse que não poderia devolver meu dinheiro porque eu já tinha usado o aparelho.
+Eu preciso do celular para trabalhar. O que posso fazer?"""
+questoes = [
+  { tema = "Defeito não resolvido: trocar, receber de volta ou abater", artigos = ["cdc:18"] },
+  { tema = "Prazo para reclamar do defeito", artigos = ["cdc:26"] },
+]
+
+[[caso]]
+id = 2
+titulo = "Compra pela internet e arrependimento"
+texto = """
+Doutor, comprei um sofá pela internet no dia 3 de dezembro, no valor de R$ 3.500,00. A entrega aconteceu no dia 10.
+Quando o sofá chegou, percebi que a cor era completamente diferente da que aparecia no site. No dia seguinte, entrei em contato com a empresa pelo WhatsApp e pedi o cancelamento.
+A atendente disse que não poderia cancelar porque o produto já tinha sido entregue e que, se eu quisesse devolver, teria que pagar R$ 350,00 de frete.
+Eu não usei o sofá, ele está embalado e tenho todos os prints da compra. Isso está certo?"""
+questoes = [
+  { tema = "Desistir da compra pela internet e receber tudo de volta", artigos = ["cdc:49", "comercio-eletronico:5"] },
+  { tema = "Produto diferente do anunciado", artigos = ["cdc:35", "cdc:30", "cdc:18", "comercio-eletronico:6"] },
+]
+
+[[caso]]
+id = 3
+titulo = "Cobrança indevida de academia"
+texto = """
+Eu fiz um plano anual numa academia no dia 15 de janeiro de 2026. O contrato era de R$ 120,00 por mês, com fidelidade de 12 meses.
+Em abril, precisei me mudar de cidade por causa do trabalho e pedi o cancelamento. A academia disse que eu teria que pagar uma multa de R$ 600,00.
+Mesmo depois de eu solicitar o cancelamento, continuaram cobrando mensalidades no meu cartão. Em junho, recebi uma mensagem dizendo que meu nome seria enviado para o SPC.
+Já paguei R$ 480,00 depois de ter pedido o cancelamento. Quero saber se posso recuperar esse dinheiro."""
+questoes = [
+  { tema = "Cobrança depois do cancelamento e devolução do valor", artigos = ["cdc:42"] },
+  { tema = "Multa de fidelidade desproporcional", artigos = ["cdc:51"] },
+]
+
+[[caso]]
+id = 4
+titulo = "Produto anunciado por um preço e cobrado por outro"
+texto = """
+Doutor, fui numa loja comprar uma televisão que estava anunciada por R$ 1.999,00. Tirei até uma foto da etiqueta na prateleira.
+Quando cheguei ao caixa, o funcionário passou o valor de R$ 2.499,00. Mostrei a foto e ele disse que a promoção tinha acabado no dia anterior, mas que ninguém tinha retirado a etiqueta.
+O gerente falou que não tinha obrigação de vender pelo preço antigo porque o sistema já estava atualizado.
+Eu queria levar a televisão, mas não aceitei pagar mais caro. Como fica essa situação?"""
+questoes = [
+  { tema = "O preço anunciado obriga a loja", artigos = ["cdc:35", "cdc:30"] },
+]
+
+[[caso]]
+id = 5
+titulo = "Empréstimo não contratado"
+texto = """
+Recebi minha aposentadoria normalmente até perceber que estavam descontando R$ 89,90 todos os meses.
+Fui ao banco no dia 20 de novembro e descobri que existia um empréstimo consignado no meu nome, feito em agosto, no valor de R$ 4.500,00.
+Eu nunca solicitei esse empréstimo e não reconheço a assinatura do contrato. O banco disse que a contratação foi realizada pelo aplicativo e que, portanto, não poderia fazer nada.
+Tenho 67 anos e não sei mexer muito bem em celular. Estou preocupado porque o desconto continua acontecendo."""
+falta = "as regras do INSS e do Banco Central sobre consignado"
+questoes = [
+  { tema = "Serviço que o consumidor não pediu", artigos = ["cdc:39"] },
+  { tema = "Devolução do que foi descontado", artigos = ["cdc:42"] },
+  { tema = "Responsabilidade do banco pela contratação", artigos = ["cdc:14", "cdc:54-G"] },
+]
+
+[[caso]]
+id = 6
+titulo = "Carro usado com problemas"
+texto = """
+Comprei um carro usado numa revenda no dia 2 de setembro de 2026, por R$ 42.000,00. O vendedor disse que o veículo estava revisado e em perfeito estado.
+Duas semanas depois, o motor começou a fazer um barulho estranho. Levei em um mecânico e ele encontrou problemas no sistema de arrefecimento e no motor.
+O conserto ficou em R$ 7.800,00. Quando procurei a revenda, disseram que a garantia era somente de três meses e que eu deveria ter feito uma avaliação antes de comprar.
+O vendedor também disse que o contrato informava que o veículo era vendido no estado em que se encontrava.
+Tenho o contrato e as conversas com o vendedor."""
+questoes = [
+  { tema = "Defeito do carro: conserto, troca, devolução ou abatimento", artigos = ["cdc:18"] },
+  { tema = "Prazo do defeito oculto", artigos = ["cdc:26"] },
+  { tema = "Cláusula \"no estado em que se encontra\"", artigos = ["cdc:24", "cdc:25", "cdc:51"] },
+]
+
+[[caso]]
+id = 7
+titulo = "Plano de internet que não entrega o contratado"
+texto = """
+Contratei um plano de internet de 600 mega por R$ 119,90 mensais no dia 5 de agosto.
+Desde a instalação, a internet nunca passou de 100 mega nos testes que fiz. Já liguei para a empresa umas seis vezes e sempre dizem que vão mandar um técnico.
+No dia 18 de setembro, um funcionário veio até minha casa, mexeu no roteador e disse que estava tudo normal.
+Mesmo assim, continuo pagando o valor integral. Quando pedi o cancelamento, disseram que teria uma multa de R$ 480,00 porque ainda estou no período de fidelidade de 12 meses.
+Não estou recebendo o serviço que contratei e ainda querem cobrar multa para eu sair."""
+questoes = [
+  { tema = "Serviço abaixo do contratado", artigos = ["cdc:20"] },
+  { tema = "Sair do contrato sem multa", artigos = ["cdc:35", "cdc:51"] },
+]
+
+[[caso]]
+id = 8
+titulo = "Acidente dentro do supermercado"
+texto = """
+Fui ao supermercado no dia 12 de dezembro, por volta das 18h. Estava caminhando pelo corredor de bebidas quando escorreguei em um líquido que estava derramado no chão.
+Caí e machuquei o braço. Fui atendido no hospital e precisei ficar afastado do trabalho por cinco dias.
+Um funcionário disse que não tinha visto o líquido e que provavelmente algum cliente tinha derrubado uma garrafa.
+Pedi para falar com o gerente e ele ofereceu apenas um vale-compras de R$ 100,00.
+Tive gastos com medicamentos, transporte e consultas. Tenho fotos do local e testemunhas que presenciaram a queda."""
+questoes = [
+  { tema = "Responsabilidade do supermercado pelo acidente", artigos = ["cdc:14"] },
+]
+
+[[caso]]
+id = 9
+titulo = "Produto falsificado vendido como original"
+texto = """
+Comprei um tênis anunciado como original numa loja de Instagram. O valor era R$ 699,00 e fiz o pagamento via Pix.
+Quando recebi o produto, percebi que a caixa era diferente e que o tênis apresentava características de falsificação.
+Entrei em contato com a loja e o vendedor disse que era um produto importado, mas não apresentou nota fiscal nem comprovante de autenticidade.
+Depois de reclamar, ele me bloqueou no Instagram e apagou os anúncios.
+Tenho o comprovante do Pix, prints das conversas e o endereço que constava no perfil da loja."""
+questoes = [
+  { tema = "Produto falsificado", artigos = ["cdc:18"] },
+  { tema = "Anúncio falso", artigos = ["cdc:35", "cdc:30", "cdc:37"] },
+]
+
+[[caso]]
+id = 10
+titulo = "Cobrança após cancelamento de serviço"
+texto = """
+Eu tinha um serviço de televisão por assinatura e pedi o cancelamento no dia 1º de outubro de 2026.
+A atendente confirmou o cancelamento e me passou um número de protocolo. Mesmo assim, no mês seguinte apareceu uma cobrança de R$ 159,90 no meu cartão.
+Liguei novamente e disseram que o cancelamento não tinha sido concluído porque faltava devolver um equipamento.
+O problema é que ninguém me informou isso no primeiro atendimento. Além disso, a empresa não disponibilizou nenhuma orientação para fazer a devolução.
+Agora estão me cobrando duas mensalidades e ameaçando enviar meu nome para os órgãos de proteção ao crédito."""
+questoes = [
+  { tema = "Efeito imediato do pedido de cancelamento", artigos = ["sac:20"] },
+  { tema = "Cobrança indevida", artigos = ["cdc:42", "sac:21"] },
+]
+
+[[caso]]
+id = 11
+titulo = "Casamento cancelado e sinal não devolvido"
+texto = """
+Contratei um salão de festas para realizar meu casamento no dia 20 de março de 2027. O pacote custava R$ 12.000,00 e paguei R$ 3.000,00 de entrada.
+No contrato estava previsto que, caso houvesse cancelamento, o valor da entrada não seria devolvido em nenhuma hipótese.
+Infelizmente, tivemos um problema familiar e precisamos cancelar o evento em novembro de 2026, quatro meses antes da data.
+O salão disse que não devolveria absolutamente nada, mesmo que conseguisse alugar o espaço para outra pessoa naquela data.
+Eu entendo que eles tiveram algum prejuízo, mas acho injusto perder os R$ 3.000,00 inteiros."""
+questoes = [
+  { tema = "Cláusula de perda total do sinal", artigos = ["cdc:51"] },
+]
+
+[[caso]]
+id = 12
+titulo = "Medicamento vencido"
+texto = """
+Comprei um medicamento numa farmácia no dia 8 de dezembro de 2026, por R$ 86,00.
+Quando cheguei em casa, percebi que o medicamento estava vencido desde novembro. Voltei imediatamente à farmácia, mas o atendente disse que poderia trocar por outro produto, desde que eu não tivesse aberto a embalagem.
+Além disso, fiquei preocupado porque minha mãe chegou a tomar um comprimido antes de percebermos a validade.
+A farmácia não quis registrar minha reclamação e disse que isso nunca tinha acontecido antes."""
+questoes = [
+  { tema = "Produto vencido", artigos = ["cdc:18"] },
+]
+
+[[caso]]
+id = 13
+titulo = "Compra realizada por criança"
+texto = """
+Meu filho tem 12 anos e pegou meu celular enquanto eu estava dormindo. Ele entrou em um jogo e comprou vários pacotes de moedas virtuais.
+Quando acordei, encontrei diversas cobranças no meu cartão, totalizando R$ 1.250,00, realizadas durante a madrugada do dia 15 de dezembro.
+Entrei em contato com a plataforma e expliquei o ocorrido. Eles responderam que todas as compras foram confirmadas pela conta e que não fariam o estorno.
+Eu não autorizei essas compras e nem sabia que meu cartão estava cadastrado no jogo."""
+falta = "a incapacidade da criança para contratar, que está no Código Civil"
+questoes = [
+  { tema = "Compra não autorizada em plataforma digital", artigos = ["cdc:14", "cdc:39", "cdc:49", "cdc:54-G"] },
+]
+
+[[caso]]
+id = 14
+titulo = "Construtora atrasou a entrega do imóvel"
+texto = """
+Comprei um apartamento na planta em fevereiro de 2024, pelo valor de R$ 280.000,00. O contrato previa entrega em junho de 2026, com uma cláusula de tolerância de 180 dias.
+Já estamos em dezembro de 2026 e o apartamento ainda não foi entregue.
+A construtora manda mensagens dizendo que a obra está na fase final e que a entrega será realizada em breve.
+Enquanto isso, estou pagando aluguel de R$ 1.400,00 por mês e as parcelas do financiamento.
+Quando pedi uma previsão concreta, disseram que não poderiam garantir uma data e que atrasos fazem parte de qualquer construção."""
+falta = "o prazo de tolerância e a multa por atraso de imóvel na planta, que estão na Lei 4.591/1964"
+questoes = [
+  { tema = "Atraso na entrega contratada", artigos = ["cdc:35", "cdc:20", "cdc:14", "cdc:48", "cdc:30"] },
+]
+
+[[caso]]
+id = 15
+titulo = "Cliente impedido de entrar com alimento no cinema"
+texto = """
+Fui ao cinema no dia 20 de dezembro com minha esposa e comprei dois ingressos por R$ 80,00.
+Levamos dois refrigerantes e alguns chocolates comprados em outro estabelecimento. Na entrada, o funcionário disse que não poderíamos entrar com alimentos de fora porque o cinema só permitia produtos vendidos na bomboniere.
+Ele disse que, se quiséssemos consumir alguma coisa, teríamos que comprar lá dentro.
+Achei estranho, porque não era nada que pudesse causar risco ou sujeira. Acabei deixando os produtos no carro."""
+questoes = [
+  { tema = "Obrigar a comprar no próprio local", artigos = ["cdc:39"] },
+]
+
+[[caso]]
+id = 16
+titulo = "Nome negativado por dívida desconhecida"
+texto = """
+Fui tentar financiar uma motocicleta no dia 10 de novembro de 2026 e descobri que meu nome estava negativado por uma dívida de R$ 389,90.
+A cobrança era de uma empresa de telefonia, referente a um contrato de internet residencial que teria sido feito em meu nome em outra cidade.
+Nunca morei naquele endereço e nunca contratei esse serviço.
+Liguei para a empresa, mas disseram que a dívida era legítima e que só retirariam a negativação depois do pagamento.
+Preciso limpar meu nome porque estou tentando financiar a moto para trabalhar."""
+questoes = [
+  { tema = "Corrigir o cadastro negativo", artigos = ["cdc:43"] },
+  { tema = "Responsabilidade da empresa pela contratação falsa", artigos = ["cdc:14", "cdc:39", "cdc:17", "cdc:6"] },
+]
+
+[[caso]]
+id = 17
+titulo = "Serviço de fotografia não entregue"
+texto = """
+Contratei um fotógrafo para registrar minha formatura, no dia 15 de novembro de 2026. O pacote custava R$ 1.800,00 e paguei metade antecipadamente.
+No contrato estava previsto que as fotos editadas seriam entregues em até 30 dias.
+Já passaram mais de 40 dias e não recebi nenhuma foto. Mandei mensagens diversas vezes e ele sempre responde que está finalizando a edição.
+Na última conversa, ele disse que teve problemas pessoais e que não devolveria o dinheiro porque já realizou o trabalho de fotografar o evento.
+Tenho contrato, comprovante de pagamento e mensagens."""
+questoes = [
+  { tema = "Serviço contratado e não entregue", artigos = ["cdc:35", "cdc:20"] },
+]
+
+[[caso]]
+id = 18
+titulo = "Loja se recusa a aceitar pagamento em dinheiro"
+texto = """
+Fui comprar uma geladeira numa loja no dia 22 de dezembro de 2026. O preço anunciado era de R$ 2.300,00.
+Eu queria pagar à vista em dinheiro, mas o vendedor disse que a loja não aceitava dinheiro físico, somente cartão ou Pix.
+Perguntei se poderia fazer um pagamento em espécie diretamente no caixa e ele respondeu que era uma política interna da empresa.
+Fiquei indignado porque estava com o dinheiro na mão e não consegui comprar o produto."""
+falta = "a recusa de moeda de curso legal, que está na Lei das Contravenções Penais"
+questoes = [
+  { tema = "Recusar venda a quem paga à vista", artigos = ["cdc:39"] },
+]
+
+[[caso]]
+id = 19
+titulo = "Pacote de viagem com serviços diferentes do anunciado"
+texto = """
+Comprei um pacote de viagem para duas pessoas no dia 15 de junho de 2026, no valor de R$ 6.800,00.
+O anúncio prometia hotel quatro estrelas, café da manhã incluso, traslado do aeroporto e passeios turísticos.
+Quando chegamos ao destino, descobrimos que o hotel era de categoria inferior, o café da manhã era cobrado separadamente e não havia traslado.
+A agência disse que os serviços poderiam sofrer alterações por questões operacionais e que isso estava previsto nas condições gerais do contrato.
+Tivemos que gastar mais R$ 1.200,00 durante a viagem para conseguir organizar os deslocamentos e alimentação."""
+questoes = [
+  { tema = "Serviço diferente do anunciado", artigos = ["cdc:20", "cdc:35"] },
+  { tema = "Cláusula que deixa a agência mudar o serviço", artigos = ["cdc:51"] },
+]
+
+[[caso]]
+id = 20
+titulo = "Acidente com produto comprado em loja"
+texto = """
+Comprei uma panela de pressão elétrica por R$ 450,00 no dia 2 de outubro de 2026.
+No dia 18 de dezembro, enquanto estava preparando o almoço, a tampa apresentou uma falha e houve liberação de vapor e líquido quente. Acabei sofrendo queimaduras no braço e precisei procurar atendimento médico.
+O produto estava sendo utilizado conforme as instruções do fabricante.
+Procurei a loja e o fabricante. A loja disse que não tinha responsabilidade porque apenas vendeu o produto. O fabricante pediu que eu enviasse a panela para análise e informou que só poderia avaliar uma possível indenização depois do laudo.
+Tenho fotos das queimaduras, nota fiscal, embalagem e o produto guardado."""
+questoes = [
+  { tema = "Responsabilidade do fabricante pelo acidente", artigos = ["cdc:12"] },
+  { tema = "Quando a loja também responde", artigos = ["cdc:13"] },
+]

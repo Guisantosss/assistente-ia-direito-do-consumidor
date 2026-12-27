@@ -18,8 +18,9 @@ from .semantica import BuscaCombinada, BuscaSemantica, ler_vetores
 
 PASTA = Path(__file__).resolve().parent.parent / "avaliacao"
 PERGUNTAS = PASTA / "perguntas.toml"
-PERGUNTAS_DO_AUTOR = PASTA / "perguntas-do-autor.toml"
-CONJUNTOS = {"Primeiro conjunto": PERGUNTAS, "Perguntas do autor": PERGUNTAS_DO_AUTOR}
+PERGUNTAS_EXTRAS = PASTA / "perguntas-extras.toml"
+CASOS = PASTA / "casos.toml"
+CONJUNTOS = {"Primeiro conjunto": PERGUNTAS, "Perguntas extras": PERGUNTAS_EXTRAS}
 
 
 @dataclass(frozen=True)
@@ -38,6 +39,10 @@ class Medida:
 
 def ler_perguntas(caminho: Path = PERGUNTAS) -> list[dict]:
     return tomllib.loads(caminho.read_text("utf-8"))["pergunta"]
+
+
+def ler_casos() -> list[dict]:
+    return tomllib.loads(CASOS.read_text("utf-8"))["caso"]
 
 
 def medir(busca, perguntas: list[dict], k: int = 5) -> list[Medida]:
