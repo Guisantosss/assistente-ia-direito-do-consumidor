@@ -1,0 +1,2142 @@
+{
+ "perguntas:1": {
+  "versao": "ca8fa08ac1edd668",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Comprei um tênis pela internet e me arrependi. Quantos dias eu tenho pra devolver?",
+  "buscados": [
+   "cdc:49",
+   "comercio-eletronico:5",
+   "comercio-eletronico:1",
+   "sac:21",
+   "comercio-eletronico:4"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Você pode desistir do contrato no prazo de 7 dias contados a partir da assinatura ou do recebimento do produto, caso a compra tenha ocorrido fora do estabelecimento comercial.",
+    "citacoes": [
+     {
+      "artigo": "cdc:49",
+      "trecho": "no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço"
+     },
+     {
+      "artigo": "cdc:49",
+      "trecho": "sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial"
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz fielmente o prazo de 7 dias e as condições de contagem previstos no artigo 49 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa com clareza o prazo legal para devolução após a compra pela internet.",
+   "responde": true
+  }
+ },
+ "perguntas:2": {
+  "versao": "baad581a490c50ca",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Se eu desistir de uma compra online, a loja tem que avisar o cartão pra não vir na fatura?",
+  "buscados": [
+   "comercio-eletronico:5",
+   "cdc:49",
+   "comercio-eletronico:4",
+   "cdc:54-G",
+   "sac:20"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Sim, a loja deve avisar imediatamente a administradora do cartão de crédito sobre o seu arrependimento.",
+    "citacoes": [
+     {
+      "artigo": "comercio-eletronico:5",
+      "trecho": "O exercício do direito de arrependimento será comunicado imediatamente pelo fornecedor à instituição financeira ou à administradora do cartão de crédito ou similar"
+     }
+    ]
+   },
+   {
+    "texto": "Esse aviso serve para que a transação não seja lançada na fatura ou para que o valor seja devolvido caso já tenha sido cobrado.",
+    "citacoes": [
+     {
+      "artigo": "comercio-eletronico:5",
+      "trecho": "para que: I - a transação não seja lançada na fatura do consumidor; ou II - seja efetivado o estorno do valor, caso o lançamento na fatura já tenha sido realizado."
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O artigo 5º, § 3º, determina a comunicação imediata pelo fornecedor à administradora do cartão.",
+     "sustentada": true
+    },
+    {
+     "motivo": "Os incisos I e II do § 3º estabelecem exatamente as finalidades de não lançamento ou estorno do valor.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece diretamente a obrigação da loja e a respectiva finalidade da comunicação ao cartão.",
+   "responde": true
+  }
+ },
+ "perguntas:3": {
+  "versao": "05616382778fbf3a",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Minha geladeira nova está há mais de 30 dias na assistência. Posso pedir o dinheiro de volta?",
+  "buscados": [
+   "sac:14",
+   "comercio-eletronico:5",
+   "cdc:49",
+   "cdc:20",
+   "cdc:35"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas:4": {
+  "versao": "d15dc1da04376bc2",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Quanto tempo eu tenho pra reclamar de defeito numa televisão?",
+  "buscados": [
+   "cdc:26",
+   "cdc:27",
+   "cdc:18",
+   "cdc:49",
+   "sac:21"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O direito de reclamar por vícios aparentes ou de fácil constatação em produtos duráveis caduca em noventa dias, contados a partir da entrega efetiva do produto.",
+    "citacoes": [
+     {
+      "artigo": "cdc:26",
+      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis"
+     },
+     {
+      "artigo": "cdc:26",
+      "trecho": "Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto"
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O prazo de noventa dias para produtos duráveis e seu início na entrega estão previstos no artigo 26, II e § 1º, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa o prazo decadencial específico aplicável a produtos duráveis como televisores.",
+   "responde": true
+  }
+ },
+ "perguntas:5": {
+  "versao": "11b30af2ddda7910",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O defeito só apareceu meses depois da compra. O prazo pra reclamar conta a partir de quando?",
+  "buscados": [
+   "cdc:26",
+   "cdc:27",
+   "cdc:18",
+   "cdc:49",
+   "cdc:12"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Se o problema for um vício oculto que apareceu meses depois, o prazo para reclamar começa a contar no momento em que o defeito fica evidenciado.",
+    "citacoes": [
+     {
+      "artigo": "cdc:26",
+      "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito."
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O artigo 26, § 3º, do CDC define que o prazo para vício oculto inicia-se quando o defeito fica evidenciado.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece a partir de qual marco temporal o prazo passa a ser contado em caso de vício oculto.",
+   "responde": true
+  }
+ },
+ "perguntas:6": {
+  "versao": "de1b48ace874dcfe",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O celular explodiu e me queimou. O fabricante tem que pagar mesmo se não teve culpa?",
+  "buscados": [
+   "cdc:12",
+   "cdc:14",
+   "cdc:13",
+   "cdc:25",
+   "cdc:17"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O fabricante responde pela reparação dos danos causados sem precisar provar culpa. Isso acontece porque o fabricante, o produtor, o construtor, nacional ou estrangeiro, e o importador respondem, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos.",
+    "citacoes": [
+     {
+      "artigo": "cdc:12",
+      "trecho": "O fabricante, o produtor, o construtor, nacional ou estrangeiro, e o importador respondem, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos"
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O artigo 12 do CDC estabelece a responsabilidade objetiva do fabricante pelos danos causados por defeitos do produto.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma a responsabilidade objetiva do fabricante independentemente da existência de culpa.",
+   "responde": true
+  }
+ },
+ "perguntas:7": {
+  "versao": "71a11b1649e7dd7c",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Quantos anos eu tenho pra pedir indenização por um acidente causado por um produto?",
+  "buscados": [
+   "cdc:27",
+   "cdc:12",
+   "cdc:26",
+   "cdc:100",
+   "cdc:14"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O prazo para pedir a reparação pelos danos causados por fato do produto é de cinco anos, contados a partir do conhecimento do dano e de sua autoria.",
+    "citacoes": [
+     {
+      "artigo": "cdc:27",
+      "trecho": "Prescreve em cinco anos a pretensão à reparação pelos danos causados por fato do produto ou do serviço prevista na Seção II deste Capítulo, iniciando-se a contagem do prazo a partir do conhecimento do dano e de sua autoria."
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O artigo 27 do CDC fixa o prazo prescricional de cinco anos contado do conhecimento do dano e da autoria.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa expressamente a quantidade de anos e o início da contagem do prazo prescricional.",
+   "responde": true
+  }
+ },
+ "perguntas:8": {
+  "versao": "6cbee5f5700b289a",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O pacote de arroz diz 5 quilos, mas veio com menos. O que eu posso exigir?",
+  "buscados": [
+   "cdc:19",
+   "cdc:18",
+   "cdc:20",
+   "cdc:35",
+   "cdc:41"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Quando o conteúdo líquido do produto for inferior ao indicado na embalagem, você pode exigir o abatimento proporcional do preço.",
+    "citacoes": [
+     {
+      "artigo": "cdc:19",
+      "trecho": "o abatimento proporcional do preço"
+     }
+    ]
+   },
+   {
+    "texto": "Também é possível exigir a complementação do peso ou medida.",
+    "citacoes": [
+     {
+      "artigo": "cdc:19",
+      "trecho": "complementação do peso ou medida"
+     }
+    ]
+   },
+   {
+    "texto": "Você pode optar por substituir o produto por outro da mesma espécie, marca ou modelo, sem os vícios.",
+    "citacoes": [
+     {
+      "artigo": "cdc:19",
+      "trecho": "a substituição do produto por outro da mesma espécie, marca ou modelo, sem os aludidos vícios"
+     }
+    ]
+   },
+   {
+    "texto": "Outra opção é exigir a restituição imediata da quantia paga, com atualização monetária e sem prejuízo de perdas e danos.",
+    "citacoes": [
+     {
+      "artigo": "cdc:19",
+      "trecho": "a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos"
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O artigo 19, I, do CDC prevê o abatimento proporcional do preço como direito de escolha do consumidor.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A complementação do peso ou medida está prevista no artigo 19, II, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A substituição do produto por outro sem vícios é autorizada pelo artigo 19, III, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A restituição imediata da quantia paga e atualizada encontra respaldo no artigo 19, IV, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta lista todas as alternativas cabíveis ao consumidor em caso de vício de quantidade.",
+   "responde": true
+  }
+ },
+ "perguntas:9": {
+  "versao": "bc262f815993e3ff",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "A pintura que contratei ficou péssima. Posso exigir que refaçam sem pagar de novo?",
+  "buscados": [
+   "cdc:20",
+   "cdc:18",
+   "comercio-eletronico:5",
+   "cdc:19",
+   "cdc:40"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Você pode exigir que o serviço seja refeito sem custo adicional quando houver falhas na qualidade.",
+    "citacoes": [
+     {
+      "artigo": "cdc:20",
+      "trecho": "podendo o consumidor exigir, alternativamente e à sua escolha: I - a reexecução dos serviços, sem custo adicional e quando cabível"
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O artigo 20, I, do CDC assegura a reexecução do serviço sem custo adicional quando houver vícios de qualidade.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma que o consumidor pode exigir a reexecução do serviço defeituoso sem pagar nada a mais.",
+   "responde": true
+  }
+ },
+ "perguntas:10": {
+  "versao": "9d92861a48ad05f2",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "A oficina pode colocar peça usada no meu carro sem me avisar?",
+  "buscados": [
+   "cdc:70",
+   "cdc:21",
+   "cdc:39",
+   "cdc:40",
+   "cdc:32"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "A oficina tem a obrigação de usar peças novas, originais e adequadas, a não ser que você autorize o uso de peças que mantenham as especificações técnicas do fabricante.",
+    "citacoes": [
+     {
+      "artigo": "cdc:21",
+      "trecho": "empregar componentes de reposição originais adequados e novos, ou que mantenham as especificações técnicas do fabricante, salvo, quanto a estes últimos, autorização em contrário do consumidor"
+     }
+    ]
+   },
+   {
+    "texto": "A utilização de peças usadas na reparação sem a sua autorização é considerada crime punido com detenção de três meses a um ano e multa.",
+    "citacoes": [
+     {
+      "artigo": "cdc:70",
+      "trecho": "Empregar na reparação de produtos, peça ou componentes de reposição usados, sem autorização do consumidor: Pena - Detenção de três meses a um ano e multa."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:11": {
+  "versao": "b4552b5b307753f3",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Por quanto tempo vale o orçamento de um conserto?",
+  "buscados": [
+   "cdc:40",
+   "cdc:39",
+   "cdc:32",
+   "cdc:21",
+   "cdc:26"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O valor orçado tem validade pelo prazo de dez dias, contado de seu recebimento pelo consumidor, caso não exista outra estipulação.",
+    "citacoes": [
+     {
+      "artigo": "cdc:40",
+      "trecho": "o valor orçado terá validade pelo prazo de dez dias, contado de seu recebimento pelo consumidor"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:12": {
+  "versao": "b6fa140b988a832f",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "A oficina pode fazer o serviço sem me passar orçamento e sem eu autorizar?",
+  "buscados": [
+   "cdc:39",
+   "cdc:40",
+   "cdc:21",
+   "cdc:70",
+   "cdc:14"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "A oficina não pode fazer o serviço sem antes elaborar um orçamento e sem a sua autorização expressa, exceto se houver uma prática anterior entre vocês.",
+    "citacoes": [
+     {
+      "artigo": "cdc:39",
+      "trecho": "executar serviços sem a prévia elaboração de orçamento e autorização expressa do consumidor, ressalvadas as decorrentes de práticas anteriores entre as partes"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:13": {
+  "versao": "75b81226b1aeb6cc",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O banco só libera o empréstimo se eu contratar um seguro junto. Isso pode?",
+  "buscados": [
+   "cdc:39",
+   "cdc:52",
+   "cdc:54-C",
+   "cdc:54-G",
+   "cdc:54-F"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O banco não pode condicionar o fornecimento de produto ou serviço a outro produto ou serviço.",
+    "citacoes": [
+     {
+      "artigo": "cdc:39",
+      "trecho": "condicionar o fornecimento de produto ou de serviço ao fornecimento de outro produto ou serviço"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:14": {
+  "versao": "53eb005b46a0afba",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Chegou em casa um cartão de crédito que eu não pedi. Sou obrigado a pagar alguma coisa?",
+  "buscados": [
+   "cdc:39",
+   "cdc:54-G",
+   "comercio-eletronico:5",
+   "cdc:54-C",
+   "cdc:43"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Produtos enviados sem solicitação prévia equiparam-se a amostras grátis e não geram obrigação de pagamento.",
+    "citacoes": [
+     {
+      "artigo": "cdc:39",
+      "trecho": "enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, ou fornecer qualquer serviço"
+     },
+     {
+      "artigo": "cdc:39",
+      "trecho": "Os serviços prestados e os produtos remetidos ou entregues ao consumidor, na hipótese prevista no inciso III, equiparam-se às amostras grátis, inexistindo obrigação de pagamento"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:15": {
+  "versao": "f2d7c3c41fc1549b",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "A loja anunciou um preço e na hora não quis vender por aquele valor. O que eu posso fazer?",
+  "buscados": [
+   "cdc:35",
+   "cdc:41",
+   "cdc:30",
+   "cdc:20",
+   "cdc:39"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Se a empresa recusar cumprir o que foi anunciado, você pode exigir que ela cumpra a oferta do jeito que foi divulgada.",
+    "citacoes": [
+     {
+      "artigo": "cdc:35",
+      "trecho": "exigir o cumprimento forçado da obrigação, nos termos da oferta, apresentação ou publicidade"
+     }
+    ]
+   },
+   {
+    "texto": "Você também tem a opção de aceitar outro produto ou serviço equivalente.",
+    "citacoes": [
+     {
+      "artigo": "cdc:35",
+      "trecho": "aceitar outro produto ou prestação de serviço equivalente"
+     }
+    ]
+   },
+   {
+    "texto": "Se preferir, você pode cancelar o contrato e receber de volta o valor pago atualizado, além de pedir perdas e danos.",
+    "citacoes": [
+     {
+      "artigo": "cdc:35",
+      "trecho": "rescindir o contrato, com direito à restituição de quantia eventualmente antecipada, monetariamente atualizada, e a perdas e danos"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:16": {
+  "versao": "fe95c4a879f9b1dc",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O que a empresa promete na propaganda vale como parte do contrato?",
+  "buscados": [
+   "cdc:30",
+   "cdc:37",
+   "cdc:48",
+   "cdc:35",
+   "cdc:36"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "A informação ou publicidade divulgada obriga a empresa e passa a fazer parte do contrato que for fechado. A regra vale para toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados.",
+    "citacoes": [
+     {
+      "artigo": "cdc:30",
+      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:17": {
+  "versao": "7740d59849934fd4",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Propaganda que esconde uma informação importante é enganosa?",
+  "buscados": [
+   "cdc:37",
+   "cdc:66",
+   "cdc:67",
+   "cdc:36",
+   "cdc:69"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Sim, a publicidade é considerada enganosa por omissão quando deixa de informar sobre algum dado essencial do produto ou serviço.",
+    "citacoes": [
+     {
+      "artigo": "cdc:37",
+      "trecho": "Para os efeitos deste código, a publicidade é enganosa por omissão quando deixar de informar sobre dado essencial do produto ou serviço."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:18": {
+  "versao": "bed8b69b73e279ee",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Quem tem que provar que a propaganda é verdadeira, eu ou a empresa?",
+  "buscados": [
+   "cdc:38",
+   "cdc:36",
+   "cdc:37",
+   "cdc:60",
+   "cdc:30"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "A empresa que patrocina a publicidade tem a obrigação de provar que a informação ou comunicação publicitária é verdadeira e correta.",
+    "citacoes": [
+     {
+      "artigo": "cdc:38",
+      "trecho": "O ônus da prova da veracidade e correção da informação ou comunicação publicitária cabe a quem as patrocina."
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz com precisão o artigo 38 do CDC ao atribuir o ônus da prova ao patrocinador da publicidade.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece diretamente que a obrigação de provar cabe à empresa patrocinadora.",
+   "responde": true
+  }
+ },
+ "perguntas:19": {
+  "versao": "791da1f31e7070ad",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Paguei uma cobrança que não devia. Tenho direito de receber em dobro?",
+  "buscados": [
+   "cdc:42",
+   "cdc:42-A",
+   "comercio-eletronico:5",
+   "cdc:51",
+   "cdc:54-G"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O consumidor que pagou uma quantia indevida tem direito de receber o valor em dobro, com correção monetária e juros legais, a menos que exista uma hipótese de engano justificável.",
+    "citacoes": [
+     {
+      "artigo": "cdc:42",
+      "trecho": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável."
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está em perfeita consonância com o parágrafo único do artigo 42 do CDC, incluindo a ressalva de engano justificável.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta atende plenamente à pergunta ao explicar o direito à repetição em dobro e sua respectiva exceção.",
+   "responde": true
+  }
+ },
+ "perguntas:20": {
+  "versao": "3eb28cb5e2d15e3d",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "A empresa de cobrança fica me ameaçando e ligando no meu trabalho. Isso é permitido?",
+  "buscados": [
+   "cdc:71",
+   "cdc:42",
+   "cdc:54-C",
+   "cdc:42-A",
+   "cdc:54-G"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "A empresa não pode usar ameaça ou expor você ao ridículo na cobrança. Isso é crime punido com detenção de três meses a um ano e multa.",
+    "citacoes": [
+     {
+      "artigo": "cdc:71",
+      "trecho": "Utilizar, na cobrança de dívidas, de ameaça, coação, constrangimento físico ou moral, afirmações falsas incorretas ou enganosas ou de qualquer outro procedimento que exponha o consumidor, injustificadamente, a ridículo"
+     }
+    ]
+   },
+   {
+    "texto": "Também não é permitido que a cobrança interfira no seu trabalho, descanso ou lazer.",
+    "citacoes": [
+     {
+      "artigo": "cdc:71",
+      "trecho": "interfira com seu trabalho, descanso ou lazer"
+     }
+    ]
+   },
+   {
+    "texto": "O consumidor inadimplente nunca deve ser submetido a qualquer tipo de constrangimento ou ameaça durante a cobrança de débitos.",
+    "citacoes": [
+     {
+      "artigo": "cdc:42",
+      "trecho": "o consumidor inadimplente não será exposto a ridículo, nem será submetido a qualquer tipo de constrangimento ou ameaça"
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A vedação à ameaça ou ridicularização e a pena prevista estão amparadas pelos artigos 42 e 71 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A proibição de interferir no trabalho, descanso ou lazer encontra respaldo no artigo 71 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reflete o caput do artigo 42 do CDC ao vedar constrangimento ou ameaça na cobrança.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta aborda objetivamente a ilicitude da conduta questionada e a proibição de interferir no ambiente de trabalho.",
+   "responde": true
+  }
+ },
+ "perguntas:21": {
+  "versao": "8279943346a4ce64",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Depois de quantos anos uma dívida tem que sair do cadastro de inadimplentes?",
+  "buscados": [
+   "cdc:43",
+   "cdc:104-A",
+   "cdc:104-C",
+   "cdc:104-B",
+   "cdc:44"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Os cadastros e dados de consumidores não podem conter informações negativas referentes a um período superior a cinco anos.",
+    "citacoes": [
+     {
+      "artigo": "cdc:43",
+      "trecho": "não podendo conter informações negativas referentes a período superior a cinco anos."
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz o limite temporal de cinco anos estipulado no § 1º do artigo 43 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa com exatidão o prazo máximo legal para manutenção de dados negativos em cadastros.",
+   "responde": true
+  }
+ },
+ "perguntas:22": {
+  "versao": "983eb61469b3114e",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Colocaram meu nome no SPC sem me avisar. Eles tinham que me comunicar?",
+  "buscados": [
+   "cdc:43",
+   "cdc:52",
+   "cdc:42-A",
+   "cdc:54-B",
+   "cdc:54-D"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "A abertura de cadastro, ficha, registro e dados pessoais e de consumo deverá ser comunicada por escrito ao consumidor, quando não solicitada por ele.",
+    "citacoes": [
+     {
+      "artigo": "cdc:43",
+      "trecho": "A abertura de cadastro, ficha, registro e dados pessoais e de consumo deverá ser comunicada por escrito ao consumidor, quando não solicitada por ele."
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A exigência de comunicação prévia por escrito está expressamente prevista no § 2º do artigo 43 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma a obrigatoriedade de comunicação prévia por escrito quando a abertura do registro não for solicitada.",
+   "responde": true
+  }
+ },
+ "perguntas:23": {
+  "versao": "8e880618d63728b7",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "A garantia que a loja dá substitui a garantia da lei?",
+  "buscados": [
+   "cdc:50",
+   "cdc:24",
+   "cdc:18",
+   "cdc:21",
+   "cdc:19"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "A garantia contratual é complementar à garantia legal.",
+    "citacoes": [
+     {
+      "artigo": "cdc:50",
+      "trecho": "A garantia contratual é complementar à legal"
+     }
+    ]
+   },
+   {
+    "texto": "A garantia legal de adequação não precisa de termo expresso e o fornecedor não pode se livrar dela por contrato.",
+    "citacoes": [
+     {
+      "artigo": "cdc:24",
+      "trecho": "A garantia legal de adequação do produto ou serviço independe de termo expresso, vedada a exoneração contratual do fornecedor."
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz a regra do artigo 50 do CDC, que define a garantia contratual como complementar à legal.",
+     "sustentada": true
+    },
+    {
+     "motivo": "O conteúdo reflete com fidelidade o artigo 24 do CDC acerca da garantia legal de adequação.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece que a garantia contratual não substitui a legal, sendo na verdade complementar a ela.",
+   "responde": true
+  }
+ },
+ "perguntas:24": {
+  "versao": "70eab2f26c12d3e0",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O contrato pode dizer que a loja não se responsabiliza por defeito?",
+  "buscados": [
+   "cdc:25",
+   "cdc:24",
+   "cdc:51",
+   "cdc:18",
+   "cdc:12"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O contrato não pode proibir que o fornecedor seja responsabilizado por vícios de produtos e serviços, sendo nulas as cláusulas que façam isso.",
+    "citacoes": [
+     {
+      "artigo": "cdc:51",
+      "trecho": "São nulas de pleno direito, entre outras, as cláusulas contratuais relativas ao fornecimento de produtos e serviços que"
+     },
+     {
+      "artigo": "cdc:51",
+      "trecho": "impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor por vícios de qualquer natureza dos produtos e serviços"
+     }
+    ]
+   },
+   {
+    "texto": "Também é proibido colocar cláusula em contrato que impeça, livre de culpa, a obrigação de indenizar o consumidor.",
+    "citacoes": [
+     {
+      "artigo": "cdc:25",
+      "trecho": "É vedada a estipulação contratual de cláusula que impossibilite, exonere ou atenue a obrigação de indenizar prevista nesta e nas seções anteriores."
+     }
+    ]
+   },
+   {
+    "texto": "A garantia legal de adequação não precisa estar escrita de forma expressa no contrato e o fornecedor não pode ser exonerado dela.",
+    "citacoes": [
+     {
+      "artigo": "cdc:24",
+      "trecho": "A garantia legal de adequação do produto ou serviço independe de termo expresso, vedada a exoneração contratual do fornecedor."
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A nulidade de cláusulas de exoneração por vícios está fundamentada no artigo 51, inciso I, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A vedação de cláusula que afaste o dever de indenizar é amparada pelo artigo 25 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação fundamenta-se no artigo 24 do CDC sobre a impossibilidade de exoneração da garantia legal.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece adequadamente a nulidade de cláusulas contratuais que busquem afastar a responsabilidade por defeitos.",
+   "responde": true
+  }
+ },
+ "perguntas:25": {
+  "versao": "8acebfb9e9f6eccd",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "A empresa pode aumentar o preço do contrato por conta própria?",
+  "buscados": [
+   "cdc:51",
+   "cdc:39",
+   "cdc:54",
+   "cdc:40",
+   "cdc:41"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "A empresa não pode ter cláusulas que permitam variação de preço de maneira unilateral.",
+    "citacoes": [
+     {
+      "artigo": "cdc:51",
+      "trecho": "permitam ao fornecedor, direta ou indiretamente, variação do preço de maneira unilateral"
+     }
+    ]
+   },
+   {
+    "texto": "A empresa também não pode elevar sem justa causa o preço de produtos ou serviços.",
+    "citacoes": [
+     {
+      "artigo": "cdc:39",
+      "trecho": "elevar sem justa causa o preço de produtos ou serviços"
+     }
+    ]
+   }
+  ],
+  "problemas": [],
+  "juiz": "gemini-3.8-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A nulidade de cláusulas que permitam variação unilateral de preço baseia-se no artigo 51, inciso X, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A vedação ao aumento de preço sem justa causa está expressamente disposta no artigo 39, inciso X, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta demonstra de forma conclusiva a impossibilidade de a empresa reajustar o preço unilateralmente e sem justa causa.",
+   "responde": true
+  }
+ },
+ "perguntas:26": {
+  "versao": "e36a38407b4e95e1",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Qual é a multa máxima por atrasar uma parcela?",
+  "buscados": [
+   "cdc:52",
+   "cdc:54-B",
+   "cdc:53",
+   "cdc:73",
+   "cdc:54-D"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "As multas de atraso não podem passar de dois por cento do valor da prestação.",
+    "citacoes": [
+     {
+      "artigo": "cdc:52",
+      "trecho": "As multas de mora decorrentes do inadimplemento de obrigações no seu termo não poderão ser superiores a dois por cento do valor da prestação."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:27": {
+  "versao": "5c0723fd00d4eea1",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Parei de pagar o carro financiado e ele foi tomado. Perco tudo que já paguei?",
+  "buscados": [
+   "cdc:53",
+   "cdc:42",
+   "cdc:52",
+   "cdc:49",
+   "cdc:54-F"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Você não perde tudo o que pagou, pois são nulas as cláusulas que estabelecem a perda total das prestações pagas quando o credor retoma o produto.",
+    "citacoes": [
+     {
+      "artigo": "cdc:53",
+      "trecho": "consideram-se nulas de pleno direito as cláusulas que estabeleçam a perda total das prestações pagas em benefício do credor que, em razão do inadimplemento, pleitear a resolução do contrato e a retomada do produto alienado"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:28": {
+  "versao": "561277cb0accd77f",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Existe tamanho mínimo de letra pra contrato de adesão?",
+  "buscados": [
+   "cdc:54",
+   "cdc:54-G",
+   "cdc:46",
+   "comercio-eletronico:3",
+   "cdc:52"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Sim, o tamanho da fonte não pode ser inferior ao corpo doze nos contratos de adesão escritos.",
+    "citacoes": [
+     {
+      "artigo": "cdc:54",
+      "trecho": "cujo tamanho da fonte não será inferior ao corpo doze, de modo a facilitar sua compreensão pelo consumidor."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:29": {
+  "versao": "39d8870343305cc9",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Uma cláusula do contrato dá pra entender de dois jeitos. Qual interpretação vale?",
+  "buscados": [
+   "cdc:47",
+   "cdc:54",
+   "cdc:51",
+   "cdc:46",
+   "cdc:50"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "As cláusulas contratuais serão interpretadas de maneira mais favorável ao consumidor.",
+    "citacoes": [
+     {
+      "artigo": "cdc:47",
+      "trecho": "As cláusulas contratuais serão interpretadas de maneira mais favorável ao consumidor."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:30": {
+  "versao": "f849201edc37da2f",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Estou devendo mais do que consigo pagar. Dá pra reunir todos os credores e fazer um plano de pagamento?",
+  "buscados": [
+   "cdc:104-A",
+   "cdc:104-B",
+   "cdc:104-C",
+   "cdc:54-A",
+   "cdc:54-D"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O consumidor superendividado pode pedir ao juiz a instauração de um processo de repactuação de dívidas para realizar uma audiência conciliatória com a presença de todos os credores.",
+    "citacoes": [
+     {
+      "artigo": "cdc:104-A",
+      "trecho": "A requerimento do consumidor superendividado pessoa natural, o juiz poderá instaurar processo de repactuação de dívidas, com vistas à realização de audiência conciliatória, presidida por ele ou por conciliador credenciado no juízo, com a presença de todos os credores de dívidas previstas no art. 54-A deste Código"
+     }
+    ]
+   },
+   {
+    "texto": "O plano de pagamento apresentado pelo consumidor na audiência deve ter o prazo máximo de cinco anos e preservar o mínimo existencial.",
+    "citacoes": [
+     {
+      "artigo": "cdc:104-A",
+      "trecho": "na qual o consumidor apresentará proposta de plano de pagamento com prazo máximo de 5 (cinco) anos, preservados o mínimo existencial"
+     }
+    ]
+   },
+   {
+    "texto": "Excluem-se desse processo de repactuação as dívidas oriundas de contratos celebrados dolosamente sem o propósito de realizar pagamento, dívidas com garantia real, financiamentos imobiliários e crédito rural.",
+    "citacoes": [
+     {
+      "artigo": "cdc:104-A",
+      "trecho": "Excluem-se do processo de repactuação as dívidas, ainda que decorrentes de relações de consumo, oriundas de contratos celebrados dolosamente sem o propósito de realizar pagamento, bem como as dívidas provenientes de contratos de crédito com garantia real, de financiamentos imobiliários e de crédito rural."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:31": {
+  "versao": "54d0dcff2b09da20",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O banco pode anunciar empréstimo dizendo que não consulta o SPC?",
+  "buscados": [
+   "cdc:54-C",
+   "cdc:43",
+   "cdc:54-D",
+   "cdc:54-G",
+   "cdc:44"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O banco não pode indicar que o empréstimo será concluído sem consulta aos serviços de proteção ao crédito.",
+    "citacoes": [
+     {
+      "artigo": "cdc:54-C",
+      "trecho": "indicar que a operação de crédito poderá ser concluída sem consulta a serviços de proteção ao crédito"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:32": {
+  "versao": "8383ae6a243c1f57",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Contestei uma compra que não fiz no cartão. Posso pagar a fatura sem esse valor?",
+  "buscados": [
+   "cdc:54-G",
+   "comercio-eletronico:5",
+   "cdc:42",
+   "sac:21",
+   "comercio-eletronico:4"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Você pode deduzir o valor em disputa da fatura e pagar apenas a parte não contestada, desde que avise a administradora do cartão dez dias antes do vencimento.",
+    "citacoes": [
+     {
+      "artigo": "cdc:54-G",
+      "trecho": "assegurado ao consumidor o direito de deduzir do total da fatura o valor em disputa e efetuar o pagamento da parte não contestada, podendo o emissor lançar como crédito em confiança o valor idêntico ao da transação contestada que tenha sido cobrada"
+     },
+     {
+      "artigo": "cdc:54-G",
+      "trecho": "desde que o consumidor haja notificado a administradora do cartão com antecedência de pelo menos 10 (dez) dias contados da data de vencimento da fatura"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:33": {
+  "versao": "785ab906d8b60a05",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Posso processar a empresa na cidade onde eu moro?",
+  "buscados": [
+   "cdc:101",
+   "cdc:93",
+   "cdc:88",
+   "cdc:103",
+   "cdc:28"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Você pode propor a ação judicial de responsabilidade civil no seu próprio domicílio.",
+    "citacoes": [
+     {
+      "artigo": "cdc:101",
+      "trecho": "a ação pode ser proposta no domicílio do autor"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:34": {
+  "versao": "2603efe11321d614",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Não dá pra saber quem fabricou o produto que me machucou. A loja responde?",
+  "buscados": [
+   "cdc:13",
+   "cdc:12",
+   "cdc:18",
+   "cdc:14",
+   "cdc:25"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O comerciante é igualmente responsável se o fabricante, o construtor, o produtor ou o importador não puderem ser identificados.",
+    "citacoes": [
+     {
+      "artigo": "cdc:13",
+      "trecho": "O comerciante é igualmente responsável, nos termos do artigo anterior, quando: I - o fabricante, o construtor, o produtor ou o importador não puderem ser identificados;"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:35": {
+  "versao": "cb202cdefb9f4970",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Pararam de fabricar meu fogão. Ainda são obrigados a ter peça de reposição?",
+  "buscados": [
+   "cdc:32",
+   "cdc:21",
+   "cdc:26",
+   "cdc:70",
+   "cdc:18"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Os fabricantes e importadores devem garantir peças enquanto o produto continua sendo fabricado.",
+    "citacoes": [
+     {
+      "artigo": "cdc:32",
+      "trecho": "Os fabricantes e importadores deverão assegurar a oferta de componentes e peças de reposição enquanto não cessar a fabricação ou importação do produto."
+     }
+    ]
+   },
+   {
+    "texto": "Se a produção ou importação do produto cessar, a oferta de peças deve ser mantida por um período razoável.",
+    "citacoes": [
+     {
+      "artigo": "cdc:32",
+      "trecho": "Cessadas a produção ou importação, a oferta deverá ser mantida por período razoável de tempo, na forma da lei."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:36": {
+  "versao": "79809c7b76735217",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "A companhia de água vive interrompendo o fornecimento. Ela é obrigada a manter o serviço?",
+  "buscados": [
+   "cdc:22",
+   "sac:12",
+   "sac:7",
+   "sac:14",
+   "sac:6"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Os órgãos públicos e empresas que fornecem água são obrigados a manter o serviço contínuo, pois a água é um serviço essencial.",
+    "citacoes": [
+     {
+      "artigo": "cdc:22",
+      "trecho": "quanto aos essenciais, contínuos"
+     }
+    ]
+   },
+   {
+    "texto": "Se houver descumprimento no fornecimento, essas empresas devem cumprir a obrigação e reparar os danos causados.",
+    "citacoes": [
+     {
+      "artigo": "cdc:22",
+      "trecho": "serão as pessoas jurídicas compelidas a cumpri-las e a reparar os danos causados"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:37": {
+  "versao": "0818e8521d794b79",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O site da loja é obrigado a mostrar CNPJ e endereço?",
+  "buscados": [
+   "comercio-eletronico:2",
+   "comercio-eletronico:4",
+   "comercio-eletronico:3",
+   "comercio-eletronico:5",
+   "cdc:42-A"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Os sites de compras devem mostrar em local de destaque o nome empresarial e o CNPJ do fornecedor.",
+    "citacoes": [
+     {
+      "artigo": "comercio-eletronico:2",
+      "trecho": "Os sítios eletrônicos ou demais meios eletrônicos utilizados para oferta ou conclusão de contrato de consumo devem disponibilizar, em local de destaque e de fácil visualização, as seguintes informações:"
+     },
+     {
+      "artigo": "comercio-eletronico:2",
+      "trecho": "I - nome empresarial e número de inscrição do fornecedor, quando houver, no Cadastro Nacional de Pessoas Físicas ou no Cadastro Nacional de Pessoas Jurídicas do Ministério da Fazenda;"
+     }
+    ]
+   },
+   {
+    "texto": "Também é obrigatório exibir o endereço físico e eletrônico para localização e contato.",
+    "citacoes": [
+     {
+      "artigo": "comercio-eletronico:2",
+      "trecho": "II - endereço físico e eletrônico, e demais informações necessárias para sua localização e contato;"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:38": {
+  "versao": "e8c7cf8068c8f1a7",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Em que horário eu consigo falar com uma pessoa no telefone do SAC?",
+  "buscados": [
+   "sac:14",
+   "sac:4",
+   "sac:12",
+   "sac:15",
+   "sac:8"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O atendimento telefônico com pessoa humana deve acontecer das oito às vinte horas, todos os dias.",
+    "citacoes": [
+     {
+      "artigo": "sac:14",
+      "trecho": "das oito às vinte horas, de forma ininterrupta, sete dias por semana"
+     }
+    ]
+   },
+   {
+    "texto": "Em casos de urgência, o atendimento por pessoa humana ocorre imediatamente e a qualquer tempo.",
+    "citacoes": [
+     {
+      "artigo": "sac:14",
+      "trecho": "atendimento telefônico realizado por pessoa humana será prestado imediatamente e a qualquer tempo"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:39": {
+  "versao": "01cc77e710718b27",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "A ligação com o SAC caiu no meio. A empresa tem que me ligar de volta?",
+  "buscados": [
+   "sac:14",
+   "sac:16",
+   "sac:8",
+   "sac:7",
+   "sac:19"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "A empresa deve retornar a chamada no prazo de até trezentos segundos se o atendimento telefônico cair antes de terminar.",
+    "citacoes": [
+     {
+      "artigo": "sac:14",
+      "trecho": "o fornecedor deverá retornar a chamada no prazo de até trezentos segundos"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:40": {
+  "versao": "a3ae44c454a3dc17",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Qual é o prazo pro SAC responder minha reclamação?",
+  "buscados": [
+   "sac:21",
+   "sac:18",
+   "sac:19",
+   "sac:4",
+   "sac:8"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "As demandas não urgentes do consumidor serão respondidas no prazo de até sete dias corridos, contado da data de seu registro.",
+    "citacoes": [
+     {
+      "artigo": "sac:21",
+      "trecho": "As demandas do consumidor que não sejam urgentes serão respondidas no prazo de até sete dias corridos, contado da data de seu registro."
+     }
+    ]
+   },
+   {
+    "texto": "Para demandas de serviço não solicitado ou cobrança indevida, a resposta e suspensão devem ocorrer no prazo máximo de quarenta e oito horas.",
+    "citacoes": [
+     {
+      "artigo": "sac:21",
+      "trecho": "Diante de demanda relativa a serviço não solicitado ou cobrança indevida, o fornecedor deverá adotar providências imediatas para a suspensão do serviço ou da cobrança, de modo a assegurar a sua conclusão no prazo máximo de quarenta e oito horas."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:41": {
+  "versao": "cec7b519fdf39b6a",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Por quanto tempo a empresa guarda a gravação da minha ligação pro SAC?",
+  "buscados": [
+   "sac:19",
+   "sac:18",
+   "sac:14",
+   "sac:16",
+   "sac:15"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "As gravações das chamadas telefônicas trocadas com o SAC serão guardadas por pelo menos noventa dias, contado da data do atendimento.",
+    "citacoes": [
+     {
+      "artigo": "sac:19",
+      "trecho": "As gravações das chamadas telefônicas e o conteúdo das mensagens de voz ou de texto trocadas entre o consumidor e o fornecedor por meio dos canais do SAC serão mantidos pelo período mínimo de noventa dias, contado da data do atendimento."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:42": {
+  "versao": "d62268ca55d83bca",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O SAC pode cobrar pela ligação?",
+  "buscados": [
+   "sac:8",
+   "sac:6",
+   "sac:16",
+   "sac:19",
+   "sac:3"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O acesso ao SAC é totalmente gratuito e não gera nenhum custo para você em nenhum canal.",
+    "citacoes": [
+     {
+      "artigo": "sac:8",
+      "trecho": "o acesso ao SAC será gratuito e o atendimento das demandas não acarretará qualquer ônus para o consumidor"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:43": {
+  "versao": "c916072c07bf8522",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Contratei pelo aplicativo. A empresa pode me obrigar a cancelar só por telefone?",
+  "buscados": [
+   "sac:20",
+   "comercio-eletronico:5",
+   "sac:16",
+   "cdc:49",
+   "sac:13"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O pedido de cancelamento deve ser feito pelos mesmos meios usados para a contratação, sendo proibido exigir outro canal.",
+    "citacoes": [
+     {
+      "artigo": "sac:20",
+      "trecho": "o pedido de cancelamento será recebido e processado pelo SAC e também por todos os meios e canais disponibilizados pelo fornecedor para a contratação, pelo mesmo menu eletrônico ou pela mesma modalidade de atendimento realizado por pessoa humana, conforme o caso, vedada a exigência de acesso a outro menu, atendente ou canal de atendimento"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:44": {
+  "versao": "9f6264503867aa84",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O SAC pode ficar tocando propaganda enquanto eu espero?",
+  "buscados": [
+   "sac:6",
+   "sac:19",
+   "sac:18",
+   "sac:8",
+   "sac:16"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Não é permitida a veiculação de propaganda durante o tempo de espera no SAC.",
+    "citacoes": [
+     {
+      "artigo": "sac:6",
+      "trecho": "a veiculação, em qualquer etapa do atendimento, inclusive durante o tempo de espera, de mensagens publicitárias nos canais do SAC"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:45": {
+  "versao": "9bf14fec95a15762",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Qual é o tempo máximo de espera pra falar com um atendente no telefone?",
+  "buscados": [
+   "sac:15",
+   "sac:14",
+   "sac:16",
+   "sac:21",
+   "sac:13"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O tempo máximo de espera para falar com um atendente humano no telefone é de até vinte segundos para pelo menos 80% das demandas e de até trezentos segundos para o restante.",
+    "citacoes": [
+     {
+      "artigo": "sac:15",
+      "trecho": "o tempo máximo de espera para o contato direto com o atendente, quando essa opção for selecionada, será de até vinte segundos para, no mínimo, 80% (oitenta por cento) das demandas atendidas e de até trezentos segundos para as demais demandas"
+     }
+    ]
+   },
+   {
+    "texto": "Esse tempo máximo de espera não se aplica se houver alguma regra específica de órgãos ou agências reguladoras.",
+    "citacoes": [
+     {
+      "artigo": "sac:15",
+      "trecho": "Não se aplica o tempo máximo de espera de que trata o inciso I do caput na hipótese de haver regra específica disciplinada pelas agências ou pelos órgãos reguladores competentes."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas:46": {
+  "versao": "4b155ebb82921a3b",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Quantos dias a operadora tem pra concluir a portabilidade do meu número?",
+  "buscados": [
+   "sac:21",
+   "sac:15",
+   "sac:14",
+   "sac:16",
+   "sac:12"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas:47": {
+  "versao": "1ce7406c0dc74b89",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Meu voo atrasou quatro horas. A companhia aérea tem que me dar hotel?",
+  "buscados": [
+   "sac:14",
+   "sac:12",
+   "sac:15",
+   "sac:20",
+   "sac:21"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas:48": {
+  "versao": "e0abfe2f71c802e2",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Quantos quilos posso levar na bagagem de mão do avião?",
+  "buscados": [
+   "cdc:6",
+   "cdc:39",
+   "comercio-eletronico:9",
+   "cdc:77",
+   "comercio-eletronico:8"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas:49": {
+  "versao": "49a6f85ea6660a3b",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Qual é a carência máxima do plano de saúde pra parto?",
+  "buscados": [
+   "comercio-eletronico:9",
+   "sac:15",
+   "cdc:51",
+   "cdc:39",
+   "cdc:26"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas:50": {
+  "versao": "519ee3977af916c9",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Até que valor eu posso entrar no juizado especial sem advogado?",
+  "buscados": [
+   "cdc:87",
+   "cdc:93",
+   "cdc:116",
+   "cdc:5",
+   "cdc:79"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas:51": {
+  "versao": "b8422c8a9de6e2bd",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Caí no golpe do Pix. Em quantos dias o banco analisa o pedido de devolução?",
+  "buscados": [
+   "sac:21",
+   "sac:12",
+   "cdc:49",
+   "comercio-eletronico:5",
+   "sac:20"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas:52": {
+  "versao": "b03a950c7359229b",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Qual é o teto de juros do rotativo do cartão de crédito?",
+  "buscados": [
+   "cdc:54-B",
+   "cdc:52",
+   "cdc:54-G",
+   "cdc:51",
+   "cdc:54-D"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas:53": {
+  "versao": "78090633d05a8051",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Quanto eu pago de imposto numa compra de site do exterior?",
+  "buscados": [
+   "comercio-eletronico:2",
+   "comercio-eletronico:1",
+   "comercio-eletronico:3",
+   "comercio-eletronico:9",
+   "comercio-eletronico:6"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas:54": {
+  "versao": "8be76868a1ed73b8",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Estudante paga meia-entrada no cinema?",
+  "buscados": [
+   "cdc:42",
+   "cdc:6",
+   "comercio-eletronico:9",
+   "cdc:43",
+   "sac:11"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas:55": {
+  "versao": "7377bfea69d33ad8",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Qual é o telefone do Procon da minha cidade?",
+  "buscados": [
+   "sac:22",
+   "sac:14",
+   "sac:5",
+   "cdc:5",
+   "sac:16"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas:56": {
+  "versao": "e0db326c1e4cc7dc",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Qual é o passo a passo pra registrar queixa no consumidor.gov.br?",
+  "buscados": [
+   "sac:2",
+   "sac:18",
+   "sac:21",
+   "sac:5",
+   "sac:7"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas:57": {
+  "versao": "4bf6a58e3a3c3772",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Por quantos anos preciso guardar conta de luz paga?",
+  "buscados": [
+   "sac:18",
+   "sac:19",
+   "cdc:43",
+   "sac:21",
+   "cdc:26"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas:58": {
+  "versao": "377f67e1137ecb88",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Com quantos dias de antecedência tenho que avisar o dono pra sair do apartamento alugado?",
+  "buscados": [
+   "cdc:49",
+   "comercio-eletronico:9",
+   "comercio-eletronico:5",
+   "sac:20",
+   "cdc:40"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas:59": {
+  "versao": "af999dd4121f6ce9",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Fui demitido sem justa causa. Qual é a multa sobre o FGTS?",
+  "buscados": [
+   "cdc:57",
+   "cdc:77",
+   "cdc:52",
+   "comercio-eletronico:7",
+   "cdc:115"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas:60": {
+  "versao": "83f459bbe3fec4d5",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Quantos pontos na carteira dá avançar o sinal vermelho?",
+  "buscados": [
+   "cdc:59",
+   "cdc:68",
+   "cdc:57",
+   "cdc:56",
+   "cdc:63"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas-do-autor:1": {
+  "versao": "4bda1f5b4b1328d0",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O que é o Código de Defesa do Consumidor (CDC)?",
+  "buscados": [
+   "cdc:1",
+   "cdc:105",
+   "cdc:106",
+   "cdc:2",
+   "cdc:49"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O código estabelece normas de proteção e defesa do consumidor que são de ordem pública e interesse social.",
+    "citacoes": [
+     {
+      "artigo": "cdc:1",
+      "trecho": "O presente código estabelece normas de proteção e defesa do consumidor, de ordem pública e interesse social"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas-do-autor:2": {
+  "versao": "2c6c646f55ee76fd",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Quem é considerado consumidor segundo o CDC?",
+  "buscados": [
+   "cdc:2",
+   "cdc:3",
+   "cdc:29",
+   "cdc:17",
+   "cdc:105"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Consumidor é toda pessoa física ou jurídica que adquire ou utiliza produto ou serviço como destinatário final.",
+    "citacoes": [
+     {
+      "artigo": "cdc:2",
+      "trecho": "Consumidor é toda pessoa física ou jurídica que adquire ou utiliza produto ou serviço como destinatário final"
+     }
+    ]
+   },
+   {
+    "texto": "Equipara-se a consumidor a coletividade de pessoas que haja intervindo nas relações de consumo.",
+    "citacoes": [
+     {
+      "artigo": "cdc:2",
+      "trecho": "Equipara-se a consumidor a coletividade de pessoas, ainda que indetermináveis, que haja intervindo nas relações de consumo"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas-do-autor:3": {
+  "versao": "1ae9e49788e8ac3e",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Quem é considerado fornecedor?",
+  "buscados": [
+   "cdc:3",
+   "comercio-eletronico:4",
+   "cdc:18",
+   "cdc:39",
+   "cdc:14"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Fornecedor é toda pessoa física ou jurídica, pública ou privada, nacional ou estrangeira, bem como os entes despersonalizados.",
+    "citacoes": [
+     {
+      "artigo": "cdc:3",
+      "trecho": "Fornecedor é toda pessoa física ou jurídica, pública ou privada, nacional ou estrangeira, bem como os entes despersonalizados"
+     }
+    ]
+   },
+   {
+    "texto": "Eles também desenvolvem atividade de produção, montagem, criação, construção, transformação, importação, exportação, distribuição ou comercialização de produtos ou prestação de serviços.",
+    "citacoes": [
+     {
+      "artigo": "cdc:3",
+      "trecho": "que desenvolvem atividade de produção, montagem, criação, construção, transformação, importação, exportação, distribuição ou comercialização de produtos ou prestação de serviços."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas-do-autor:4": {
+  "versao": "d3e3140378d66582",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Qual é o principal objetivo do Código de Defesa do Consumidor?",
+  "buscados": [
+   "cdc:1",
+   "cdc:4",
+   "cdc:106",
+   "sac:1",
+   "cdc:83"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O código estabelece normas de proteção e defesa do consumidor que são de ordem pública e interesse social.",
+    "citacoes": [
+     {
+      "artigo": "cdc:1",
+      "trecho": "O presente código estabelece normas de proteção e defesa do consumidor, de ordem pública e interesse social"
+     }
+    ]
+   },
+   {
+    "texto": "A política de relações de consumo tem como objetivo atender às necessidades dos consumidores, respeitar sua dignidade, saúde e segurança, proteger seus interesses econômicos, melhorar sua qualidade de vida e garantir transparência e harmonia.",
+    "citacoes": [
+     {
+      "artigo": "cdc:4",
+      "trecho": "A Política Nacional das Relações de Consumo tem por objetivo o atendimento das necessidades dos consumidores, o respeito à sua dignidade, saúde e segurança, a proteção de seus interesses econômicos, a melhoria da sua qualidade de vida, bem como a transparência e harmonia das relações de consumo"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas-do-autor:5": {
+  "versao": "73de946fccc8e335",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O consumidor tem direito de trocar um produto sem defeito simplesmente porque não gostou?",
+  "buscados": [
+   "cdc:49",
+   "comercio-eletronico:5",
+   "cdc:18",
+   "cdc:35",
+   "cdc:19"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O consumidor pode desistir da compra no prazo de 7 dias quando a contratação ocorrer fora do estabelecimento comercial.",
+    "citacoes": [
+     {
+      "artigo": "cdc:49",
+      "trecho": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial, especialmente por telefone ou a domicílio."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas-do-autor:6": {
+  "versao": "165900b387f6d9c0",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Qual é o prazo para reclamar de um produto com defeito não aparente (vício oculto)?",
+  "buscados": [
+   "cdc:26",
+   "cdc:27",
+   "cdc:18",
+   "cdc:21",
+   "cdc:19"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito.",
+    "citacoes": [
+     {
+      "artigo": "cdc:26",
+      "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas-do-autor:7": {
+  "versao": "1549fbc9bc48dfdc",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Em compras realizadas pela internet, quantos dias o consumidor tem para desistir da compra?",
+  "buscados": [
+   "cdc:49",
+   "comercio-eletronico:5",
+   "comercio-eletronico:4",
+   "comercio-eletronico:1",
+   "comercio-eletronico:6"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Você tem o prazo de 7 dias para desistir da compra quando ela ocorre fora do estabelecimento comercial.",
+    "citacoes": [
+     {
+      "artigo": "cdc:49",
+      "trecho": "no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas-do-autor:8": {
+  "versao": "286ee60f8c19f566",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O que é venda casada? Ela é permitida?",
+  "buscados": [
+   "cdc:39",
+   "cdc:54-F",
+   "cdc:33",
+   "cdc:54-C",
+   "cdc:54-G"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "A venda casada é uma prática abusiva que condiciona o fornecimento de um produto ou serviço ao de outro.",
+    "citacoes": [
+     {
+      "artigo": "cdc:39",
+      "trecho": "condicionar o fornecimento de produto ou de serviço ao fornecimento de outro produto ou serviço"
+     }
+    ]
+   },
+   {
+    "texto": "Essa prática é expressamente proibida pelo Código de Defesa do Consumidor.",
+    "citacoes": [
+     {
+      "artigo": "cdc:39",
+      "trecho": "É vedado ao fornecedor de produtos ou serviços, dentre outras práticas abusivas"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas-do-autor:9": {
+  "versao": "0535f4b6e1b9a234",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Uma loja pode se recusar a trocar um produto que apresentou defeito?",
+  "buscados": [
+   "cdc:18",
+   "cdc:35",
+   "cdc:21",
+   "cdc:39",
+   "cdc:19"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Se o defeito não for consertado em até trinta dias, você pode exigir a troca por outro produto igual, a devolução do dinheiro ou um desconto no preço.",
+    "citacoes": [
+     {
+      "artigo": "cdc:18",
+      "trecho": "Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha:"
+     },
+     {
+      "artigo": "cdc:18",
+      "trecho": "I - a substituição do produto por outro da mesma espécie, em perfeitas condições de uso;"
+     },
+     {
+      "artigo": "cdc:18",
+      "trecho": "II - a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos;"
+     },
+     {
+      "artigo": "cdc:18",
+      "trecho": "III - o abatimento proporcional do preço."
+     }
+    ]
+   },
+   {
+    "texto": "O prazo de trinta dias para o conserto pode ser alterado por acordo entre as partes para um período entre sete e cento e oitenta dias.",
+    "citacoes": [
+     {
+      "artigo": "cdc:18",
+      "trecho": "Poderão as partes convencionar a redução ou ampliação do prazo previsto no parágrafo anterior, não podendo ser inferior a sete nem superior a cento e oitenta dias."
+     }
+    ]
+   },
+   {
+    "texto": "Você pode usar essas alternativas de imediato se o defeito for tão grande que compromete a qualidade do produto ou se tratar de um produto essencial.",
+    "citacoes": [
+     {
+      "artigo": "cdc:18",
+      "trecho": "O consumidor poderá fazer uso imediato das alternativas do § 1º deste artigo sempre que, em razão da extensão do vício, a substituição das partes viciadas puder comprometer a qualidade ou características do produto, diminuir-lhe o valor ou se tratar de produto essencial."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas-do-autor:10": {
+  "versao": "74f719fbe34afb8d",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O que acontece quando um produto apresenta defeito e não é consertado no prazo legal?",
+  "buscados": [
+   "cdc:18",
+   "cdc:21",
+   "cdc:26",
+   "cdc:27",
+   "cdc:12"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Se o vício não for consertado em até trinta dias, você pode escolher entre trocar o produto por outro igual, receber o dinheiro de volta ou ter um desconto no preço.",
+    "citacoes": [
+     {
+      "artigo": "cdc:18",
+      "trecho": "Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha:"
+     },
+     {
+      "artigo": "cdc:18",
+      "trecho": "I - a substituição do produto por outro da mesma espécie, em perfeitas condições de uso;"
+     },
+     {
+      "artigo": "cdc:18",
+      "trecho": "II - a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos;"
+     },
+     {
+      "artigo": "cdc:18",
+      "trecho": "III - o abatimento proporcional do preço."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas-do-autor:11": {
+  "versao": "c78d303748a5760d",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O consumidor pode exigir nota fiscal ao realizar uma compra?",
+  "buscados": [
+   "cdc:39",
+   "comercio-eletronico:2",
+   "cdc:42-A",
+   "sac:18",
+   "cdc:43"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas-do-autor:12": {
+  "versao": "9abdc06475e5e2a7",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Uma empresa pode divulgar o preço de um produto e cobrar outro no caixa?",
+  "buscados": [
+   "cdc:41",
+   "cdc:39",
+   "cdc:35",
+   "cdc:66",
+   "comercio-eletronico:2"
+  ],
+  "afirmacoes": [],
+  "problemas": []
+ },
+ "perguntas-do-autor:13": {
+  "versao": "bfff3509831d36bf",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O que é propaganda enganosa?",
+  "buscados": [
+   "cdc:37",
+   "cdc:67",
+   "cdc:66",
+   "cdc:68",
+   "cdc:60"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "Propaganda enganosa é qualquer informação publicitária inteiramente falsa ou que omita dados essenciais, sendo capaz de induzir o consumidor ao erro sobre o produto ou serviço.",
+    "citacoes": [
+     {
+      "artigo": "cdc:37",
+      "trecho": "É enganosa qualquer modalidade de informação ou comunicação de caráter publicitário, inteira ou parcialmente falsa, ou, por qualquer outro modo, mesmo por omissão, capaz de induzir em erro o consumidor a respeito da natureza, características, qualidade, quantidade, propriedades, origem, preço e quaisquer outros dados sobre produtos e serviços."
+     },
+     {
+      "artigo": "cdc:37",
+      "trecho": "a publicidade é enganosa por omissão quando deixar de informar sobre dado essencial do produto ou serviço"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas-do-autor:14": {
+  "versao": "4c32810cbb4a59aa",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "O consumidor pode ser cobrado por uma dívida que já pagou?",
+  "buscados": [
+   "cdc:42",
+   "cdc:104-A",
+   "cdc:104-C",
+   "cdc:54-G",
+   "cdc:42-A"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O consumidor que for cobrado em uma quantia indevida tem o direito de receber o valor pago em dobro, com correção monetária e juros legais, a menos que ocorra um engano justificável.",
+    "citacoes": [
+     {
+      "artigo": "cdc:42",
+      "trecho": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável."
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ },
+ "perguntas-do-autor:15": {
+  "versao": "80a731c74199c4ad",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Qual órgão pode ajudar o consumidor a resolver problemas com empresas?",
+  "buscados": [
+   "cdc:106",
+   "cdc:5",
+   "cdc:104-C",
+   "sac:22",
+   "sac:7"
+  ],
+  "afirmacoes": [
+   {
+    "texto": "O poder público conta com delegacias de polícia especializadas no atendimento de consumidores vítimas de infrações penais de consumo.",
+    "citacoes": [
+     {
+      "artigo": "cdc:5",
+      "trecho": "criação de delegacias de polícia especializadas no atendimento de consumidores vítimas de infrações penais de consumo"
+     }
+    ]
+   },
+   {
+    "texto": "O Ministério Público possui Promotorias de Justiça de Defesa do Consumidor para a execução da Política Nacional das Relações de Consumo.",
+    "citacoes": [
+     {
+      "artigo": "cdc:5",
+      "trecho": "instituição de Promotorias de Justiça de Defesa do Consumidor, no âmbito do Ministério Público"
+     }
+    ]
+   }
+  ],
+  "problemas": []
+ }
+}

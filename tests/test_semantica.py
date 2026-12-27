@@ -67,7 +67,7 @@ def test_vetores_de_outro_texto_sao_recusados(tmp_path):
 
 
 def test_embeddings_mantem_a_ordem_entre_lotes_e_saem_com_tamanho_1(monkeypatch):
-    def enviar(corpo):
+    def enviar(modelo, metodo, corpo):
         textos = [p["content"]["parts"][0]["text"] for p in corpo["requests"]]
         return {"embeddings": [{"values": [int(t), 1]} for t in textos]}
 
@@ -89,11 +89,11 @@ def test_espera_e_tenta_de_novo_quando_passa_do_limite(monkeypatch):
     monkeypatch.setenv("GEMINI_API_KEY", "teste")
     monkeypatch.setattr(gemini.urllib.request, "urlopen", abrir)
     monkeypatch.setattr(gemini.time, "sleep", esperas.append)
-    assert gemini._enviar({}) == {"embeddings": []}
+    assert gemini._enviar("m", "metodo", {}) == {"embeddings": []}
     assert esperas == [gemini.ESPERAS[0]]
 
 
 def test_sem_chave_explica_o_que_falta(monkeypatch):
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
     with pytest.raises(gemini.ErroDoGemini, match="GEMINI_API_KEY"):
-        gemini._enviar({})
+        gemini._enviar("m", "metodo", {})

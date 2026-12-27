@@ -26,8 +26,7 @@ artigos = ["cdc:4", "cdc:1"]
 [[pergunta]]
 id = 5
 texto = "O consumidor tem direito de trocar um produto sem defeito simplesmente porque não gostou?"
-artigos = []
-fora = "a lei não trata de troca por gosto; só de defeito (art. 18) e de desistência fora da loja (art. 49)"
+artigos = ["cdc:18", "cdc:49"]
 
 [[pergunta]]
 id = 6

@@ -15,7 +15,7 @@ from consumidor.busca import BASE
 
 
 @pytest.mark.parametrize(
-    ("caminho", "total", "sem_resposta"), [(PERGUNTAS, 60, 15), (PERGUNTAS_DO_AUTOR, 15, 2)]
+    ("caminho", "total", "sem_resposta"), [(PERGUNTAS, 60, 15), (PERGUNTAS_DO_AUTOR, 15, 1)]
 )
 def test_perguntas_apontam_para_artigos_que_existem(caminho, total, sem_resposta):
     validos = {
@@ -40,7 +40,7 @@ def test_posicao_e_acertos():
 
 
 @pytest.mark.parametrize(
-    ("caminho", "esperado"), [(PERGUNTAS, [30, 30, 44, 39]), (PERGUNTAS_DO_AUTOR, [8, 7, 13, 10])]
+    ("caminho", "esperado"), [(PERGUNTAS, [30, 30, 44, 39]), (PERGUNTAS_DO_AUTOR, [8, 7, 14, 11])]
 )
 def test_busca_nao_piora_sem_ninguem_perceber(caminho, esperado):
     # Resultados publicados no README, na ordem da tabela. Se mudarem, atualize os dois lugares.

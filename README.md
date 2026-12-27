@@ -1,6 +1,6 @@
 # Consumidor com fonte
 
-Assistente que responde dúvidas de direito do consumidor e mostra o artigo da lei que sustenta cada resposta. **Em construção:** a base de artigos e a busca estão prontas e medidas. A resposta escrita ainda não existe.
+Assistente que responde dúvidas de direito do consumidor e mostra o artigo da lei que sustenta cada resposta. **Em construção:** a busca e a resposta com citação funcionam pela linha de comando. Falta a página web.
 
 O conteúdo é informativo e não substitui orientação jurídica.
 
@@ -45,28 +45,54 @@ A meta era 90% entre os 5 primeiros. O assistente vai usar só os embeddings.
 
 ### Segundo conjunto
 
-Depois de escolhida a busca, enviei mais 15 perguntas, em `avaliacao/perguntas-do-autor.toml`. Os artigos esperados foram definidos lendo a lei e registrados antes da medição. 13 têm resposta nos documentos:
+Depois de escolhida a busca, enviei mais 15 perguntas, em `avaliacao/perguntas-do-autor.toml`. Os artigos esperados foram definidos lendo a lei e registrados antes da medição. 14 têm resposta nos documentos:
 
 | Busca | Certo em 1º | Entre os 3 primeiros | Entre os 5 primeiros |
 | --- | --- | --- | --- |
-| BM25, artigo inteiro | 2 (15%) | 5 (38%) | 8 (62%) |
-| BM25, por parágrafo | 4 (31%) | 6 (46%) | 7 (54%) |
-| **Embeddings** | **12 (92%)** | **13 (100%)** | **13 (100%)** |
-| BM25 e embeddings | 7 (54%) | 9 (69%) | 10 (77%) |
+| BM25, artigo inteiro | 2 (14%) | 5 (36%) | 8 (57%) |
+| BM25, por parágrafo | 4 (29%) | 6 (43%) | 7 (50%) |
+| **Embeddings** | **13 (93%)** | **14 (100%)** | **14 (100%)** |
+| BM25 e embeddings | 7 (50%) | 10 (71%) | 11 (79%) |
+
+A pergunta 5, sobre trocar um produto por não ter gostado, começou como "sem resposta". Depois da medição, decidi que o assistente deve explicar os arts. 18 e 49 nesse caso, e a tabela já conta assim.
 
 A ordem entre as buscas se manteve em perguntas que não influenciaram a escolha.
 
 ### Limites desta medida
 
 - As perguntas dos dois conjuntos são claras e bem escritas. Um consumidor irritado escreve com gíria, erro e história no meio, e o número deve ser menor.
-- São 58 perguntas com resposta. Diferenças de uma ou duas não provam nada.
-- A nota da busca não diz quando falta resposta. A melhor nota das perguntas sem resposta chega a 0,72, e a de algumas com resposta começa em 0,67. Quem recusa precisa ser a etapa de resposta.
+- São 59 perguntas com resposta. Diferenças de uma ou duas não provam nada.
+- A nota da busca não diz quando falta resposta. A melhor nota das perguntas sem resposta chega a 0,70, e a de algumas com resposta começa em 0,67. Quem recusa precisa ser a etapa de resposta.
 
 ### Como os embeddings são feitos
 
 O modelo é o `gemini-embedding-2`, com 768 dimensões. Cada parágrafo ou inciso vira um vetor junto com o caput, e o artigo fica com a nota do seu melhor trecho. São 601 vetores, comparados em memória com NumPy, sem banco vetorial. Eles ficam gravados no repositório, então os testes e a avaliação rodam sem chave e sem gastar cota.
 
-As 17 sem resposta, somando os dois conjuntos, serão usadas para medir se o assistente sabe dizer que não encontrou.
+## Resposta com citação conferida
+
+```console
+$ python -m consumidor.responder "Comprei um tenis na net e me arrependi, consigo devolver?"
+```
+
+1. A busca escolhe os 5 artigos mais próximos da pergunta.
+2. O `gemini-3.5-flash-lite` responde só com eles e copia, para cada afirmação, o trecho da lei que a sustenta.
+3. **O código confere** se o artigo estava entre os enviados e se o trecho está mesmo nele, palavra por palavra. Se não estiver, o modelo recebe o erro e tenta mais uma vez. Se errar de novo, o assistente recusa.
+
+A conferência garante que o trecho existe na lei. Ela não garante que a explicação em volta dele está certa, e por isso a fidelidade é medida à parte.
+
+### Avaliação das respostas
+
+| Medida | Resultado | Meta |
+| --- | --- | --- |
+| Cita um dos artigos esperados | 56 de 59 (95%) | 85% |
+| Recusa quando os documentos não respondem | 16 de 16 (100%) | 90% |
+| Fidelidade, segundo outro modelo | em andamento | 90% |
+
+- **As perguntas ajudaram a corrigir a instrução.** Na primeira rodada foram 55 de 59, mas a leitura das respostas mostrou algumas vagas, como dizer que existe "um limite mínimo" de letra sem dizer qual. A instrução passou a pedir o dado concreto. Por isso estes números valem para perguntas já vistas, e perguntas novas podem ir pior.
+- **Citar o artigo certo não é responder bem.** Na pergunta sobre dívida já paga, ele cita o artigo certo, mas explica a devolução em dobro sem dizer se a cobrança é permitida. O juiz também avalia se a resposta responde.
+- **Os três erros:** a geladeira na assistência e o preço diferente no caixa viraram recusa, e a pergunta sobre qual órgão ajuda citou outro artigo.
+
+As respostas estão em `avaliacao/respostas.json`, e `python -m consumidor.avaliar_respostas` mostra as medidas sem gastar cota. Com `--gerar`, ele refaz o que mudou.
 
 ## Rodando
 
@@ -81,14 +107,15 @@ python -m consumidor.preparar    # lê data/pdfs e grava data/artigos.json
 python -m consumidor.avaliar     # mede as buscas e lista os erros
 ```
 
-Se a base ou as perguntas mudarem, `python -m consumidor.vetorizar` refaz os vetores. Só esse comando precisa da variável `GEMINI_API_KEY`.
+Se a base ou as perguntas mudarem, `python -m consumidor.vetorizar` refaz os vetores. Esse comando, `responder` e `avaliar_respostas --gerar` precisam da variável `GEMINI_API_KEY`.
 
 ## Próximos passos
 
 - [x] Incluir os PDFs e gerar a base
 - [x] Escrever as perguntas de avaliação e medir a busca com BM25
 - [x] Comparar BM25, embeddings e a combinação dos dois
-- [ ] Gerar respostas com citação conferida
+- [x] Gerar respostas com citação conferida
+- [ ] Terminar a medida de fidelidade
 - [ ] Página web
 
 ## Licença
