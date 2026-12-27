@@ -10,10 +10,14 @@ import tomllib
 from dataclasses import dataclass
 from pathlib import Path
 
+import numpy as np
+
 from .busca import BuscaBM25
+from .gemini import como_pergunta
+from .semantica import BuscaCombinada, BuscaSemantica, ler_vetores
 
 PERGUNTAS = Path(__file__).resolve().parent.parent / "avaliacao" / "perguntas.toml"
-MODOS = {"artigo": "BM25, artigo inteiro", "paragrafo": "BM25, por parágrafo"}
+VETORES_DAS_PERGUNTAS = PERGUNTAS.with_name("perguntas.npz")
 
 
 @dataclass(frozen=True)
@@ -44,10 +48,27 @@ def acertos(medidas: list[Medida], ate: int) -> int:
     return sum(m.posicao is not None and m.posicao <= ate for m in medidas)
 
 
+def vetores_das_perguntas(perguntas: list[dict]) -> dict[str, np.ndarray]:
+    textos = [p["texto"] for p in perguntas]
+    vetores = ler_vetores(VETORES_DAS_PERGUNTAS, [como_pergunta(t) for t in textos])
+    return dict(zip(textos, vetores, strict=True))
+
+
+def buscas(perguntas: list[dict]) -> dict:
+    bm25 = BuscaBM25.da_base()
+    semantica = BuscaSemantica.da_base(vetores_das_perguntas(perguntas).__getitem__)
+    return {
+        "BM25, artigo inteiro": BuscaBM25.da_base(modo="artigo"),
+        "BM25, por parágrafo": bm25,
+        "Embeddings": semantica,
+        "BM25 e embeddings": BuscaCombinada(bm25, semantica),
+    }
+
+
 def main() -> None:
     perguntas = ler_perguntas()
-    for modo, nome in MODOS.items():
-        medidas = medir(BuscaBM25.da_base(modo=modo), perguntas)
+    for nome, busca in buscas(perguntas).items():
+        medidas = medir(busca, perguntas)
         total = len(medidas)
         print(f"\n{nome} ({total} perguntas)")
         for ate in (1, 3, 5):

@@ -28,16 +28,28 @@ O art. 57 do CDC está com a redação da Medida Provisória 1.393/2026. O Congr
 
 São 60 perguntas em `avaliacao/perguntas.toml`: 45 que os documentos respondem, cada uma com o artigo esperado, e 15 que eles não respondem. Elas foram registradas no repositório antes de a busca existir.
 
-Primeira medição, com as 45 que têm resposta:
+Resultado com as 45 que têm resposta:
 
 | Busca | Certo em 1º | Entre os 3 primeiros | Entre os 5 primeiros |
 | --- | --- | --- | --- |
 | BM25, artigo inteiro | 19 (42%) | 27 (60%) | 30 (67%) |
 | BM25, por parágrafo | 21 (47%) | 27 (60%) | 30 (67%) |
+| **Embeddings** | **44 (98%)** | **44 (98%)** | **44 (98%)** |
+| BM25 e embeddings | 29 (64%) | 35 (78%) | 39 (87%) |
 
-A meta é 90% entre os 5 primeiros, então o BM25 sozinho não basta. Ele só acha palavras iguais, e quem reclama não fala como a lei: a pergunta diz "pedir o dinheiro de volta" e o artigo diz "restituição da quantia paga". A próxima etapa testa embeddings, que comparam o sentido.
+A meta era 90% entre os 5 primeiros. O assistente vai usar só os embeddings.
 
-Não acrescentei sinônimos tirados dessas perguntas, porque isso aumentaria o número sem melhorar a busca para perguntas novas. Com 45 perguntas, uma diferença de uma ou duas não prova que um jeito é melhor que o outro.
+- **O BM25 erra pelo vocabulário.** Ele só acha palavras iguais, e quem reclama não fala como a lei: a pergunta diz "pedir o dinheiro de volta" e o artigo diz "restituição da quantia paga". Os embeddings comparam o sentido.
+- **Combinar as duas piorou.** A fusão por posição dá o mesmo peso às duas buscas, e aqui uma é muito mais fraca. Não ajustei os pesos, porque com 45 perguntas isso seria ajustar a busca à prova.
+- **O erro que sobrou** é o da geladeira há mais de 30 dias na assistência. O art. 18 fala em "vício" não "sanado" e ficou logo atrás de outros com nota quase igual.
+
+**Limite desta medida:** as perguntas foram escritas por quem tinha acabado de ler os artigos, então são mais diretas do que as de um consumidor de verdade. Os 98% valem para estas perguntas, e o número com perguntas de outras pessoas deve ser menor.
+
+A nota da busca não basta para saber quando não há resposta: a melhor nota das 15 perguntas sem resposta chega a 0,69, e a de algumas com resposta começa em 0,67. Quem recusa precisa ser a etapa de resposta.
+
+### Como os embeddings são feitos
+
+O modelo é o `gemini-embedding-2`, com 768 dimensões. Cada parágrafo ou inciso vira um vetor junto com o caput, e o artigo fica com a nota do seu melhor trecho. São 601 vetores, comparados em memória com NumPy, sem banco vetorial. Eles ficam gravados no repositório, então os testes e a avaliação rodam sem chave e sem gastar cota.
 
 As 15 sem resposta serão usadas para medir se o assistente sabe dizer que não encontrou.
 
@@ -51,14 +63,16 @@ source .venv/bin/activate        # no Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt
 pytest
 python -m consumidor.preparar    # lê data/pdfs e grava data/artigos.json
-python -m consumidor.avaliar     # mede a busca e lista os erros
+python -m consumidor.avaliar     # mede as buscas e lista os erros
 ```
+
+Se a base ou as perguntas mudarem, `python -m consumidor.vetorizar` refaz os vetores. Só esse comando precisa da variável `GEMINI_API_KEY`.
 
 ## Próximos passos
 
 - [x] Incluir os PDFs e gerar a base
 - [x] Escrever as perguntas de avaliação e medir a busca com BM25
-- [ ] Comparar BM25, embeddings e a combinação dos dois
+- [x] Comparar BM25, embeddings e a combinação dos dois
 - [ ] Gerar respostas com citação conferida
 - [ ] Página web
 

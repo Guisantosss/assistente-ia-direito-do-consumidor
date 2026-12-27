@@ -1,7 +1,7 @@
 import json
 
-from consumidor.avaliar import Medida, acertos, ler_perguntas, medir
-from consumidor.busca import BASE, BuscaBM25
+from consumidor.avaliar import Medida, acertos, buscas, ler_perguntas, medir
+from consumidor.busca import BASE
 
 
 def test_perguntas_apontam_para_artigos_que_existem():
@@ -27,5 +27,12 @@ def test_posicao_e_acertos():
 
 
 def test_busca_nao_piora_sem_ninguem_perceber():
-    # Resultado de quando a busca foi criada. Se subir, atualize aqui e no README.
-    assert acertos(medir(BuscaBM25.da_base(), ler_perguntas()), 5) >= 30
+    # Resultados publicados no README. Se um deles mudar, atualize os dois lugares.
+    perguntas = ler_perguntas()
+    certos = {nome: acertos(medir(b, perguntas), 5) for nome, b in buscas(perguntas).items()}
+    assert certos == {
+        "BM25, artigo inteiro": 30,
+        "BM25, por parágrafo": 30,
+        "Embeddings": 44,
+        "BM25 e embeddings": 39,
+    }

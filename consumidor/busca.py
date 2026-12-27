@@ -69,18 +69,30 @@ def _trechos(registro: dict, modo: str) -> list[str]:
     return [caput] + [f"{caput} {p}" for p in resto]
 
 
+def trechos_da_base(registros: list[dict], modo: str = "paragrafo") -> list[tuple[dict, str]]:
+    """Os trechos que entram no índice, cada um com o artigo de onde saiu. Vetados ficam fora."""
+    return [(r, t) for r in registros if not r["vetado"] for t in _trechos(r, modo)]
+
+
+def melhores_artigos(donos: list[tuple[str, str]], notas, k: int) -> list[Resultado]:
+    """Cada artigo fica com a nota do seu melhor trecho. Nota zero ou negativa não conta."""
+    melhores: dict[tuple[str, str], float] = {}
+    for dono, nota in zip(donos, notas, strict=True):
+        if nota > 0:
+            melhores[dono] = max(nota, melhores.get(dono, 0.0))
+    ordem = sorted(melhores.items(), key=lambda item: -item[1])
+    return [Resultado(doc, artigo, float(nota)) for (doc, artigo), nota in ordem[:k]]
+
+
 class BuscaBM25:
     def __init__(self, registros: list[dict], modo: str = "paragrafo"):
         if modo not in ("artigo", "paragrafo"):
             raise ValueError(f"modo desconhecido: {modo}")
         self._donos: list[tuple[str, str]] = []
         corpus = []
-        for registro in registros:
-            if registro["vetado"]:
-                continue
-            for trecho in _trechos(registro, modo):
-                self._donos.append((registro["documento"], registro["artigo"]))
-                corpus.append(termos(trecho))
+        for registro, trecho in trechos_da_base(registros, modo):
+            self._donos.append((registro["documento"], registro["artigo"]))
+            corpus.append(termos(trecho))
         if not corpus:
             raise ValueError("a base de artigos está vazia")
         self._bm25 = BM25Okapi(corpus)
@@ -90,9 +102,4 @@ class BuscaBM25:
         return cls(json.loads(caminho.read_text("utf-8")), modo)
 
     def buscar(self, pergunta: str, k: int = 5) -> list[Resultado]:
-        melhores: dict[tuple[str, str], float] = {}
-        for dono, nota in zip(self._donos, self._bm25.get_scores(termos(pergunta))):
-            if nota > 0:
-                melhores[dono] = max(nota, melhores.get(dono, 0.0))
-        ordem = sorted(melhores.items(), key=lambda item: -item[1])
-        return [Resultado(doc, artigo, float(nota)) for (doc, artigo), nota in ordem[:k]]
+        return melhores_artigos(self._donos, self._bm25.get_scores(termos(pergunta)), k)
