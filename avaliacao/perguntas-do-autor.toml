@@ -1,0 +1,81 @@
+# Segundo conjunto: perguntas do autor do projeto, escritas sem consultar a lei.
+#
+# Os artigos esperados foram definidos lendo a lei e registrados antes de medir a busca com
+# elas. As regras são as mesmas de perguntas.toml.
+
+[[pergunta]]
+id = 1
+texto = "O que é o Código de Defesa do Consumidor (CDC)?"
+artigos = ["cdc:1"]
+
+[[pergunta]]
+id = 2
+texto = "Quem é considerado consumidor segundo o CDC?"
+artigos = ["cdc:2"]
+
+[[pergunta]]
+id = 3
+texto = "Quem é considerado fornecedor?"
+artigos = ["cdc:3"]
+
+[[pergunta]]
+id = 4
+texto = "Qual é o principal objetivo do Código de Defesa do Consumidor?"
+artigos = ["cdc:4", "cdc:1"]
+
+[[pergunta]]
+id = 5
+texto = "O consumidor tem direito de trocar um produto sem defeito simplesmente porque não gostou?"
+artigos = []
+fora = "a lei não trata de troca por gosto; só de defeito (art. 18) e de desistência fora da loja (art. 49)"
+
+[[pergunta]]
+id = 6
+texto = "Qual é o prazo para reclamar de um produto com defeito não aparente (vício oculto)?"
+artigos = ["cdc:26"]
+
+[[pergunta]]
+id = 7
+texto = "Em compras realizadas pela internet, quantos dias o consumidor tem para desistir da compra?"
+artigos = ["cdc:49"]
+
+[[pergunta]]
+id = 8
+texto = "O que é venda casada? Ela é permitida?"
+artigos = ["cdc:39"]
+
+[[pergunta]]
+id = 9
+texto = "Uma loja pode se recusar a trocar um produto que apresentou defeito?"
+artigos = ["cdc:18"]
+
+[[pergunta]]
+id = 10
+texto = "O que acontece quando um produto apresenta defeito e não é consertado no prazo legal?"
+artigos = ["cdc:18"]
+
+[[pergunta]]
+id = 11
+texto = "O consumidor pode exigir nota fiscal ao realizar uma compra?"
+artigos = []
+fora = "nenhum dos documentos fala de nota fiscal"
+
+[[pergunta]]
+id = 12
+texto = "Uma empresa pode divulgar o preço de um produto e cobrar outro no caixa?"
+artigos = ["cdc:30", "cdc:35"]
+
+[[pergunta]]
+id = 13
+texto = "O que é propaganda enganosa?"
+artigos = ["cdc:37"]
+
+[[pergunta]]
+id = 14
+texto = "O consumidor pode ser cobrado por uma dívida que já pagou?"
+artigos = ["cdc:42"]
+
+[[pergunta]]
+id = 15
+texto = "Qual órgão pode ajudar o consumidor a resolver problemas com empresas?"
+artigos = ["cdc:105", "cdc:106"]
