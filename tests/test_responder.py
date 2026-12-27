@@ -1,7 +1,9 @@
+from dataclasses import replace
+
 import pytest
 
-from consumidor.busca import Resultado
-from consumidor.responder import MAXIMO_DA_PERGUNTA, Assistente, conferir
+from consumidor.questoes import Achados
+from consumidor.responder import LIMITE, MAXIMO_DA_PERGUNTA, Assistente, conferir, em_texto
 
 REGISTROS = [
     {
@@ -24,7 +26,7 @@ REGISTROS = [
 
 class BuscaFixa:
     def buscar(self, pergunta, k):
-        return [Resultado("cdc", "49", 1.0)]
+        return Achados(["direito de arrependimento"], ["cdc:49"])
 
 
 class ModeloFalso:
@@ -37,9 +39,14 @@ class ModeloFalso:
         return self.saidas.pop(0)
 
 
-def saida(trecho, artigo="cdc:49"):
+def saida(trecho, artigo="cdc:49", texto="Pode.", perguntas=(), sem_resposta=()):
     citacao = {"artigo": artigo, "trecho": trecho}
-    return {"encontrou": True, "afirmacoes": [{"texto": "Pode.", "citacoes": [citacao]}]}
+    return {
+        "encontrou": True,
+        "afirmacoes": [{"tema": "Desistência", "texto": texto, "citacoes": [citacao]}],
+        "perguntas_ao_cliente": list(perguntas),
+        "sem_resposta": list(sem_resposta),
+    }
 
 
 CERTA = saida("desistir do contrato, no prazo de 7 dias")
@@ -70,7 +77,7 @@ def test_duas_citacoes_inventadas_viram_recusa():
 
 
 def test_modelo_que_nao_encontrou_vira_recusa():
-    resposta, _ = responder({"encontrou": False, "afirmacoes": CERTA["afirmacoes"]})
+    resposta, _ = responder(CERTA | {"encontrou": False})
     assert resposta.recusou
 
 
@@ -83,12 +90,47 @@ def test_modelo_que_nao_encontrou_vira_recusa():
     ],
 )
 def test_conferencia_recusa(trecho, artigo, problema):
-    textos = {"cdc:49": "O consumidor pode desistir do contrato, no prazo de 7 dias."}
-    assert problema in conferir(saida(trecho, artigo), textos)[0]
+    assert problema in conferir(saida(trecho, artigo), {"cdc:49": REGISTROS[0]})[0]
 
 
 def test_afirmacao_sem_citacao_e_recusada():
     assert conferir({"afirmacoes": [{"texto": "Pode.", "citacoes": []}]}, {})
+
+
+def test_sumula_que_o_modelo_sabe_de_memoria_e_recusada():
+    com_sumula = saida("desistir do contrato, no prazo de 7 dias", texto="Pode (Súmula 1 do STJ).")
+    resposta, modelo = responder(com_sumula, CERTA)
+    assert "súmula" in resposta.problemas[0]
+    assert resposta.afirmacoes == CERTA["afirmacoes"]
+
+
+def test_perguntas_ao_cliente_nao_viram_afirmacao_sobre_a_lei():
+    resposta, _ = responder(
+        saida(
+            "desistir do contrato, no prazo de 7 dias",
+            perguntas=["Quando o produto chegou?", "O prazo é de 30 dias."],
+        )
+    )
+    assert resposta.perguntas_ao_cliente == ["Quando o produto chegou?"]
+
+
+def test_texto_mostra_o_dispositivo_a_pagina_e_o_limite():
+    resposta, _ = responder(
+        saida("valores pagos serão devolvidos", sem_resposta=["Dano moral pela espera."])
+    )
+    texto = em_texto(resposta, {"cdc:49": REGISTROS[0]})
+    assert "Lei 8.078/1990, art. 49, parágrafo único (p. 1)" in texto
+    assert "- Dano moral pela espera." in texto
+    assert texto.endswith(LIMITE)
+
+
+def test_artigo_57_avisa_que_a_redacao_e_de_medida_provisoria():
+    resposta, _ = responder(CERTA)
+    citacao = resposta.afirmacoes[0]["citacoes"][0] | {"artigo": "cdc:57"}
+    com_aviso = replace(resposta, afirmacoes=[resposta.afirmacoes[0] | {"citacoes": [citacao]}])
+    assert "Atenção: Redação da Medida Provisória 1.393/2026" in em_texto(
+        com_aviso, {"cdc:57": REGISTROS[0]}
+    )
 
 
 def test_aspas_maiusculas_e_espacos_nao_derrubam_a_citacao():

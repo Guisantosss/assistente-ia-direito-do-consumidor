@@ -4,13 +4,16 @@
 
 [[documento]]
 id = "cdc"
-# O art. 57 traz a Medida Provisória 1.393/2026, que aguarda sanção até 11/01/2027. Baixar o CDC de novo depois disso.
 titulo = "Código de Defesa do Consumidor"
 norma = "Lei 8.078/1990"
 arquivo = "cdc.pdf"
 fonte = "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.pdf"
 ultimo_artigo = 119
 com_letra = ["11-A", "42-A", "54-A", "54-B", "54-C", "54-D", "54-E", "54-F", "54-G", "104-A", "104-B", "104-C"]
+
+# Aparece junto da citação. Baixar o CDC de novo depois de 11/01/2027 e tirar o aviso.
+[documento.avisos]
+"57" = "Redação da Medida Provisória 1.393/2026. Em 26/12/2026, a conversão em lei aguardava sanção até 11/01/2027. Confira o texto em vigor."
 
 [[documento]]
 id = "comercio-eletronico"

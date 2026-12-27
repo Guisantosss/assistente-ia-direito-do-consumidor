@@ -9,7 +9,7 @@ import json
 import sys
 from pathlib import Path
 
-from .avaliar import CONJUNTOS, ler_perguntas
+from .avaliar import CASOS, CONJUNTOS, ler_casos, ler_perguntas
 from .busca import BASE
 from .gemini import ErroDoGemini, como_pergunta, gerar_embeddings
 from .semantica import (
@@ -36,6 +36,7 @@ def main() -> int:
         for caminho in CONJUNTOS.values():
             textos = [como_pergunta(p["texto"]) for p in ler_perguntas(caminho)]
             atualizar(caminho.with_suffix(".npz"), textos)
+        atualizar(CASOS.with_suffix(".npz"), [como_pergunta(c["texto"]) for c in ler_casos()])
     except ErroDoGemini as erro:
         print(f"Erro: {erro}", file=sys.stderr)
         return 1

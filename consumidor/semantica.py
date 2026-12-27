@@ -73,7 +73,10 @@ class BuscaSemantica:
         return cls(registros, vetores, vetor_da_pergunta)
 
     def buscar(self, pergunta: str, k: int = 5) -> list[Resultado]:
-        return melhores_artigos(self._donos, self._vetores @ self._vetor_da_pergunta(pergunta), k)
+        return self.buscar_por_vetor(self._vetor_da_pergunta(pergunta), k)
+
+    def buscar_por_vetor(self, vetor: np.ndarray, k: int = 5) -> list[Resultado]:
+        return melhores_artigos(self._donos, self._vetores @ vetor, k)
 
 
 class BuscaCombinada:

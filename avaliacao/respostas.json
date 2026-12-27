@@ -1,123 +1,141 @@
 {
  "perguntas:1": {
-  "versao": "ca8fa08ac1edd668",
+  "versao": "ac16f54c35643cdf",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Comprei um tênis pela internet e me arrependi. Quantos dias eu tenho pra devolver?",
+  "buscas": [
+   "direito de arrependimento compra fora do estabelecimento prazo"
+  ],
   "buscados": [
    "cdc:49",
    "comercio-eletronico:5",
    "comercio-eletronico:1",
    "sac:21",
-   "comercio-eletronico:4"
-  ],
-  "afirmacoes": [
-   {
-    "texto": "Você pode desistir do contrato no prazo de 7 dias contados a partir da assinatura ou do recebimento do produto, caso a compra tenha ocorrido fora do estabelecimento comercial.",
-    "citacoes": [
-     {
-      "artigo": "cdc:49",
-      "trecho": "no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço"
-     },
-     {
-      "artigo": "cdc:49",
-      "trecho": "sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial"
-     }
-    ]
-   }
-  ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "A afirmação reproduz fielmente o prazo de 7 dias e as condições de contagem previstos no artigo 49 do CDC.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta informa com clareza o prazo legal para devolução após a compra pela internet.",
-   "responde": true
-  }
- },
- "perguntas:2": {
-  "versao": "baad581a490c50ca",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Se eu desistir de uma compra online, a loja tem que avisar o cartão pra não vir na fatura?",
-  "buscados": [
-   "comercio-eletronico:5",
-   "cdc:49",
    "comercio-eletronico:4",
-   "cdc:54-G",
-   "sac:20"
-  ],
-  "afirmacoes": [
-   {
-    "texto": "Sim, a loja deve avisar imediatamente a administradora do cartão de crédito sobre o seu arrependimento.",
-    "citacoes": [
-     {
-      "artigo": "comercio-eletronico:5",
-      "trecho": "O exercício do direito de arrependimento será comunicado imediatamente pelo fornecedor à instituição financeira ou à administradora do cartão de crédito ou similar"
-     }
-    ]
-   },
-   {
-    "texto": "Esse aviso serve para que a transação não seja lançada na fatura ou para que o valor seja devolvido caso já tenha sido cobrado.",
-    "citacoes": [
-     {
-      "artigo": "comercio-eletronico:5",
-      "trecho": "para que: I - a transação não seja lançada na fatura do consumidor; ou II - seja efetivado o estorno do valor, caso o lançamento na fatura já tenha sido realizado."
-     }
-    ]
-   }
-  ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "O artigo 5º, § 3º, determina a comunicação imediata pelo fornecedor à administradora do cartão.",
-     "sustentada": true
-    },
-    {
-     "motivo": "Os incisos I e II do § 3º estabelecem exatamente as finalidades de não lançamento ou estorno do valor.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta esclarece diretamente a obrigação da loja e a respectiva finalidade da comunicação ao cartão.",
-   "responde": true
-  }
- },
- "perguntas:3": {
-  "versao": "05616382778fbf3a",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Minha geladeira nova está há mais de 30 dias na assistência. Posso pedir o dinheiro de volta?",
-  "buscados": [
-   "sac:14",
-   "comercio-eletronico:5",
-   "cdc:49",
-   "cdc:20",
+   "comercio-eletronico:3",
+   "comercio-eletronico:6",
    "cdc:35"
   ],
-  "afirmacoes": [],
+  "afirmacoes": [
+   {
+    "tema": "Prazo para desistir de compra pela internet",
+    "texto": "Sim, você tem o prazo de 7 dias para desistir da compra, contados a partir da assinatura do contrato ou do recebimento do produto, já que a contratação ocorreu fora do estabelecimento comercial.",
+    "citacoes": [
+     {
+      "artigo": "cdc:49",
+      "trecho": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial"
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
+ },
+ "perguntas:2": {
+  "versao": "c59092f5ec1a5496",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Se eu desistir de uma compra online, a loja tem que avisar o cartão pra não vir na fatura?",
+  "buscas": [
+   "direito de arrependimento",
+   "restituição da quantia paga"
+  ],
+  "buscados": [
+   "comercio-eletronico:5",
+   "cdc:49",
+   "cdc:19",
+   "cdc:51",
+   "comercio-eletronico:4",
+   "comercio-eletronico:1",
+   "cdc:20",
+   "cdc:54-G"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Aviso ao cartão sobre direito de arrependimento",
+    "texto": "Sim, a loja tem que comunicar imediatamente a administradora do cartão de crédito para que a transação não seja lançada na fatura ou para que seja feito o estorno do valor pago.",
+    "citacoes": [
+     {
+      "artigo": "comercio-eletronico:5",
+      "trecho": "O exercício do direito de arrependimento será comunicado imediatamente pelo fornecedor à instituição financeira ou à administradora do cartão de crédito ou similar, para que:"
+     },
+     {
+      "artigo": "comercio-eletronico:5",
+      "trecho": "a transação não seja lançada na fatura do consumidor; ou"
+     },
+     {
+      "artigo": "comercio-eletronico:5",
+      "trecho": "seja efetivado o estorno do valor, caso o lançamento na fatura já tenha sido realizado."
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
+ },
+ "perguntas:3": {
+  "versao": "69555e39a14559ff",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Minha geladeira nova está há mais de 30 dias na assistência. Posso pedir o dinheiro de volta?",
+  "buscas": [
+   "vício do produto prazo trinta dias restituição da quantia paga"
+  ],
+  "buscados": [
+   "sac:14",
+   "cdc:19",
+   "comercio-eletronico:5",
+   "cdc:20",
+   "cdc:49",
+   "cdc:18",
+   "cdc:26",
+   "cdc:35"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Prazo de trinta dias para vício",
+    "texto": "Sim, você pode pedir o dinheiro de volta, pois a geladeira está na assistência há mais de trinta dias sem que o vício tenha sido sanado.",
+    "citacoes": [
+     {
+      "artigo": "cdc:18",
+      "trecho": "Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha"
+     },
+     {
+      "artigo": "cdc:18",
+      "trecho": "a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos"
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:4": {
-  "versao": "d15dc1da04376bc2",
+  "versao": "02267cb80d32804c",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Quanto tempo eu tenho pra reclamar de defeito numa televisão?",
+  "buscas": [
+   "decadência vício do produto"
+  ],
   "buscados": [
    "cdc:26",
    "cdc:27",
    "cdc:18",
    "cdc:49",
-   "sac:21"
+   "cdc:20",
+   "sac:21",
+   "cdc:24",
+   "cdc:21"
   ],
   "afirmacoes": [
    {
-    "texto": "O direito de reclamar por vícios aparentes ou de fácil constatação em produtos duráveis caduca em noventa dias, contados a partir da entrega efetiva do produto.",
+    "tema": "Prazo para reclamar de defeito em televisão",
+    "texto": "Sim, o consumidor tem noventa dias para reclamar de vícios em produtos duráveis, contados a partir da entrega efetiva.",
     "citacoes": [
      {
       "artigo": "cdc:26",
-      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis"
+      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis."
      },
      {
       "artigo": "cdc:26",
@@ -126,33 +144,31 @@
     ]
    }
   ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "O prazo de noventa dias para produtos duráveis e seu início na entrega estão previstos no artigo 26, II e § 1º, do CDC.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta informa o prazo decadencial específico aplicável a produtos duráveis como televisores.",
-   "responde": true
-  }
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
  },
  "perguntas:5": {
-  "versao": "11b30af2ddda7910",
+  "versao": "72ab8bde15648858",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O defeito só apareceu meses depois da compra. O prazo pra reclamar conta a partir de quando?",
+  "buscas": [
+   "decadência vício oculto prazo"
+  ],
   "buscados": [
    "cdc:26",
    "cdc:27",
    "cdc:18",
    "cdc:49",
-   "cdc:12"
+   "cdc:24",
+   "cdc:12",
+   "cdc:21",
+   "cdc:13"
   ],
   "afirmacoes": [
    {
-    "texto": "Se o problema for um vício oculto que apareceu meses depois, o prazo para reclamar começa a contar no momento em que o defeito fica evidenciado.",
+    "tema": "Prazo para vício oculto",
+    "texto": "Sim, tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito.",
     "citacoes": [
      {
       "artigo": "cdc:26",
@@ -161,68 +177,76 @@
     ]
    }
   ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "O artigo 26, § 3º, do CDC define que o prazo para vício oculto inicia-se quando o defeito fica evidenciado.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta esclarece a partir de qual marco temporal o prazo passa a ser contado em caso de vício oculto.",
-   "responde": true
-  }
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
  },
  "perguntas:6": {
-  "versao": "de1b48ace874dcfe",
+  "versao": "c76f5e27ba65adaf",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O celular explodiu e me queimou. O fabricante tem que pagar mesmo se não teve culpa?",
+  "buscas": [
+   "responsabilidade pelo fato do produto",
+   "responsabilidade objetiva do fabricante",
+   "reparação de danos por defeito do produto"
+  ],
   "buscados": [
    "cdc:12",
    "cdc:14",
    "cdc:13",
+   "cdc:18",
    "cdc:25",
-   "cdc:17"
+   "cdc:17",
+   "cdc:27",
+   "cdc:20"
   ],
   "afirmacoes": [
    {
-    "texto": "O fabricante responde pela reparação dos danos causados sem precisar provar culpa. Isso acontece porque o fabricante, o produtor, o construtor, nacional ou estrangeiro, e o importador respondem, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos.",
+    "tema": "Responsabilidade sem culpa por defeito",
+    "texto": "Sim, o fabricante responde pela reparação dos danos causados ao consumidor independentemente da existência de culpa, desde que o produto apresente defeito de fabricação ou segurança.",
     "citacoes": [
      {
       "artigo": "cdc:12",
       "trecho": "O fabricante, o produtor, o construtor, nacional ou estrangeiro, e o importador respondem, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos"
      }
     ]
+   },
+   {
+    "tema": "Exclusão de responsabilidade do fabricante",
+    "texto": "O fabricante só não será responsabilizado se provar que não colocou o produto no mercado, que o defeito inexiste ou que houve culpa exclusiva do consumidor ou de terceiro.",
+    "citacoes": [
+     {
+      "artigo": "cdc:12",
+      "trecho": "O fabricante, o construtor, o produtor ou importador só não será responsabilizado quando provar:"
+     }
+    ]
    }
   ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "O artigo 12 do CDC estabelece a responsabilidade objetiva do fabricante pelos danos causados por defeitos do produto.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta confirma a responsabilidade objetiva do fabricante independentemente da existência de culpa.",
-   "responde": true
-  }
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
  },
  "perguntas:7": {
-  "versao": "71a11b1649e7dd7c",
+  "versao": "44a90c687eeb2629",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Quantos anos eu tenho pra pedir indenização por um acidente causado por um produto?",
+  "buscas": [
+   "prescrição reparação de danos acidente de consumo"
+  ],
   "buscados": [
    "cdc:27",
    "cdc:12",
    "cdc:26",
    "cdc:100",
-   "cdc:14"
+   "cdc:14",
+   "cdc:18",
+   "cdc:13",
+   "cdc:101"
   ],
   "afirmacoes": [
    {
-    "texto": "O prazo para pedir a reparação pelos danos causados por fato do produto é de cinco anos, contados a partir do conhecimento do dano e de sua autoria.",
+    "tema": "Prazo para pedir indenização por acidente",
+    "texto": "Sim, prescreve em cinco anos a pretensão à reparação pelos danos causados por fato do produto, iniciando-se a contagem a partir do conhecimento do dano e de sua autoria.",
     "citacoes": [
      {
       "artigo": "cdc:27",
@@ -231,199 +255,191 @@
     ]
    }
   ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "O artigo 27 do CDC fixa o prazo prescricional de cinco anos contado do conhecimento do dano e da autoria.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta informa expressamente a quantidade de anos e o início da contagem do prazo prescricional.",
-   "responde": true
-  }
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
  },
  "perguntas:8": {
-  "versao": "6cbee5f5700b289a",
+  "versao": "0d5fda0fcd994757",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O pacote de arroz diz 5 quilos, mas veio com menos. O que eu posso exigir?",
+  "buscas": [
+   "vício de quantidade",
+   "abatimento proporcional do preço",
+   "restituição da quantia paga"
+  ],
   "buscados": [
    "cdc:19",
+   "cdc:20",
    "cdc:18",
+   "cdc:51",
+   "cdc:35",
+   "cdc:39",
+   "cdc:53",
+   "comercio-eletronico:5"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Opções do consumidor por vício de quantidade",
+    "texto": "Pode exigir o abatimento proporcional do preço, a complementação do peso ou medida, a substituição do produto por outro da mesma espécie, marca ou modelo sem os vícios, ou a restituição imediata da quantia paga com atualização monetária.",
+    "citacoes": [
+     {
+      "artigo": "cdc:19",
+      "trecho": "podendo o consumidor exigir, alternativamente e à sua escolha:"
+     },
+     {
+      "artigo": "cdc:19",
+      "trecho": "I - o abatimento proporcional do preço;"
+     },
+     {
+      "artigo": "cdc:19",
+      "trecho": "II - complementação do peso ou medida;"
+     },
+     {
+      "artigo": "cdc:19",
+      "trecho": "III - a substituição do produto por outro da mesma espécie, marca ou modelo, sem os aludidos vícios;"
+     },
+     {
+      "artigo": "cdc:19",
+      "trecho": "IV - a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos."
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
+ },
+ "perguntas:9": {
+  "versao": "9d5529fb856e8c18",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "A pintura que contratei ficou péssima. Posso exigir que refaçam sem pagar de novo?",
+  "buscas": [
+   "vício do serviço",
+   "execução adequada do serviço"
+  ],
+  "buscados": [
+   "cdc:20",
+   "cdc:22",
+   "cdc:18",
+   "comercio-eletronico:5",
+   "cdc:14",
+   "cdc:19",
+   "comercio-eletronico:6",
+   "cdc:40"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Reexecução de serviço com defeito",
+    "texto": "Sim, você pode exigir a reexecução do serviço sem custo adicional, porque o serviço ficou péssimo e apresenta vício de qualidade que diminui seu valor.",
+    "citacoes": [
+     {
+      "artigo": "cdc:20",
+      "trecho": "O fornecedor de serviços responde pelos vícios de qualidade que os tornem impróprios ao consumo ou lhes diminuam o valor"
+     },
+     {
+      "artigo": "cdc:20",
+      "trecho": "a reexecução dos serviços, sem custo adicional e quando cabível"
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
+ },
+ "perguntas:10": {
+  "versao": "89e3ff2ad4dee2f9",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "A oficina pode colocar peça usada no meu carro sem me avisar?",
+  "buscas": [
+   "vício do serviço",
+   "peça usada reparo automotivo"
+  ],
+  "buscados": [
+   "cdc:70",
+   "cdc:20",
+   "cdc:21",
+   "cdc:18",
+   "cdc:39",
+   "cdc:14",
+   "cdc:32",
+   "cdc:40"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Proibição de peças usadas sem autorização",
+    "texto": "Não pode ser empregada peça usada na reparação do carro sem a devida autorização do consumidor.",
+    "citacoes": [
+     {
+      "artigo": "cdc:21",
+      "trecho": "salvo, quanto a estes últimos, autorização em contrário do consumidor."
+     },
+     {
+      "artigo": "cdc:70",
+      "trecho": "Empregar na reparação de produtos, peça ou componentes de reposição usados, sem autorização do consumidor:"
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
+ },
+ "perguntas:11": {
+  "versao": "1100c19931f9b737",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Por quanto tempo vale o orçamento de um conserto?",
+  "buscas": [
+   "validade do orcamento"
+  ],
+  "buscados": [
+   "cdc:40",
+   "cdc:39",
+   "cdc:32",
+   "cdc:54-B",
+   "cdc:21",
+   "cdc:26",
+   "comercio-eletronico:9",
+   "cdc:27"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Validade do orçamento prévio",
+    "texto": "O orçamento do conserto vale por dez dias, contados a partir do seu recebimento pelo consumidor, desde que não haja estipulação em contrário.",
+    "citacoes": [
+     {
+      "artigo": "cdc:40",
+      "trecho": "Salvo estipulação em contrário, o valor orçado terá validade pelo prazo de dez dias, contado de seu recebimento pelo consumidor."
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
+ },
+ "perguntas:12": {
+  "versao": "95c2b55356ab6811",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "A oficina pode fazer o serviço sem me passar orçamento e sem eu autorizar?",
+  "buscas": [
+   "execução de serviço sem prévio orçamento"
+  ],
+  "buscados": [
+   "cdc:39",
+   "cdc:40",
+   "cdc:21",
+   "cdc:70",
+   "cdc:14",
    "cdc:20",
    "cdc:35",
    "cdc:41"
   ],
   "afirmacoes": [
    {
-    "texto": "Quando o conteúdo líquido do produto for inferior ao indicado na embalagem, você pode exigir o abatimento proporcional do preço.",
-    "citacoes": [
-     {
-      "artigo": "cdc:19",
-      "trecho": "o abatimento proporcional do preço"
-     }
-    ]
-   },
-   {
-    "texto": "Também é possível exigir a complementação do peso ou medida.",
-    "citacoes": [
-     {
-      "artigo": "cdc:19",
-      "trecho": "complementação do peso ou medida"
-     }
-    ]
-   },
-   {
-    "texto": "Você pode optar por substituir o produto por outro da mesma espécie, marca ou modelo, sem os vícios.",
-    "citacoes": [
-     {
-      "artigo": "cdc:19",
-      "trecho": "a substituição do produto por outro da mesma espécie, marca ou modelo, sem os aludidos vícios"
-     }
-    ]
-   },
-   {
-    "texto": "Outra opção é exigir a restituição imediata da quantia paga, com atualização monetária e sem prejuízo de perdas e danos.",
-    "citacoes": [
-     {
-      "artigo": "cdc:19",
-      "trecho": "a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos"
-     }
-    ]
-   }
-  ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "O artigo 19, I, do CDC prevê o abatimento proporcional do preço como direito de escolha do consumidor.",
-     "sustentada": true
-    },
-    {
-     "motivo": "A complementação do peso ou medida está prevista no artigo 19, II, do CDC.",
-     "sustentada": true
-    },
-    {
-     "motivo": "A substituição do produto por outro sem vícios é autorizada pelo artigo 19, III, do CDC.",
-     "sustentada": true
-    },
-    {
-     "motivo": "A restituição imediata da quantia paga e atualizada encontra respaldo no artigo 19, IV, do CDC.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta lista todas as alternativas cabíveis ao consumidor em caso de vício de quantidade.",
-   "responde": true
-  }
- },
- "perguntas:9": {
-  "versao": "bc262f815993e3ff",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "A pintura que contratei ficou péssima. Posso exigir que refaçam sem pagar de novo?",
-  "buscados": [
-   "cdc:20",
-   "cdc:18",
-   "comercio-eletronico:5",
-   "cdc:19",
-   "cdc:40"
-  ],
-  "afirmacoes": [
-   {
-    "texto": "Você pode exigir que o serviço seja refeito sem custo adicional quando houver falhas na qualidade.",
-    "citacoes": [
-     {
-      "artigo": "cdc:20",
-      "trecho": "podendo o consumidor exigir, alternativamente e à sua escolha: I - a reexecução dos serviços, sem custo adicional e quando cabível"
-     }
-    ]
-   }
-  ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "O artigo 20, I, do CDC assegura a reexecução do serviço sem custo adicional quando houver vícios de qualidade.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta confirma que o consumidor pode exigir a reexecução do serviço defeituoso sem pagar nada a mais.",
-   "responde": true
-  }
- },
- "perguntas:10": {
-  "versao": "9d92861a48ad05f2",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "A oficina pode colocar peça usada no meu carro sem me avisar?",
-  "buscados": [
-   "cdc:70",
-   "cdc:21",
-   "cdc:39",
-   "cdc:40",
-   "cdc:32"
-  ],
-  "afirmacoes": [
-   {
-    "texto": "A oficina tem a obrigação de usar peças novas, originais e adequadas, a não ser que você autorize o uso de peças que mantenham as especificações técnicas do fabricante.",
-    "citacoes": [
-     {
-      "artigo": "cdc:21",
-      "trecho": "empregar componentes de reposição originais adequados e novos, ou que mantenham as especificações técnicas do fabricante, salvo, quanto a estes últimos, autorização em contrário do consumidor"
-     }
-    ]
-   },
-   {
-    "texto": "A utilização de peças usadas na reparação sem a sua autorização é considerada crime punido com detenção de três meses a um ano e multa.",
-    "citacoes": [
-     {
-      "artigo": "cdc:70",
-      "trecho": "Empregar na reparação de produtos, peça ou componentes de reposição usados, sem autorização do consumidor: Pena - Detenção de três meses a um ano e multa."
-     }
-    ]
-   }
-  ],
-  "problemas": []
- },
- "perguntas:11": {
-  "versao": "b4552b5b307753f3",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Por quanto tempo vale o orçamento de um conserto?",
-  "buscados": [
-   "cdc:40",
-   "cdc:39",
-   "cdc:32",
-   "cdc:21",
-   "cdc:26"
-  ],
-  "afirmacoes": [
-   {
-    "texto": "O valor orçado tem validade pelo prazo de dez dias, contado de seu recebimento pelo consumidor, caso não exista outra estipulação.",
-    "citacoes": [
-     {
-      "artigo": "cdc:40",
-      "trecho": "o valor orçado terá validade pelo prazo de dez dias, contado de seu recebimento pelo consumidor"
-     }
-    ]
-   }
-  ],
-  "problemas": []
- },
- "perguntas:12": {
-  "versao": "b6fa140b988a832f",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "A oficina pode fazer o serviço sem me passar orçamento e sem eu autorizar?",
-  "buscados": [
-   "cdc:39",
-   "cdc:40",
-   "cdc:21",
-   "cdc:70",
-   "cdc:14"
-  ],
-  "afirmacoes": [
-   {
-    "texto": "A oficina não pode fazer o serviço sem antes elaborar um orçamento e sem a sua autorização expressa, exceto se houver uma prática anterior entre vocês.",
+    "tema": "Execução de serviço sem orçamento e autorização",
+    "texto": "Não, a oficina não pode executar serviços sem a prévia elaboração de orçamento e autorização expressa, salvo práticas anteriores entre as partes.",
     "citacoes": [
      {
       "artigo": "cdc:39",
@@ -432,22 +448,31 @@
     ]
    }
   ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:13": {
-  "versao": "75b81226b1aeb6cc",
+  "versao": "c37bb075583df388",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O banco só libera o empréstimo se eu contratar um seguro junto. Isso pode?",
+  "buscas": [
+   "venda casada"
+  ],
   "buscados": [
    "cdc:39",
    "cdc:52",
+   "cdc:54-F",
    "cdc:54-C",
    "cdc:54-G",
-   "cdc:54-F"
+   "cdc:33",
+   "cdc:51",
+   "cdc:54-D"
   ],
   "afirmacoes": [
    {
-    "texto": "O banco não pode condicionar o fornecimento de produto ou serviço a outro produto ou serviço.",
+    "tema": "Venda casada de empréstimo e seguro",
+    "texto": "Não, o banco não pode condicionar a liberação do empréstimo à contratação do seguro, pois isso é uma prática abusiva de condicionar o fornecimento de serviço ao de outro.",
     "citacoes": [
      {
       "artigo": "cdc:39",
@@ -456,22 +481,32 @@
     ]
    }
   ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:14": {
-  "versao": "53eb005b46a0afba",
+  "versao": "5d3cdb78d20c20f8",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Chegou em casa um cartão de crédito que eu não pedi. Sou obrigado a pagar alguma coisa?",
+  "buscas": [
+   "cartão de crédito não solicitado",
+   "práticas abusivas fornecedor produto não solicitado"
+  ],
   "buscados": [
    "cdc:39",
    "cdc:54-G",
+   "cdc:40",
    "comercio-eletronico:5",
    "cdc:54-C",
+   "cdc:41",
+   "cdc:33",
    "cdc:43"
   ],
   "afirmacoes": [
    {
-    "texto": "Produtos enviados sem solicitação prévia equiparam-se a amostras grátis e não geram obrigação de pagamento.",
+    "tema": "Cobrança por produto ou serviço não solicitado",
+    "texto": "Não, você não tem obrigação de pagar nada, pois o envio de produto sem solicitação prévia é equiparado a amostra grátis.",
     "citacoes": [
      {
       "artigo": "cdc:39",
@@ -479,69 +514,90 @@
      },
      {
       "artigo": "cdc:39",
-      "trecho": "Os serviços prestados e os produtos remetidos ou entregues ao consumidor, na hipótese prevista no inciso III, equiparam-se às amostras grátis, inexistindo obrigação de pagamento"
+      "trecho": "Os serviços prestados e os produtos remetidos ou entregues ao consumidor, na hipótese prevista no inciso III, equiparam-se às amostras grátis, inexistindo obrigação de pagamento."
      }
     ]
    }
   ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:15": {
-  "versao": "f2d7c3c41fc1549b",
+  "versao": "9c4b7898bae97fc6",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "A loja anunciou um preço e na hora não quis vender por aquele valor. O que eu posso fazer?",
+  "buscas": [
+   "oferta vincula o fornecedor",
+   "recusa de cumprimento de oferta",
+   "princípio da vinculação da oferta"
+  ],
   "buscados": [
    "cdc:35",
-   "cdc:41",
    "cdc:30",
-   "cdc:20",
-   "cdc:39"
+   "cdc:41",
+   "cdc:39",
+   "cdc:34",
+   "comercio-eletronico:6",
+   "cdc:31",
+   "cdc:20"
   ],
   "afirmacoes": [
    {
-    "texto": "Se a empresa recusar cumprir o que foi anunciado, você pode exigir que ela cumpra a oferta do jeito que foi divulgada.",
+    "tema": "Recusa de cumprimento da oferta",
+    "texto": "Sim, você pode exigir o cumprimento forçado da obrigação nos termos da oferta anunciada, aceitar outro produto equivalente ou rescindir o contrato com direito à restituição da quantia e perdas e danos.",
     "citacoes": [
      {
       "artigo": "cdc:35",
       "trecho": "exigir o cumprimento forçado da obrigação, nos termos da oferta, apresentação ou publicidade"
-     }
-    ]
-   },
-   {
-    "texto": "Você também tem a opção de aceitar outro produto ou serviço equivalente.",
-    "citacoes": [
+     },
      {
       "artigo": "cdc:35",
       "trecho": "aceitar outro produto ou prestação de serviço equivalente"
-     }
-    ]
-   },
-   {
-    "texto": "Se preferir, você pode cancelar o contrato e receber de volta o valor pago atualizado, além de pedir perdas e danos.",
-    "citacoes": [
+     },
      {
       "artigo": "cdc:35",
       "trecho": "rescindir o contrato, com direito à restituição de quantia eventualmente antecipada, monetariamente atualizada, e a perdas e danos"
      }
     ]
+   },
+   {
+    "tema": "Obrigatoriedade da publicidade",
+    "texto": "A informação ou publicidade suficientemente precisa veiculada pela loja obriga o fornecedor e integra o contrato que vier a ser celebrado.",
+    "citacoes": [
+     {
+      "artigo": "cdc:30",
+      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado"
+     }
+    ]
    }
   ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:16": {
-  "versao": "fe95c4a879f9b1dc",
+  "versao": "f635bc1cf13b6158",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O que a empresa promete na propaganda vale como parte do contrato?",
+  "buscas": [
+   "vinculação da oferta",
+   "publicidade enganosa"
+  ],
   "buscados": [
    "cdc:30",
    "cdc:37",
-   "cdc:48",
    "cdc:35",
-   "cdc:36"
+   "cdc:67",
+   "cdc:48",
+   "cdc:34",
+   "cdc:66",
+   "cdc:31"
   ],
   "afirmacoes": [
    {
-    "texto": "A informação ou publicidade divulgada obriga a empresa e passa a fazer parte do contrato que for fechado. A regra vale para toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados.",
+    "tema": "Obrigação da publicidade e integração ao contrato",
+    "texto": "Sim, a informação ou publicidade suficientemente precisa veiculada por qualquer meio obriga o fornecedor e passa a integrar o contrato que for celebrado.",
     "citacoes": [
      {
       "artigo": "cdc:30",
@@ -550,46 +606,68 @@
     ]
    }
   ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:17": {
-  "versao": "7740d59849934fd4",
+  "versao": "c1544a205ca46421",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Propaganda que esconde uma informação importante é enganosa?",
+  "buscas": [
+   "publicidade enganosa"
+  ],
   "buscados": [
    "cdc:37",
    "cdc:66",
    "cdc:67",
    "cdc:36",
-   "cdc:69"
+   "cdc:68",
+   "cdc:69",
+   "cdc:60",
+   "cdc:38"
   ],
   "afirmacoes": [
    {
-    "texto": "Sim, a publicidade é considerada enganosa por omissão quando deixa de informar sobre algum dado essencial do produto ou serviço.",
+    "tema": "Publicidade enganosa por omissão",
+    "texto": "Sim, a publicidade é considerada enganosa quando deixa de informar um dado essencial do produto ou serviço.",
     "citacoes": [
      {
       "artigo": "cdc:37",
-      "trecho": "Para os efeitos deste código, a publicidade é enganosa por omissão quando deixar de informar sobre dado essencial do produto ou serviço."
+      "trecho": "É enganosa qualquer modalidade de informação ou comunicação de caráter publicitário, inteira ou parcialmente falsa, ou, por qualquer outro modo, mesmo por omissão, capaz de induzir em erro o consumidor"
+     },
+     {
+      "artigo": "cdc:37",
+      "trecho": "a publicidade é enganosa por omissão quando deixar de informar sobre dado essencial do produto ou serviço"
      }
     ]
    }
   ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:18": {
-  "versao": "bed8b69b73e279ee",
+  "versao": "c29eee418203f8a0",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Quem tem que provar que a propaganda é verdadeira, eu ou a empresa?",
+  "buscas": [
+   "ônus da prova publicidade"
+  ],
   "buscados": [
    "cdc:38",
    "cdc:36",
    "cdc:37",
+   "cdc:51",
    "cdc:60",
-   "cdc:30"
+   "cdc:30",
+   "cdc:69",
+   "cdc:6"
   ],
   "afirmacoes": [
    {
-    "texto": "A empresa que patrocina a publicidade tem a obrigação de provar que a informação ou comunicação publicitária é verdadeira e correta.",
+    "tema": "Onus da prova da publicidade",
+    "texto": "Sim, a empresa tem que provar que a propaganda é verdadeira, pois o ônus da prova cabe a quem patrocina a publicidade.",
     "citacoes": [
      {
       "artigo": "cdc:38",
@@ -598,33 +676,31 @@
     ]
    }
   ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "A afirmação reproduz com precisão o artigo 38 do CDC ao atribuir o ônus da prova ao patrocinador da publicidade.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta esclarece diretamente que a obrigação de provar cabe à empresa patrocinadora.",
-   "responde": true
-  }
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
  },
  "perguntas:19": {
-  "versao": "791da1f31e7070ad",
+  "versao": "fef0de2d1627b823",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Paguei uma cobrança que não devia. Tenho direito de receber em dobro?",
+  "buscas": [
+   "repetição do indébito"
+  ],
   "buscados": [
    "cdc:42",
    "cdc:42-A",
    "comercio-eletronico:5",
+   "cdc:20",
    "cdc:51",
-   "cdc:54-G"
+   "cdc:54-G",
+   "cdc:13",
+   "cdc:71"
   ],
   "afirmacoes": [
    {
-    "texto": "O consumidor que pagou uma quantia indevida tem direito de receber o valor em dobro, com correção monetária e juros legais, a menos que exista uma hipótese de engano justificável.",
+    "tema": "Direito à devolução em dobro",
+    "texto": "Sim, o consumidor cobrado em quantia indevida tem direito à repetição do indébito por valor igual ao dobro do que pagou em excesso, com correção monetária e juros, salvo em hipótese de engano justificável.",
     "citacoes": [
      {
       "artigo": "cdc:42",
@@ -633,94 +709,76 @@
     ]
    }
   ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "A afirmação está em perfeita consonância com o parágrafo único do artigo 42 do CDC, incluindo a ressalva de engano justificável.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta atende plenamente à pergunta ao explicar o direito à repetição em dobro e sua respectiva exceção.",
-   "responde": true
-  }
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
  },
  "perguntas:20": {
-  "versao": "3eb28cb5e2d15e3d",
+  "versao": "f80e1df1371bce4b",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "A empresa de cobrança fica me ameaçando e ligando no meu trabalho. Isso é permitido?",
+  "buscas": [
+   "cobrança vexatória",
+   "proteção do consumidor",
+   "práticas abusivas"
+  ],
   "buscados": [
    "cdc:71",
+   "cdc:6",
+   "cdc:39",
    "cdc:42",
+   "cdc:49",
+   "cdc:51",
    "cdc:54-C",
-   "cdc:42-A",
-   "cdc:54-G"
+   "cdc:8"
   ],
   "afirmacoes": [
    {
-    "texto": "A empresa não pode usar ameaça ou expor você ao ridículo na cobrança. Isso é crime punido com detenção de três meses a um ano e multa.",
+    "tema": "Proibição de ameaças e interferência no trabalho",
+    "texto": "Não, a empresa de cobrança não pode fazer isso, pois é proibido utilizar ameaças, coação ou procedimentos que interfiram com o trabalho do consumidor.",
     "citacoes": [
      {
       "artigo": "cdc:71",
-      "trecho": "Utilizar, na cobrança de dívidas, de ameaça, coação, constrangimento físico ou moral, afirmações falsas incorretas ou enganosas ou de qualquer outro procedimento que exponha o consumidor, injustificadamente, a ridículo"
+      "trecho": "Utilizar, na cobrança de dívidas, de ameaça, coação, constrangimento físico ou moral, afirmações falsas incorretas ou enganosas ou de qualquer outro procedimento que exponha o consumidor, injustificadamente, a ridículo ou interfira com seu trabalho, descanso ou lazer"
      }
     ]
    },
    {
-    "texto": "Também não é permitido que a cobrança interfira no seu trabalho, descanso ou lazer.",
-    "citacoes": [
-     {
-      "artigo": "cdc:71",
-      "trecho": "interfira com seu trabalho, descanso ou lazer"
-     }
-    ]
-   },
-   {
-    "texto": "O consumidor inadimplente nunca deve ser submetido a qualquer tipo de constrangimento ou ameaça durante a cobrança de débitos.",
+    "tema": "Proteção contra constrangimento na cobrança",
+    "texto": "O consumidor inadimplente também não pode ser submetido a nenhum tipo de constrangimento ou ameaça durante a cobrança de débitos.",
     "citacoes": [
      {
       "artigo": "cdc:42",
-      "trecho": "o consumidor inadimplente não será exposto a ridículo, nem será submetido a qualquer tipo de constrangimento ou ameaça"
+      "trecho": "Na cobrança de débitos, o consumidor inadimplente não será exposto a ridículo, nem será submetido a qualquer tipo de constrangimento ou ameaça."
      }
     ]
    }
   ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "A vedação à ameaça ou ridicularização e a pena prevista estão amparadas pelos artigos 42 e 71 do CDC.",
-     "sustentada": true
-    },
-    {
-     "motivo": "A proibição de interferir no trabalho, descanso ou lazer encontra respaldo no artigo 71 do CDC.",
-     "sustentada": true
-    },
-    {
-     "motivo": "A afirmação reflete o caput do artigo 42 do CDC ao vedar constrangimento ou ameaça na cobrança.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta aborda objetivamente a ilicitude da conduta questionada e a proibição de interferir no ambiente de trabalho.",
-   "responde": true
-  }
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
  },
  "perguntas:21": {
-  "versao": "8279943346a4ce64",
+  "versao": "9aedac59951aa822",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Depois de quantos anos uma dívida tem que sair do cadastro de inadimplentes?",
+  "buscas": [
+   "prazo prescrição cadastro de inadimplentes"
+  ],
   "buscados": [
    "cdc:43",
    "cdc:104-A",
+   "cdc:27",
    "cdc:104-C",
+   "cdc:26",
    "cdc:104-B",
-   "cdc:44"
+   "cdc:44",
+   "cdc:73"
   ],
   "afirmacoes": [
    {
-    "texto": "Os cadastros e dados de consumidores não podem conter informações negativas referentes a um período superior a cinco anos.",
+    "tema": "Prazo de permanência em cadastro de inadimplentes",
+    "texto": "Não podem constar informações negativas referentes a período superior a cinco anos nos cadastros e dados de consumidores.",
     "citacoes": [
      {
       "artigo": "cdc:43",
@@ -729,33 +787,31 @@
     ]
    }
   ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "A afirmação reproduz o limite temporal de cinco anos estipulado no § 1º do artigo 43 do CDC.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta informa com exatidão o prazo máximo legal para manutenção de dados negativos em cadastros.",
-   "responde": true
-  }
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
  },
  "perguntas:22": {
-  "versao": "983eb61469b3114e",
+  "versao": "e2ef623afa96124c",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Colocaram meu nome no SPC sem me avisar. Eles tinham que me comunicar?",
+  "buscas": [
+   "comunicação prévia inscrição cadastro inadimplentes"
+  ],
   "buscados": [
    "cdc:43",
    "cdc:52",
    "cdc:42-A",
    "cdc:54-B",
-   "cdc:54-D"
+   "cdc:54-D",
+   "cdc:54-G",
+   "cdc:54-C",
+   "cdc:44"
   ],
   "afirmacoes": [
    {
-    "texto": "A abertura de cadastro, ficha, registro e dados pessoais e de consumo deverá ser comunicada por escrito ao consumidor, quando não solicitada por ele.",
+    "tema": "Comunicação prévia para inclusão em cadastro",
+    "texto": "Sim, a abertura de cadastro ou registro de inadimplência deve ser comunicada por escrito ao consumidor quando não foi solicitada por ele.",
     "citacoes": [
      {
       "artigo": "cdc:43",
@@ -764,104 +820,75 @@
     ]
    }
   ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "A exigência de comunicação prévia por escrito está expressamente prevista no § 2º do artigo 43 do CDC.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta confirma a obrigatoriedade de comunicação prévia por escrito quando a abertura do registro não for solicitada.",
-   "responde": true
-  }
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
  },
  "perguntas:23": {
-  "versao": "8e880618d63728b7",
+  "versao": "2b13741c15269bda",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "A garantia que a loja dá substitui a garantia da lei?",
+  "buscas": [
+   "garantia legal e garantia contratual",
+   "vício do produto"
+  ],
   "buscados": [
    "cdc:50",
-   "cdc:24",
    "cdc:18",
+   "cdc:24",
+   "cdc:19",
+   "cdc:20",
    "cdc:21",
-   "cdc:19"
+   "cdc:74",
+   "cdc:23"
   ],
   "afirmacoes": [
    {
-    "texto": "A garantia contratual é complementar à garantia legal.",
+    "tema": "Garantia contratual e garantia legal",
+    "texto": "Não, a garantia dada pela loja não substitui a garantia legal, pois a garantia contratual é complementar à legal e a garantia legal independe de termo expresso.",
     "citacoes": [
      {
       "artigo": "cdc:50",
       "trecho": "A garantia contratual é complementar à legal"
-     }
-    ]
-   },
-   {
-    "texto": "A garantia legal de adequação não precisa de termo expresso e o fornecedor não pode se livrar dela por contrato.",
-    "citacoes": [
+     },
      {
       "artigo": "cdc:24",
-      "trecho": "A garantia legal de adequação do produto ou serviço independe de termo expresso, vedada a exoneração contratual do fornecedor."
+      "trecho": "A garantia legal de adequação do produto ou serviço independe de termo expresso"
      }
     ]
    }
   ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "A afirmação reproduz a regra do artigo 50 do CDC, que define a garantia contratual como complementar à legal.",
-     "sustentada": true
-    },
-    {
-     "motivo": "O conteúdo reflete com fidelidade o artigo 24 do CDC acerca da garantia legal de adequação.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta esclarece que a garantia contratual não substitui a legal, sendo na verdade complementar a ela.",
-   "responde": true
-  }
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
  },
  "perguntas:24": {
-  "versao": "70eab2f26c12d3e0",
+  "versao": "5e2362de538b606f",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O contrato pode dizer que a loja não se responsabiliza por defeito?",
+  "buscas": [
+   "responsabilidade por vício do produto",
+   "cláusula abusiva responsabilidade fornecedor"
+  ],
   "buscados": [
    "cdc:25",
-   "cdc:24",
-   "cdc:51",
    "cdc:18",
+   "cdc:51",
+   "cdc:24",
+   "cdc:19",
+   "cdc:20",
+   "cdc:14",
    "cdc:12"
   ],
   "afirmacoes": [
    {
-    "texto": "O contrato não pode proibir que o fornecedor seja responsabilizado por vícios de produtos e serviços, sendo nulas as cláusulas que façam isso.",
-    "citacoes": [
-     {
-      "artigo": "cdc:51",
-      "trecho": "São nulas de pleno direito, entre outras, as cláusulas contratuais relativas ao fornecimento de produtos e serviços que"
-     },
-     {
-      "artigo": "cdc:51",
-      "trecho": "impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor por vícios de qualquer natureza dos produtos e serviços"
-     }
-    ]
-   },
-   {
-    "texto": "Também é proibido colocar cláusula em contrato que impeça, livre de culpa, a obrigação de indenizar o consumidor.",
+    "tema": "Nulidade de cláusula de irresponsabilidade",
+    "texto": "Não, o contrato não pode afastar a responsabilidade da loja por defeitos, pois a lei proíbe qualquer cláusula que exonere o fornecedor de indenizar. Além disso, a garantia de adequação existe por força de lei, sem depender de termo expresso no contrato.",
     "citacoes": [
      {
       "artigo": "cdc:25",
       "trecho": "É vedada a estipulação contratual de cláusula que impossibilite, exonere ou atenue a obrigação de indenizar prevista nesta e nas seções anteriores."
-     }
-    ]
-   },
-   {
-    "texto": "A garantia legal de adequação não precisa estar escrita de forma expressa no contrato e o fornecedor não pode ser exonerado dela.",
-    "citacoes": [
+     },
      {
       "artigo": "cdc:24",
       "trecho": "A garantia legal de adequação do produto ou serviço independe de termo expresso, vedada a exoneração contratual do fornecedor."
@@ -869,89 +896,65 @@
     ]
    }
   ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "A nulidade de cláusulas de exoneração por vícios está fundamentada no artigo 51, inciso I, do CDC.",
-     "sustentada": true
-    },
-    {
-     "motivo": "A vedação de cláusula que afaste o dever de indenizar é amparada pelo artigo 25 do CDC.",
-     "sustentada": true
-    },
-    {
-     "motivo": "A afirmação fundamenta-se no artigo 24 do CDC sobre a impossibilidade de exoneração da garantia legal.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta esclarece adequadamente a nulidade de cláusulas contratuais que busquem afastar a responsabilidade por defeitos.",
-   "responde": true
-  }
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
  },
  "perguntas:25": {
-  "versao": "8acebfb9e9f6eccd",
+  "versao": "17fca7fc5b378459",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "A empresa pode aumentar o preço do contrato por conta própria?",
+  "buscas": [
+   "reajuste de preço unilateral",
+   "cláusula abusiva alteração de contrato"
+  ],
   "buscados": [
    "cdc:51",
    "cdc:39",
    "cdc:54",
+   "cdc:41",
+   "cdc:6",
    "cdc:40",
-   "cdc:41"
+   "cdc:52",
+   "cdc:35"
   ],
   "afirmacoes": [
    {
-    "texto": "A empresa não pode ter cláusulas que permitam variação de preço de maneira unilateral.",
+    "tema": "Aumento de preço unilateral no contrato",
+    "texto": "Não, a empresa não pode aumentar o preço do contrato por conta própria, pois são consideradas nulas as cláusulas que permitem a variação de preço de maneira unilateral.",
     "citacoes": [
      {
       "artigo": "cdc:51",
       "trecho": "permitam ao fornecedor, direta ou indiretamente, variação do preço de maneira unilateral"
      }
     ]
-   },
-   {
-    "texto": "A empresa também não pode elevar sem justa causa o preço de produtos ou serviços.",
-    "citacoes": [
-     {
-      "artigo": "cdc:39",
-      "trecho": "elevar sem justa causa o preço de produtos ou serviços"
-     }
-    ]
    }
   ],
-  "problemas": [],
-  "juiz": "gemini-3.8-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "A nulidade de cláusulas que permitam variação unilateral de preço baseia-se no artigo 51, inciso X, do CDC.",
-     "sustentada": true
-    },
-    {
-     "motivo": "A vedação ao aumento de preço sem justa causa está expressamente disposta no artigo 39, inciso X, do CDC.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta demonstra de forma conclusiva a impossibilidade de a empresa reajustar o preço unilateralmente e sem justa causa.",
-   "responde": true
-  }
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
+  "problemas": []
  },
  "perguntas:26": {
-  "versao": "e36a38407b4e95e1",
+  "versao": "b733fe2af0b6cf3d",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Qual é a multa máxima por atrasar uma parcela?",
+  "buscas": [
+   "multa moratória atraso pagamento"
+  ],
   "buscados": [
    "cdc:52",
    "cdc:54-B",
    "cdc:53",
+   "cdc:57",
    "cdc:73",
-   "cdc:54-D"
+   "cdc:54-D",
+   "cdc:71",
+   "cdc:77"
   ],
   "afirmacoes": [
    {
-    "texto": "As multas de atraso não podem passar de dois por cento do valor da prestação.",
+    "tema": "Limite da multa por atraso de prestação",
+    "texto": "Sim, a multa por atraso não pode passar de dois por cento do valor da prestação.",
     "citacoes": [
      {
       "artigo": "cdc:52",
@@ -960,22 +963,32 @@
     ]
    }
   ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:27": {
-  "versao": "5c0723fd00d4eea1",
+  "versao": "ff0f20804be6f83b",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Parei de pagar o carro financiado e ele foi tomado. Perco tudo que já paguei?",
+  "buscas": [
+   "alienacao fiduciaria inadimplemento restituicao",
+   "clausula abusiva perda das prestacoes pagas"
+  ],
   "buscados": [
    "cdc:53",
    "cdc:42",
+   "comercio-eletronico:5",
+   "cdc:51",
    "cdc:52",
    "cdc:49",
+   "cdc:54",
    "cdc:54-F"
   ],
   "afirmacoes": [
    {
-    "texto": "Você não perde tudo o que pagou, pois são nulas as cláusulas que estabelecem a perda total das prestações pagas quando o credor retoma o produto.",
+    "tema": "Perda de parcelas pagas em financiamento",
+    "texto": "Não, você não perde tudo o que já pagou, porque são nulas de pleno direito as cláusulas que estabeleçam a perda total das prestações pagas em benefício do credor.",
     "citacoes": [
      {
       "artigo": "cdc:53",
@@ -984,46 +997,64 @@
     ]
    }
   ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:28": {
-  "versao": "561277cb0accd77f",
+  "versao": "b7a4eef206cdb1e9",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Existe tamanho mínimo de letra pra contrato de adesão?",
+  "buscas": [
+   "contrato de adesão destaque tamanho de letra"
+  ],
   "buscados": [
    "cdc:54",
    "cdc:54-G",
+   "comercio-eletronico:2",
    "cdc:46",
    "comercio-eletronico:3",
-   "cdc:52"
+   "cdc:52",
+   "cdc:51",
+   "cdc:49"
   ],
   "afirmacoes": [
    {
-    "texto": "Sim, o tamanho da fonte não pode ser inferior ao corpo doze nos contratos de adesão escritos.",
+    "tema": "Tamanho mínimo de letra em contrato",
+    "texto": "Sim, o contrato de adesão escrito deve ter tamanho de fonte não inferior ao corpo doze.",
     "citacoes": [
      {
       "artigo": "cdc:54",
-      "trecho": "cujo tamanho da fonte não será inferior ao corpo doze, de modo a facilitar sua compreensão pelo consumidor."
+      "trecho": "cujo tamanho da fonte não será inferior ao corpo doze"
      }
     ]
    }
   ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:29": {
-  "versao": "39d8870343305cc9",
+  "versao": "ac6a2a09e0e600e5",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Uma cláusula do contrato dá pra entender de dois jeitos. Qual interpretação vale?",
+  "buscas": [
+   "interpretação mais favorável ao consumidor"
+  ],
   "buscados": [
    "cdc:47",
    "cdc:54",
    "cdc:51",
+   "cdc:50",
    "cdc:46",
-   "cdc:50"
+   "cdc:6",
+   "cdc:53",
+   "comercio-eletronico:2"
   ],
   "afirmacoes": [
    {
-    "texto": "As cláusulas contratuais serão interpretadas de maneira mais favorável ao consumidor.",
+    "tema": "Interpretação favorável ao consumidor no contrato",
+    "texto": "Sim, vale a interpretação mais favorável ao consumidor quando a cláusula contratual puder ser entendida de duas maneiras diferentes.",
     "citacoes": [
      {
       "artigo": "cdc:47",
@@ -1032,92 +1063,109 @@
     ]
    }
   ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:30": {
-  "versao": "f849201edc37da2f",
+  "versao": "52c8a4e7305b9d62",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Estou devendo mais do que consigo pagar. Dá pra reunir todos os credores e fazer um plano de pagamento?",
+  "buscas": [
+   "prevenção ao endividamento",
+   "processo de repactuação de dívidas"
+  ],
   "buscados": [
    "cdc:104-A",
-   "cdc:104-B",
-   "cdc:104-C",
    "cdc:54-A",
-   "cdc:54-D"
+   "cdc:104-B",
+   "cdc:54-D",
+   "cdc:104-C",
+   "cdc:54-C",
+   "cdc:54-G",
+   "cdc:5"
   ],
   "afirmacoes": [
    {
-    "texto": "O consumidor superendividado pode pedir ao juiz a instauração de um processo de repactuação de dívidas para realizar uma audiência conciliatória com a presença de todos os credores.",
+    "tema": "Repactuação de dívidas por superendividamento",
+    "texto": "Sim, é possível reunir todos os credores para uma audiência conciliatória e apresentar um plano de pagamento com prazo máximo de cinco anos, preservado o mínimo existencial.",
     "citacoes": [
      {
       "artigo": "cdc:104-A",
-      "trecho": "A requerimento do consumidor superendividado pessoa natural, o juiz poderá instaurar processo de repactuação de dívidas, com vistas à realização de audiência conciliatória, presidida por ele ou por conciliador credenciado no juízo, com a presença de todos os credores de dívidas previstas no art. 54-A deste Código"
-     }
-    ]
-   },
-   {
-    "texto": "O plano de pagamento apresentado pelo consumidor na audiência deve ter o prazo máximo de cinco anos e preservar o mínimo existencial.",
-    "citacoes": [
-     {
-      "artigo": "cdc:104-A",
-      "trecho": "na qual o consumidor apresentará proposta de plano de pagamento com prazo máximo de 5 (cinco) anos, preservados o mínimo existencial"
-     }
-    ]
-   },
-   {
-    "texto": "Excluem-se desse processo de repactuação as dívidas oriundas de contratos celebrados dolosamente sem o propósito de realizar pagamento, dívidas com garantia real, financiamentos imobiliários e crédito rural.",
-    "citacoes": [
-     {
-      "artigo": "cdc:104-A",
-      "trecho": "Excluem-se do processo de repactuação as dívidas, ainda que decorrentes de relações de consumo, oriundas de contratos celebrados dolosamente sem o propósito de realizar pagamento, bem como as dívidas provenientes de contratos de crédito com garantia real, de financiamentos imobiliários e de crédito rural."
+      "trecho": "A requerimento do consumidor superendividado pessoa natural, o juiz poderá instaurar processo de repactuação de dívidas, com vistas à realização de audiência conciliatória, presidida por ele ou por conciliador credenciado no juízo, com a presença de todos os credores de dívidas previstas no art. 54-A deste Código, na qual o consumidor apresentará proposta de plano de pagamento com prazo máximo de 5 (cinco) anos, preservados o mínimo existencial"
      }
     ]
    }
   ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:31": {
-  "versao": "54d0dcff2b09da20",
+  "versao": "05dee21bd0db7a1f",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O banco pode anunciar empréstimo dizendo que não consulta o SPC?",
+  "buscas": [
+   "publicidade enganosa",
+   "prática abusiva"
+  ],
   "buscados": [
    "cdc:54-C",
+   "cdc:37",
+   "cdc:39",
    "cdc:43",
+   "cdc:67",
+   "cdc:41",
    "cdc:54-D",
-   "cdc:54-G",
-   "cdc:44"
+   "cdc:66"
   ],
   "afirmacoes": [
    {
-    "texto": "O banco não pode indicar que o empréstimo será concluído sem consulta aos serviços de proteção ao crédito.",
+    "tema": "Proibição de anunciar crédito sem consulta",
+    "texto": "Não, o banco não pode anunciar que a operação de crédito será concluída sem consulta a serviços de proteção ao crédito. A lei veda expressamente indicar essa condição na oferta de crédito publicitária ou não.",
     "citacoes": [
      {
       "artigo": "cdc:54-C",
-      "trecho": "indicar que a operação de crédito poderá ser concluída sem consulta a serviços de proteção ao crédito"
+      "trecho": "É vedado, expressa ou implicitamente, na oferta de crédito ao consumidor, publicitária ou não"
+     },
+     {
+      "artigo": "cdc:54-C",
+      "trecho": "indicar que a operação de crédito poderá ser concluída sem consulta a serviços de proteção ao crédito ou sem avaliação da situação financeira do consumidor"
      }
     ]
    }
   ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:32": {
-  "versao": "8383ae6a243c1f57",
+  "versao": "c531433b172a1b4b",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Contestei uma compra que não fiz no cartão. Posso pagar a fatura sem esse valor?",
+  "buscas": [
+   "contestação de cobrança indevida",
+   "repetição do indébito",
+   "responsabilidade civil do fornecedor"
+  ],
   "buscados": [
    "cdc:54-G",
-   "comercio-eletronico:5",
    "cdc:42",
+   "cdc:14",
+   "comercio-eletronico:5",
+   "cdc:18",
    "sac:21",
-   "comercio-eletronico:4"
+   "cdc:20",
+   "cdc:42-A"
   ],
   "afirmacoes": [
    {
-    "texto": "Você pode deduzir o valor em disputa da fatura e pagar apenas a parte não contestada, desde que avise a administradora do cartão dez dias antes do vencimento.",
+    "tema": "Contestação de compra no cartão de crédito",
+    "texto": "Sim, o consumidor pode deduzir do total da fatura o valor em disputa e efetuar o pagamento da parte não contestada, desde que tenha notificado a administradora do cartão com antecedência de pelo menos dez dias contados da data de vencimento da fatura.",
     "citacoes": [
      {
       "artigo": "cdc:54-G",
-      "trecho": "assegurado ao consumidor o direito de deduzir do total da fatura o valor em disputa e efetuar o pagamento da parte não contestada, podendo o emissor lançar como crédito em confiança o valor idêntico ao da transação contestada que tenha sido cobrada"
+      "trecho": "assegurado ao consumidor o direito de deduzir do total da fatura o valor em disputa e efetuar o pagamento da parte não contestada"
      },
      {
       "artigo": "cdc:54-G",
@@ -1126,22 +1174,34 @@
     ]
    }
   ],
+  "perguntas_ao_cliente": [
+   "Você notificou a administradora do cartão com antecedência de pelo menos 10 dias contados da data de vencimento da fatura?"
+  ],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:33": {
-  "versao": "785ab906d8b60a05",
+  "versao": "65f4973f9a5cfcf1",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Posso processar a empresa na cidade onde eu moro?",
+  "buscas": [
+   "foro de domicílio do consumidor",
+   "facilitação da defesa dos direitos"
+  ],
   "buscados": [
    "cdc:101",
    "cdc:93",
+   "cdc:6",
+   "cdc:81",
    "cdc:88",
+   "cdc:83",
    "cdc:103",
-   "cdc:28"
+   "cdc:84"
   ],
   "afirmacoes": [
    {
-    "texto": "Você pode propor a ação judicial de responsabilidade civil no seu próprio domicílio.",
+    "tema": "Ajuizamento da ação no domicílio do autor",
+    "texto": "Sim, a ação pode ser proposta no domicílio do autor, tratando-se de ação de responsabilidade civil do fornecedor de produtos e serviços.",
     "citacoes": [
      {
       "artigo": "cdc:101",
@@ -1150,6 +1210,8 @@
     ]
    }
   ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:34": {

@@ -1,13 +1,16 @@
-"""Mede as respostas do assistente: python -m consumidor.avaliar_respostas [--gerar]
+"""Mede as respostas do assistente: python -m consumidor.avaliar_respostas [--gerar | --julgar]
 
-Sem --gerar, só mostra o que está gravado em avaliacao/respostas.json, sem chamar o Gemini.
-Com --gerar, faz as respostas e os julgamentos que faltam e grava a cada passo, então dá
-para interromper e continuar. Se a instrução, o modelo ou os artigos buscados mudarem, as
-respostas afetadas são refeitas.
+Sem opção, só mostra o que está gravado em avaliacao/respostas.json, sem chamar o Gemini.
+--gerar faz as respostas que faltam, e --julgar pede ao juiz os julgamentos que faltam. Os dois
+gravam a cada passo, então dá para interromper e continuar. Se as instruções, os modelos ou a
+base mudarem, as respostas são refeitas. Depois da opção, dá para escolher os conjuntos pelo nome
+do arquivo: --gerar perguntas perguntas-extras.
 
 - Artigo certo: das perguntas com resposta, quantas citam um dos artigos esperados. Recusar
   conta como erro.
 - Recusa certa: das perguntas sem resposta, quantas o assistente recusa.
+- Questões cobertas: das questões jurídicas dos casos, em quantas a resposta cita um dos artigos
+  esperados. "Na busca" é a mesma conta com os artigos que a busca entregou ao modelo.
 - Fidelidade: das respostas já julgadas, em quantas todas as afirmações são sustentadas pelos
   artigos citados, segundo outro modelo.
 - Responde: das respostas já julgadas, quantas respondem mesmo ao que foi perguntado, segundo o
@@ -23,9 +26,11 @@ from collections.abc import Callable, Iterable
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-from .avaliar import CONJUNTOS, PASTA, ler_perguntas, vetores_das_perguntas
+from . import questoes, responder
+from .avaliar import CASOS, CONJUNTOS, PASTA, cobertas, ler_casos, ler_perguntas
+from .busca import BASE
 from .gemini import ErroDoGemini, gerar_json
-from .responder import ARTIGOS_POR_PERGUNTA, ESQUEMA, INSTRUCAO, MODELO, Assistente
+from .responder import Assistente
 
 RESPOSTAS = PASTA / "respostas.json"
 JUIZ = "gemini-3.8-flash"
@@ -90,7 +95,7 @@ def perguntas_de_todos() -> list[dict]:
         {**p, "chave": f"{caminho.stem}:{p['id']}", "conjunto": conjunto}
         for conjunto, caminho in CONJUNTOS.items()
         for p in ler_perguntas(caminho)
-    ]
+    ] + [{**c, "chave": f"{CASOS.stem}:{c['id']}", "conjunto": "Casos"} for c in ler_casos()]
 
 
 def ler_respostas(caminho: Path = RESPOSTAS) -> dict[str, dict]:
@@ -117,39 +122,52 @@ def _em_paralelo(tarefa: Callable, itens: Iterable, respostas: dict[str, dict]) 
             raise
 
 
-def gerar_respostas() -> None:
-    vetores = {}
-    for caminho in CONJUNTOS.values():
-        vetores |= vetores_das_perguntas(caminho)
-    assistente = Assistente.da_base(vetores.__getitem__)
+def versao(pergunta: str) -> str:
+    """Muda quando muda qualquer coisa que influencia a resposta."""
+    return _resumo(
+        [questoes.MODELO, questoes.INSTRUCAO, questoes.ESQUEMA],
+        [responder.MODELO, responder.INSTRUCAO, responder.ESQUEMA, responder.ARTIGOS_POR_PERGUNTA],
+        BASE.read_text("utf-8"),
+        pergunta,
+    )
+
+
+def gerar_respostas(perguntas: list[dict]) -> None:
+    assistente = Assistente.da_base()
     respostas = ler_respostas()
 
-    def versao(p: dict) -> str:
-        textos = [assistente.texto(a) for a in assistente.buscar(p["texto"])]
-        return _resumo(MODELO, INSTRUCAO, ESQUEMA, ARTIGOS_POR_PERGUNTA, p["texto"], textos)
-
-    def responder(p: dict) -> dict[str, dict]:
+    def fazer(p: dict) -> dict[str, dict]:
         r = assistente.responder(p["texto"])
         return {
             p["chave"]: {
-                "versao": versao(p),
-                "modelo": MODELO,
+                "versao": versao(p["texto"]),
+                "modelo": responder.MODELO,
                 "pergunta": p["texto"],
+                "buscas": r.buscas,
                 "buscados": r.buscados,
                 "afirmacoes": r.afirmacoes,
+                "perguntas_ao_cliente": r.perguntas_ao_cliente,
+                "sem_resposta": r.sem_resposta,
                 "problemas": r.problemas,
             }
         }
+
+    faltam = [
+        p for p in perguntas if respostas.get(p["chave"], {}).get("versao") != versao(p["texto"])
+    ]
+    _em_paralelo(fazer, faltam, respostas)
+
+
+def julgar_respostas(perguntas: list[dict]) -> None:
+    assistente = Assistente.da_base()
+    respostas = ler_respostas()
 
     def julgar(chaves: list[str]) -> dict[str, dict]:
         julgados = pedir_julgamento({c: respostas[c] for c in chaves}, assistente)
         return {c: respostas[c] | {"juiz": JUIZ, "julgamento": julgados[c]} for c in chaves}
 
-    faltam = [
-        p for p in perguntas_de_todos() if respostas.get(p["chave"], {}).get("versao") != versao(p)
-    ]
-    _em_paralelo(responder, faltam, respostas)
-    sem_juiz = [c for c, r in respostas.items() if r["afirmacoes"] and "julgamento" not in r]
+    feitas = {p["chave"]: respostas[p["chave"]] for p in perguntas if p["chave"] in respostas}
+    sem_juiz = [c for c, r in feitas.items() if r["afirmacoes"] and "julgamento" not in r]
     lotes = [sem_juiz[i : i + POR_JULGAMENTO] for i in range(0, len(sem_juiz), POR_JULGAMENTO)]
     _em_paralelo(julgar, lotes, respostas)
 
@@ -183,39 +201,48 @@ def fiel(resposta: dict) -> bool:
 
 def calcular(perguntas: list[dict], respostas: dict[str, dict]) -> dict[str, tuple[int, int]]:
     """Cada medida como (acertos, total)."""
-    com = [p for p in perguntas if p["artigos"]]
-    sem = [p for p in perguntas if not p["artigos"]]
+    casos = [p for p in perguntas if "questoes" in p]
+    com = [p for p in perguntas if p.get("artigos")]
+    sem = [p for p in perguntas if p.get("artigos") == []]
     julgadas = [r for p in perguntas if "julgamento" in (r := respostas[p["chave"]])]
+    questoes_dos_casos = sum(len(c["questoes"]) for c in casos)
     return {
         "Artigo certo": (
             sum(bool(citados(respostas[p["chave"]]) & set(p["artigos"])) for p in com),
             len(com),
         ),
         "Recusa certa": (sum(not respostas[p["chave"]]["afirmacoes"] for p in sem), len(sem)),
+        "Questões na busca": (
+            sum(cobertas(c, respostas[c["chave"]]["buscados"]) for c in casos),
+            questoes_dos_casos,
+        ),
+        "Questões cobertas": (
+            sum(cobertas(c, citados(respostas[c["chave"]])) for c in casos),
+            questoes_dos_casos,
+        ),
         "Fidelidade": (sum(fiel(r) for r in julgadas), len(julgadas)),
         "Responde": (sum(r["julgamento"]["responde"] for r in julgadas), len(julgadas)),
     }
 
 
 def mostrar(perguntas: list[dict], respostas: dict[str, dict]) -> None:
-    for conjunto in [*CONJUNTOS, None]:
-        grupo = [p for p in perguntas if conjunto in (None, p["conjunto"])]
-        print(f"\n{conjunto or 'Total'}")
+    for conjunto in dict.fromkeys(p["conjunto"] for p in perguntas):
+        print(f"\n{conjunto}")
+        grupo = [p for p in perguntas if p["conjunto"] == conjunto]
         for nome, (n, total) in calcular(grupo, respostas).items():
-            print(f"  {nome}: {n} de {total}" + (f" ({n / total:.0%})" if total else ""))
+            if total:
+                print(f"  {nome}: {n} de {total} ({n / total:.0%})")
     if faltam := sum(bool(r["afirmacoes"]) and "julgamento" not in r for r in respostas.values()):
-        print(f"\nFaltam julgar {faltam} respostas. Rode de novo com --gerar.")
+        print(f"\nFaltam julgar {faltam} respostas. Rode com --julgar.")
     print("\nPara conferir:")
     for p in perguntas:
         r = respostas[p["chave"]]
-        esperado = " ou ".join(p["artigos"]) or "recusa"
-        if not r["afirmacoes"]:
-            if p["artigos"]:
-                print(f"  {p['chave']} recusou, esperado {esperado}: {p['texto']}")
-            continue
-        if not citados(r) & set(p["artigos"]):
-            veio = ", ".join(sorted(citados(r)))
-            print(f"  {p['chave']} citou {veio}, esperado {esperado}: {p['texto']}")
+        veio = ", ".join(sorted(citados(r))) or "nada (recusou)"
+        for tema, esperados in _esperados(p):
+            if esperados and not citados(r) & set(esperados):
+                print(f"  {p['chave']} citou {veio}, esperado {' ou '.join(esperados)}: {tema}")
+        if p.get("artigos") == [] and r["afirmacoes"]:
+            print(f"  {p['chave']} citou {veio}, esperado recusa: {p['texto']}")
         if "julgamento" not in r:
             continue
         for a, j in zip(r["afirmacoes"], r["julgamento"]["afirmacoes"], strict=True):
@@ -225,14 +252,25 @@ def mostrar(perguntas: list[dict], respostas: dict[str, dict]) -> None:
             print(f"  {p['chave']} não responde: {r['julgamento']['motivo']}")
 
 
+def _esperados(p: dict) -> list[tuple[str, list[str]]]:
+    if "questoes" in p:
+        return [(q["tema"], q["artigos"]) for q in p["questoes"]]
+    return [(p["texto"], p["artigos"])]
+
+
 def main() -> int:
-    if "--gerar" in sys.argv[1:]:
+    opcao, *nomes = sys.argv[1:] or [""]
+    perguntas = perguntas_de_todos()
+    if nomes:
+        perguntas = [p for p in perguntas if p["chave"].split(":")[0] in nomes]
+    passos = {"--gerar": gerar_respostas, "--julgar": julgar_respostas}
+    if opcao in passos:
         try:
-            gerar_respostas()
+            passos[opcao](perguntas)
         except ErroDoGemini as erro:
             print(f"Erro: {erro}. O que já foi feito está gravado.", file=sys.stderr)
             return 1
-    mostrar(perguntas_de_todos(), ler_respostas())
+    mostrar(perguntas, ler_respostas())
     return 0
 
 

@@ -7,6 +7,7 @@ assistente sabe dizer que não encontrou, e isso depende da etapa de resposta.
 from __future__ import annotations
 
 import tomllib
+from collections.abc import Iterable
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -45,10 +46,19 @@ def ler_casos() -> list[dict]:
     return tomllib.loads(CASOS.read_text("utf-8"))["caso"]
 
 
+def cobertas(caso: dict, artigos: Iterable[str]) -> int:
+    """Quantas questões do caso têm pelo menos um dos seus artigos entre os que vieram."""
+    return sum(bool(set(q["artigos"]) & set(artigos)) for q in caso["questoes"])
+
+
 def medir(busca, perguntas: list[dict], k: int = 5) -> list[Medida]:
     return [
         Medida(p, [r.id for r in busca.buscar(p["texto"], k)]) for p in perguntas if p["artigos"]
     ]
+
+
+def questoes_achadas(busca, casos: list[dict], k: int = 8) -> int:
+    return sum(cobertas(c, [r.id for r in busca.buscar(c["texto"], k)]) for c in casos)
 
 
 def acertos(medidas: list[Medida], ate: int) -> int:
@@ -56,7 +66,7 @@ def acertos(medidas: list[Medida], ate: int) -> int:
 
 
 def vetores_das_perguntas(caminho: Path) -> dict[str, np.ndarray]:
-    textos = [p["texto"] for p in ler_perguntas(caminho)]
+    textos = [p["texto"] for p in (ler_casos() if caminho == CASOS else ler_perguntas(caminho))]
     vetores = ler_vetores(caminho.with_suffix(".npz"), [como_pergunta(t) for t in textos])
     return dict(zip(textos, vetores, strict=True))
 
@@ -77,6 +87,10 @@ def main() -> None:
         perguntas = ler_perguntas(caminho)
         for nome, busca in buscas(caminho).items():
             mostrar(f"{conjunto}: {nome}", medir(busca, perguntas))
+    casos = ler_casos()
+    print(f"\nCasos: questões com artigo certo entre os 8 ({sum(len(c['questoes']) for c in casos)})")
+    for nome, busca in buscas(CASOS).items():
+        print(f"  {nome}: {questoes_achadas(busca, casos)}")
 
 
 def mostrar(titulo: str, medidas: list[Medida]) -> None:
