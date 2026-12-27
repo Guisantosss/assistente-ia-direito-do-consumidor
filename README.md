@@ -43,15 +43,30 @@ A meta era 90% entre os 5 primeiros. O assistente vai usar só os embeddings.
 - **Combinar as duas piorou.** A fusão por posição dá o mesmo peso às duas buscas, e aqui uma é muito mais fraca. Não ajustei os pesos, porque com 45 perguntas isso seria ajustar a busca à prova.
 - **O erro que sobrou** é o da geladeira há mais de 30 dias na assistência. O art. 18 fala em "vício" não "sanado" e ficou logo atrás de outros com nota quase igual.
 
-**Limite desta medida:** as perguntas foram escritas por quem tinha acabado de ler os artigos, então são mais diretas do que as de um consumidor de verdade. Os 98% valem para estas perguntas, e o número com perguntas de outras pessoas deve ser menor.
+### Segundo conjunto
 
-A nota da busca não basta para saber quando não há resposta: a melhor nota das 15 perguntas sem resposta chega a 0,69, e a de algumas com resposta começa em 0,67. Quem recusa precisa ser a etapa de resposta.
+Depois de escolhida a busca, enviei mais 15 perguntas, em `avaliacao/perguntas-do-autor.toml`. Os artigos esperados foram definidos lendo a lei e registrados antes da medição. 13 têm resposta nos documentos:
+
+| Busca | Certo em 1º | Entre os 3 primeiros | Entre os 5 primeiros |
+| --- | --- | --- | --- |
+| BM25, artigo inteiro | 2 (15%) | 5 (38%) | 8 (62%) |
+| BM25, por parágrafo | 4 (31%) | 6 (46%) | 7 (54%) |
+| **Embeddings** | **12 (92%)** | **13 (100%)** | **13 (100%)** |
+| BM25 e embeddings | 7 (54%) | 9 (69%) | 10 (77%) |
+
+A ordem entre as buscas se manteve em perguntas que não influenciaram a escolha.
+
+### Limites desta medida
+
+- As perguntas dos dois conjuntos são claras e bem escritas. Um consumidor irritado escreve com gíria, erro e história no meio, e o número deve ser menor.
+- São 58 perguntas com resposta. Diferenças de uma ou duas não provam nada.
+- A nota da busca não diz quando falta resposta. A melhor nota das perguntas sem resposta chega a 0,72, e a de algumas com resposta começa em 0,67. Quem recusa precisa ser a etapa de resposta.
 
 ### Como os embeddings são feitos
 
 O modelo é o `gemini-embedding-2`, com 768 dimensões. Cada parágrafo ou inciso vira um vetor junto com o caput, e o artigo fica com a nota do seu melhor trecho. São 601 vetores, comparados em memória com NumPy, sem banco vetorial. Eles ficam gravados no repositório, então os testes e a avaliação rodam sem chave e sem gastar cota.
 
-As 15 sem resposta serão usadas para medir se o assistente sabe dizer que não encontrou.
+As 17 sem resposta, somando os dois conjuntos, serão usadas para medir se o assistente sabe dizer que não encontrou.
 
 ## Rodando
 

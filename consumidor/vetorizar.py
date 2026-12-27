@@ -9,7 +9,7 @@ import json
 import sys
 from pathlib import Path
 
-from .avaliar import VETORES_DAS_PERGUNTAS, ler_perguntas
+from .avaliar import CONJUNTOS, ler_perguntas
 from .busca import BASE
 from .gemini import ErroDoGemini, como_pergunta, gerar_embeddings
 from .semantica import (
@@ -33,7 +33,9 @@ def atualizar(caminho: Path, textos: list[str]) -> None:
 def main() -> int:
     try:
         atualizar(VETORES, textos_para_embedding(json.loads(BASE.read_text("utf-8"))))
-        atualizar(VETORES_DAS_PERGUNTAS, [como_pergunta(p["texto"]) for p in ler_perguntas()])
+        for caminho in CONJUNTOS.values():
+            textos = [como_pergunta(p["texto"]) for p in ler_perguntas(caminho)]
+            atualizar(caminho.with_suffix(".npz"), textos)
     except ErroDoGemini as erro:
         print(f"Erro: {erro}", file=sys.stderr)
         return 1

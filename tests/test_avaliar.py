@@ -1,18 +1,31 @@
 import json
 
-from consumidor.avaliar import Medida, acertos, buscas, ler_perguntas, medir
+import pytest
+
+from consumidor.avaliar import (
+    PERGUNTAS,
+    PERGUNTAS_DO_AUTOR,
+    Medida,
+    acertos,
+    buscas,
+    ler_perguntas,
+    medir,
+)
 from consumidor.busca import BASE
 
 
-def test_perguntas_apontam_para_artigos_que_existem():
+@pytest.mark.parametrize(
+    ("caminho", "total", "sem_resposta"), [(PERGUNTAS, 60, 15), (PERGUNTAS_DO_AUTOR, 15, 2)]
+)
+def test_perguntas_apontam_para_artigos_que_existem(caminho, total, sem_resposta):
     validos = {
         f"{r['documento']}:{r['artigo']}"
         for r in json.loads(BASE.read_text("utf-8"))
         if not r["vetado"]
     }
-    perguntas = ler_perguntas()
-    assert len({p["id"] for p in perguntas}) == len(perguntas) == 60
-    assert sum(not p["artigos"] for p in perguntas) == 15
+    perguntas = ler_perguntas(caminho)
+    assert len({p["id"] for p in perguntas}) == len(perguntas) == total
+    assert sum(not p["artigos"] for p in perguntas) == sem_resposta
     for p in perguntas:
         assert set(p["artigos"]) <= validos, p["texto"]
         assert bool(p["artigos"]) != ("fora" in p), p["texto"]
@@ -26,13 +39,10 @@ def test_posicao_e_acertos():
     assert [acertos([segundo, fora], n) for n in (1, 2, 5)] == [0, 1, 1]
 
 
-def test_busca_nao_piora_sem_ninguem_perceber():
-    # Resultados publicados no README. Se um deles mudar, atualize os dois lugares.
-    perguntas = ler_perguntas()
-    certos = {nome: acertos(medir(b, perguntas), 5) for nome, b in buscas(perguntas).items()}
-    assert certos == {
-        "BM25, artigo inteiro": 30,
-        "BM25, por parágrafo": 30,
-        "Embeddings": 44,
-        "BM25 e embeddings": 39,
-    }
+@pytest.mark.parametrize(
+    ("caminho", "esperado"), [(PERGUNTAS, [30, 30, 44, 39]), (PERGUNTAS_DO_AUTOR, [8, 7, 13, 10])]
+)
+def test_busca_nao_piora_sem_ninguem_perceber(caminho, esperado):
+    # Resultados publicados no README, na ordem da tabela. Se mudarem, atualize os dois lugares.
+    perguntas = ler_perguntas(caminho)
+    assert [acertos(medir(b, perguntas), 5) for b in buscas(caminho).values()] == esperado

@@ -16,8 +16,10 @@ from .busca import BuscaBM25
 from .gemini import como_pergunta
 from .semantica import BuscaCombinada, BuscaSemantica, ler_vetores
 
-PERGUNTAS = Path(__file__).resolve().parent.parent / "avaliacao" / "perguntas.toml"
-VETORES_DAS_PERGUNTAS = PERGUNTAS.with_name("perguntas.npz")
+PASTA = Path(__file__).resolve().parent.parent / "avaliacao"
+PERGUNTAS = PASTA / "perguntas.toml"
+PERGUNTAS_DO_AUTOR = PASTA / "perguntas-do-autor.toml"
+CONJUNTOS = {"Primeiro conjunto": PERGUNTAS, "Perguntas do autor": PERGUNTAS_DO_AUTOR}
 
 
 @dataclass(frozen=True)
@@ -48,15 +50,15 @@ def acertos(medidas: list[Medida], ate: int) -> int:
     return sum(m.posicao is not None and m.posicao <= ate for m in medidas)
 
 
-def vetores_das_perguntas(perguntas: list[dict]) -> dict[str, np.ndarray]:
-    textos = [p["texto"] for p in perguntas]
-    vetores = ler_vetores(VETORES_DAS_PERGUNTAS, [como_pergunta(t) for t in textos])
+def vetores_das_perguntas(caminho: Path) -> dict[str, np.ndarray]:
+    textos = [p["texto"] for p in ler_perguntas(caminho)]
+    vetores = ler_vetores(caminho.with_suffix(".npz"), [como_pergunta(t) for t in textos])
     return dict(zip(textos, vetores, strict=True))
 
 
-def buscas(perguntas: list[dict]) -> dict:
+def buscas(caminho: Path = PERGUNTAS) -> dict:
     bm25 = BuscaBM25.da_base()
-    semantica = BuscaSemantica.da_base(vetores_das_perguntas(perguntas).__getitem__)
+    semantica = BuscaSemantica.da_base(vetores_das_perguntas(caminho).__getitem__)
     return {
         "BM25, artigo inteiro": BuscaBM25.da_base(modo="artigo"),
         "BM25, por parágrafo": bm25,
@@ -66,20 +68,24 @@ def buscas(perguntas: list[dict]) -> dict:
 
 
 def main() -> None:
-    perguntas = ler_perguntas()
-    for nome, busca in buscas(perguntas).items():
-        medidas = medir(busca, perguntas)
-        total = len(medidas)
-        print(f"\n{nome} ({total} perguntas)")
-        for ate in (1, 3, 5):
-            n = acertos(medidas, ate)
-            print(f"  artigo certo entre os {ate} primeiros: {n} ({n / total:.0%})")
+    for conjunto, caminho in CONJUNTOS.items():
+        perguntas = ler_perguntas(caminho)
+        for nome, busca in buscas(caminho).items():
+            mostrar(f"{conjunto}: {nome}", medir(busca, perguntas))
+
+
+def mostrar(titulo: str, medidas: list[Medida]) -> None:
+    total = len(medidas)
+    print(f"\n{titulo} ({total} perguntas)")
+    for ate in (1, 3, 5):
+        n = acertos(medidas, ate)
+        print(f"  artigo certo entre os {ate} primeiros: {n} ({n / total:.0%})")
+    if erros := [m for m in medidas if m.posicao is None]:
         print("  não achou:")
-        for m in medidas:
-            if m.posicao is None:
-                esperado = " ou ".join(m.pergunta["artigos"])
-                print(f"    {m.pergunta['id']:>2}. {m.pergunta['texto']}")
-                print(f"        esperado {esperado}; veio {', '.join(m.achados) or 'nada'}")
+        for m in erros:
+            print(f"    {m.pergunta['id']:>2}. {m.pergunta['texto']}")
+            esperado = " ou ".join(m.pergunta["artigos"])
+            print(f"        esperado {esperado}; veio {', '.join(m.achados) or 'nada'}")
 
 
 if __name__ == "__main__":
