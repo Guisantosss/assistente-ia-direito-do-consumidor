@@ -100,7 +100,7 @@ def _enviar(modelo: str, metodo: str, corpo: dict) -> dict:
             detalhe = erro.read().decode(errors="replace")
             if "PerDay" in detalhe:
                 raise ErroDoGemini(f"acabou a cota gratuita de hoje do {modelo}") from erro
-            if erro.code in (429, 500, 503) and espera is not None:
+            if erro.code in (429, 500, 502, 503) and espera is not None:
                 time.sleep(espera)
                 continue
             raise ErroDoGemini(f"HTTP {erro.code}: {detalhe[:300]}") from erro

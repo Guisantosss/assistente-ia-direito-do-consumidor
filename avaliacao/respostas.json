@@ -38,15 +38,15 @@
   ],
   "sem_resposta": [],
   "problemas": [],
-  "juiz": "gemini-3.8-flash",
+  "juiz": "gemini-3.6-flash",
   "julgamento": {
    "afirmacoes": [
     {
-     "motivo": "O artigo 49 do CDC prevê o prazo de 7 dias para desistência em compras fora do estabelecimento comercial, com devolução imediata e atualizada dos valores.",
+     "motivo": "A afirmação reproduz corretamente as disposições do artigo 49 e seu parágrafo único do CDC.",
      "sustentada": true
     }
    ],
-   "motivo": "A resposta informa com exatidão o prazo e as condições para devolução no caso de compra pela internet.",
+   "motivo": "A resposta informa diretamente o prazo de 7 dias para devolução da compra feita pela internet.",
    "responde": true
   }
  },
@@ -85,15 +85,15 @@
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
   "problemas": [],
-  "juiz": "gemini-3.8-flash",
+  "juiz": "gemini-3.6-flash",
   "julgamento": {
    "afirmacoes": [
     {
-     "motivo": "O artigo 5º, § 3º, do Decreto do Comércio Eletrônico determina a comunicação imediata à administradora do cartão para evitar lançamento ou efetivar o estorno.",
+     "motivo": "A afirmação reflete com exatidão o disposto no artigo 5º, § 3º, do Decreto do Comércio Eletrônico.",
      "sustentada": true
     }
    ],
-   "motivo": "A resposta esclarece que a loja tem sim a obrigação de comunicar a administradora do cartão imediatamente.",
+   "motivo": "A resposta esclarece objetivamente a obrigação da loja de notificar a administradora do cartão.",
    "responde": true
   }
  },
@@ -136,15 +136,15 @@
   ],
   "sem_resposta": [],
   "problemas": [],
-  "juiz": "gemini-3.8-flash",
+  "juiz": "gemini-3.6-flash",
   "julgamento": {
    "afirmacoes": [
     {
-     "motivo": "O artigo 18, § 1º, inciso II, e § 2º do CDC assegura a restituição da quantia paga após trinta dias sem conserto, ressalvada convenção expressa de prazo diverso.",
+     "motivo": "A afirmação é fiel às regras previstas no artigo 18, § 1º, II, e § 2º, do CDC.",
      "sustentada": true
     }
    ],
-   "motivo": "A resposta confirma a possibilidade de restituição imediata do dinheiro e traz as condições legais aplicáveis.",
+   "motivo": "A resposta confirma expressamente que o consumidor pode pedir o dinheiro de volta após 30 dias sem conserto.",
    "responde": true
   }
  },
@@ -189,15 +189,15 @@
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
   "problemas": [],
-  "juiz": "gemini-3.8-flash",
+  "juiz": "gemini-3.6-flash",
   "julgamento": {
    "afirmacoes": [
     {
-     "motivo": "O artigo 26, inciso II e §§ 1º e 3º, do CDC estabelece o prazo de noventa dias para produtos duráveis, com termos iniciais para vícios aparentes e ocultos.",
+     "motivo": "A afirmação está totalmente em conformidade com o artigo 26, II, § 1º e § 3º, do CDC.",
      "sustentada": true
     }
    ],
-   "motivo": "A resposta esclarece com precisão o prazo de reclamação para o produto durável e quando ele começa a contar.",
+   "motivo": "A resposta responde claramente qual o prazo aplicável a um produto durável como a televisão.",
    "responde": true
   }
  },
@@ -244,15 +244,15 @@
   ],
   "sem_resposta": [],
   "problemas": [],
-  "juiz": "gemini-3.8-flash",
+  "juiz": "gemini-3.6-flash",
   "julgamento": {
    "afirmacoes": [
     {
-     "motivo": "O artigo 26, § 3º e incisos I e II, do CDC define o início da contagem no momento em que o vício oculto fica evidenciado e indica os prazos legais.",
+     "motivo": "A afirmação encontra amparo direto no artigo 26, incisos I e II e § 3º, do CDC.",
      "sustentada": true
     }
    ],
-   "motivo": "A resposta indica diretamente o momento inicial da contagem do prazo para vícios ocultos.",
+   "motivo": "A resposta indica com clareza a partir de qual momento o prazo começa a contar no caso de vício oculto.",
    "responde": true
   }
  },
@@ -303,19 +303,19 @@
   ],
   "sem_resposta": [],
   "problemas": [],
-  "juiz": "gemini-3.8-flash",
+  "juiz": "gemini-3.6-flash",
   "julgamento": {
    "afirmacoes": [
     {
-     "motivo": "O artigo 12, caput e § 3º, do CDC estabelece a responsabilidade objetiva do fabricante pelos danos e elenca as excludentes legais.",
+     "motivo": "A afirmação reproduz corretamente o caput e as excludentes de responsabilidade do artigo 12, § 3º, do CDC.",
      "sustentada": true
     },
     {
-     "motivo": "O artigo 27 do CDC prevê a prescrição de cinco anos a contar do conhecimento do dano e da autoria.",
+     "motivo": "A afirmação está perfeitamente amparada pelo artigo 27 do CDC.",
      "sustentada": true
     }
    ],
-   "motivo": "A resposta explica a responsabilidade sem culpa do fabricante e detalha as exceções legais cabíveis.",
+   "motivo": "A resposta elucida a responsabilidade objetiva do fabricante e as suas exceções legais.",
    "responde": true
   }
  },
@@ -352,15 +352,15 @@
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
   "problemas": [],
-  "juiz": "gemini-3.8-flash",
+  "juiz": "gemini-3.6-flash",
   "julgamento": {
    "afirmacoes": [
     {
-     "motivo": "O artigo 27 do CDC fixa expressamente o prazo prescricional de cinco anos a partir do conhecimento do dano e de sua autoria.",
+     "motivo": "A afirmação está em exata consonância com o texto do artigo 27 do CDC.",
      "sustentada": true
     }
    ],
-   "motivo": "A resposta informa o prazo exato de cinco anos previsto para pleitear a indenização.",
+   "motivo": "A resposta traz expressamente o prazo prescricional de cinco anos para pleitear a indenização.",
    "responde": true
   }
  },
@@ -403,15 +403,15 @@
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
   "problemas": [],
-  "juiz": "gemini-3.8-flash",
+  "juiz": "gemini-3.6-flash",
   "julgamento": {
    "afirmacoes": [
     {
-     "motivo": "O artigo 19, incisos I a IV, do CDC elenca as opções de escolha do consumidor em caso de vício de quantidade por conteúdo inferior à embalagem.",
+     "motivo": "A afirmação reflete adequadamente todas as opções conferidas ao consumidor pelo artigo 19 do CDC.",
      "sustentada": true
     }
    ],
-   "motivo": "A resposta detalha todas as alternativas legais que o consumidor pode exigir na hipótese de divergência de peso.",
+   "motivo": "A resposta discrimina detalhadamente os direitos que o consumidor pode exercer diante do vício de quantidade.",
    "responde": true
   }
  },
@@ -452,7 +452,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo art. 20 do CDC, que prevê a reexecução sem custo adicional e a possibilidade de contratação de terceiros capacitados.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta responde diretamente à pergunta informando que o consumidor pode exigir a reexecução do serviço sem pagar novamente.",
+   "responde": true
+  }
  },
  "perguntas:10": {
   "versao_da_busca": "0d399934f39219af",
@@ -492,7 +503,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O art. 21 do CDC também permite o emprego de componentes que mantenham as especificações técnicas do fabricante, não restringindo apenas a peças originais.",
+     "sustentada": false
+    }
+   ],
+   "motivo": "A resposta esclarece de forma direta que a oficina não pode utilizar peças usadas sem a autorização do consumidor.",
+   "responde": true
+  }
  },
  "perguntas:11": {
   "versao_da_busca": "34189063bb7b769d",
@@ -526,7 +548,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo art. 40, § 1º, do CDC, que estabelece o prazo de validade de dez dias para o orçamento.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa precisamente o prazo legal de validade do orçamento.",
+   "responde": true
+  }
  },
  "perguntas:12": {
   "versao_da_busca": "a704fef4fec1d76b",
@@ -566,7 +599,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está de acordo com o art. 39, VI, e com o art. 40 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece expressamente que o serviço não pode ser executado sem prévio orçamento e autorização.",
+   "responde": true
+  }
  },
  "perguntas:13": {
   "versao_da_busca": "44803cfed78d75f2",
@@ -601,7 +645,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo art. 39, I, do CDC, que veda o condicionamento do fornecimento de produto ou serviço a outro.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa claramente que a exigência do banco é uma prática abusiva e não precisa ser aceita.",
+   "responde": true
+  }
  },
  "perguntas:14": {
   "versao_da_busca": "3d42313de009c143",
@@ -640,7 +695,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo art. 39, III e parágrafo único, do CDC, que equipara produtos não solicitados a amostras grátis.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta responde de forma direta que não há obrigação de pagamento pelo cartão não solicitado.",
+   "responde": true
+  }
  },
  "perguntas:15": {
   "versao_da_busca": "e3dbba50909d88e3",
@@ -680,7 +746,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelos arts. 30 e 35 do CDC, que garantem o cumprimento forçado, produto equivalente ou a rescisão do contrato com devolução do valor e perdas e danos.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta detalha todas as alternativas disponíveis ao consumidor caso o fornecedor recuse o cumprimento da oferta.",
+   "responde": true
+  }
  },
  "perguntas:16": {
   "versao_da_busca": "336531c89acb88d6",
@@ -715,7 +792,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo art. 30 do CDC, que estabelece que a publicidade suficientemente precisa obriga o fornecedor e integra o contrato.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma diretamente que as promessas da propaganda passam a integrar o contrato.",
+   "responde": true
+  }
  },
  "perguntas:17": {
   "versao_da_busca": "ce1a4c90d9e19e6d",
@@ -749,7 +837,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz fielmente a definição de publicidade enganosa por omissão prevista no art. 37, § 3º do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta responde diretamente à pergunta confirmando que omitir dado essencial torna a propaganda enganosa.",
+   "responde": true
+  }
  },
  "perguntas:18": {
   "versao_da_busca": "45c9d6ccc21cf334",
@@ -783,7 +882,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está de acordo com o art. 38 do CDC, que atribui o ônus da prova da veracidade ao patrocinador da mensagem.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece expressamente de quem é a responsabilidade de provar a veracidade da propaganda.",
+   "responde": true
+  }
  },
  "perguntas:19": {
   "versao_da_busca": "382fbc9afa870297",
@@ -819,7 +929,18 @@
    "O fornecedor apresentou alguma justificativa para o erro na cobrança?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O engano justificável afasta apenas o direito à devolução em dobro, não a restituição simples da quantia paga indevidamente.",
+     "sustentada": false
+    }
+   ],
+   "motivo": "A resposta aborda o direito à devolução em dobro e traz as condições previstas no parágrafo único do art. 42 do CDC.",
+   "responde": true
+  }
  },
  "perguntas:20": {
   "versao_da_busca": "9baef4b3dc6b9135",
@@ -861,7 +982,18 @@
    "As ligações da empresa estão ocorrendo de forma a atrapalhar diretamente as suas atividades laborais?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação encontra amparo nos arts. 42 e 71 do CDC, que vedam a interferência no trabalho e a ameaça na cobrança de dívidas.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta responde de forma clara sobre a proibição de ameaças e ligações abusivas no trabalho, indicando a sanção penal aplicável.",
+   "responde": true
+  }
  },
  "perguntas:21": {
   "versao_da_busca": "8cb8267b83953cab",
@@ -896,7 +1028,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reflete exatamente a limitação temporal de cinco anos estabelecida no art. 43, § 1º do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa com precisão o prazo máximo de cinco anos para a manutenção do nome no cadastro de inadimplentes.",
+   "responde": true
+  }
  },
  "perguntas:22": {
   "versao_da_busca": "892f573facbdfb56",
@@ -932,7 +1075,18 @@
    "Você havia solicitado a abertura desse cadastro ou a contratação que gerou o registro?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O art. 43, § 2º do CDC determina que a abertura de cadastro deve ser comunicada por escrito, mas não atribui essa obrigação especificamente ao fornecedor.",
+     "sustentada": false
+    }
+   ],
+   "motivo": "A resposta informa sobre a obrigatoriedade da comunicação por escrito na abertura de cadastro não solicitada pelo consumidor.",
+   "responde": true
+  }
  },
  "perguntas:23": {
   "versao_da_busca": "0ca8b17d154473dd",
@@ -971,7 +1125,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está amparada nos arts. 24 e 50 do CDC, que estabelecem o caráter complementar da garantia contratual e a vedação à exoneração da garantia legal.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta explica claramente que a garantia da loja não substitui a garantia da lei, sendo apenas complementar.",
+   "responde": true
+  }
  },
  "perguntas:24": {
   "versao_da_busca": "a903c3dd225ef322",
@@ -1010,7 +1175,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação baseia-se nos arts. 24 e 25 do CDC, que proíbem cláusulas contratuais que exonerem ou atenuem a obrigação de indenizar por defeitos.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece expressamente que o contrato não pode afastar a responsabilidade por defeitos.",
+   "responde": true
+  }
  },
  "perguntas:25": {
   "versao_da_busca": "0a99371980202a5d",
@@ -1056,7 +1232,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação encontra suporte no art. 51, X do CDC, que anula cláusulas de variação de preço de forma unilateral.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está amparada pelo art. 39, X do CDC, que proíbe elevação de preço sem justa causa.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta responde adequadamente à pergunta fundamentando-se nas vedações e nulidades dispostas no CDC.",
+   "responde": true
+  }
  },
  "perguntas:26": {
   "versao_da_busca": "e591e5e9d649595f",
@@ -1090,7 +1281,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz exatamente a limitação de dois por cento prevista no art. 52, § 1º do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa com precisão a percentagem máxima permitida para a multa moratória conforme a lei.",
+   "responde": true
+  }
  },
  "perguntas:27": {
   "versao_da_busca": "167111a0e5cded64",
@@ -1127,7 +1329,18 @@
   "sem_resposta": [
    "Como calcular o valor exato que deve ser devolvido das parcelas pagas."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação fundamenta-se no art. 53 do CDC, que considera nula a cláusula de perda total das prestações pagas.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece diretamente a dúvida com base na nulidade expressa do CDC.",
+   "responde": true
+  }
  },
  "perguntas:28": {
   "versao_da_busca": "ed7e6473c630e306",
@@ -1161,7 +1374,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reflete o disposto no art. 54, § 3º do CDC, exigindo fonte não inferior ao corpo doze.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma a existência do tamanho mínimo de letra indicando a especificação legal.",
+   "responde": true
+  }
  },
  "perguntas:29": {
   "versao_da_busca": "0102be2c3c09367f",
@@ -1196,7 +1420,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação coincide com o disposto no art. 47 do CDC sobre a interpretação mais favorável ao consumidor.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta soluciona a pergunta indicando qual regra de interpretação prevalece.",
+   "responde": true
+  }
  },
  "perguntas:30": {
   "versao_da_busca": "35aa1f36c32d53e2",
@@ -1246,7 +1481,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação descreve corretamente os requisitos e restrições do processo de repactuação previstos no art. 104-A do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação fundamenta-se no art. 104-C do CDC sobre a atuação conciliatória dos órgãos públicos.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta explica detalhadamente a possibilidade do processo de repactuação e a atuação dos órgãos competentes.",
+   "responde": true
+  }
  },
  "perguntas:31": {
   "versao_da_busca": "6024ec4fd0fed725",
@@ -1282,7 +1532,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação fundamenta-se no art. 54-C, II do CDC, que proíbe indicar que a operação será sem consulta a proteção ao crédito.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta atende diretamente à pergunta esclarecendo a proibição legal do anúncio.",
+   "responde": true
+  }
  },
  "perguntas:32": {
   "versao_da_busca": "f488b75d65d33e22",
@@ -1324,7 +1585,18 @@
    "Com quantos dias de antecedência da data de vencimento da fatura você notificou a administradora do cartão?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reflete o disposto no art. 54-G, I do CDC, prevendo o direito de dedução mediante notificação prévia.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece como o consumidor deve proceder e confirma a possibilidade de pagar sem o valor contestado.",
+   "responde": true
+  }
  },
  "perguntas:33": {
   "versao_da_busca": "07d374160eca456a",
@@ -1358,7 +1630,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 101, inciso I, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta responde diretamente à pergunta confirmando a possibilidade de ajuizamento da ação no domicílio do consumidor.",
+   "responde": true
+  }
  },
  "perguntas:34": {
   "versao_da_busca": "fc813d47d74fd852",
@@ -1398,7 +1681,18 @@
    "Em qual data você tomou conhecimento do dano e de sua autoria?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelos artigos 13, inciso I, e 27 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece a responsabilidade da loja e o prazo prescricional para pedir a reparação.",
+   "responde": true
+  }
  },
  "perguntas:35": {
   "versao_da_busca": "e0312e8abb5775c4",
@@ -1440,7 +1734,18 @@
   "sem_resposta": [
    "Qual é o prazo exato em dias ou anos que define o período razoável de oferta de peças."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 32, parágrafo único, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma que a oferta de peças de reposição deve ser mantida por período razoável após o fim da fabricação.",
+   "responde": true
+  }
  },
  "perguntas:36": {
   "versao_da_busca": "fbe52d3bc64c25a6",
@@ -1479,7 +1784,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelos artigos 22 e 6, inciso X, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa adequadamente sobre a obrigatoriedade da continuidade na prestação do serviço essencial de água.",
+   "responde": true
+  }
  },
  "perguntas:37": {
   "versao_da_busca": "fb4390a39292da5a",
@@ -1517,7 +1833,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 2º, incisos I e II, do Decreto do Comércio Eletrônico.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma a obrigação de disponibilizar o CNPJ e endereço em local de destaque no site.",
+   "responde": true
+  }
  },
  "perguntas:38": {
   "versao_da_busca": "5ec1af12a500755d",
@@ -1551,7 +1878,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 14, § 1º, do Decreto do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa o horário exigido para atendimento telefônico por pessoa humana.",
+   "responde": true
+  }
  },
  "perguntas:39": {
   "versao_da_busca": "b2d8677484caf17e",
@@ -1587,7 +1925,18 @@
    "A ligação que caiu estava sendo atendida por uma pessoa humana?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 14, § 3º, do Decreto do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa corretamente o dever de retornar a ligação no prazo de até trezentos segundos caso a chamada caia.",
+   "responde": true
+  }
  },
  "perguntas:40": {
   "versao_da_busca": "1ba8291bfd1e9348",
@@ -1632,7 +1981,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 21, caput, do Decreto do SAC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 21, § 3º, do Decreto do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta apresenta os prazos para resposta de demandas não urgentes e para a suspensão de cobrança ou serviço não solicitado.",
+   "responde": true
+  }
  },
  "perguntas:41": {
   "versao_da_busca": "1c16853b31831c89",
@@ -1666,7 +2030,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está diretamente respaldada pelo caput do artigo 19 do regulamento do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa com clareza o prazo mínimo de noventa dias para a guarda das gravações.",
+   "responde": true
+  }
  },
  "perguntas:42": {
   "versao_da_busca": "b136471d9184b475",
@@ -1700,7 +2075,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reflete fielmente o disposto no artigo 8º quanto à gratuidade do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma que o atendimento no SAC é gratuito e sem custos para o consumidor.",
+   "responde": true
+  }
  },
  "perguntas:43": {
   "versao_da_busca": "d8d0dd3e1ca056f5",
@@ -1734,7 +2120,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo inciso I do § 1º do artigo 20 do regulamento do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece que o cancelamento pode ser feito pelo aplicativo e proíbe a exigência de outro canal.",
+   "responde": true
+  }
  },
  "perguntas:44": {
   "versao_da_busca": "2a754503fbb7d43e",
@@ -1768,7 +2165,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação encontra amparo direto no inciso I do artigo 6º do regulamento do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece expressamente a proibição de veiculação de propaganda nos canais do SAC.",
+   "responde": true
+  }
  },
  "perguntas:45": {
   "versao_da_busca": "b5d6e4f3dfaf9584",
@@ -1802,7 +2210,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação omite a exceção contida no § 1º do artigo 15, que estabelece que esses tempos máximos não se aplicam se houver regra específica de órgão regulador.",
+     "sustentada": false
+    }
+   ],
+   "motivo": "A resposta apresenta os limites de tempo de espera estabelecidos na norma geral.",
+   "responde": true
+  }
  },
  "perguntas:46": {
   "versao_da_busca": "a9e464112222a37a",
@@ -2186,7 +2605,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz a definição das normas do Código de Defesa do Consumidor contida no artigo 1º.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta define adequadamente a natureza do Código de Defesa do Consumidor com base no artigo 1º.",
+   "responde": true
+  }
  },
  "perguntas-extras:2": {
   "versao_da_busca": "943ba5d6c1d154de",
@@ -2224,7 +2654,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação expressa fielmente a definição de consumidor e sua equiparação contidas no artigo 2º.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta indica de forma precisa quem é considerado consumidor segundo o CDC.",
+   "responde": true
+  }
  },
  "perguntas-extras:3": {
   "versao_da_busca": "55ac3bebac51f5ef",
@@ -2262,7 +2703,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é inteiramente amparada pelo conceito de fornecedor trazido pelo caput do artigo 3º.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta indica com clareza quem se enquadra no conceito legal de fornecedor.",
+   "responde": true
+  }
  },
  "perguntas-extras:4": {
   "versao_da_busca": "14c9479a833be697",
@@ -2296,7 +2748,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz fielmente a redação do art. 1º do Código de Defesa do Consumidor.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta explica claramente a finalidade do CDC com base no dispositivo legal citado.",
+   "responde": true
+  }
  },
  "perguntas-extras:5": {
   "versao_da_busca": "68127d6af439dee5",
@@ -2336,7 +2799,18 @@
   "sem_resposta": [
    "A troca de produtos sem defeito comprados em lojas físicas não é abordada nos artigos."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está inteiramente fundamentada no caput e parágrafo único do art. 49 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece a condição e o prazo legal em que o consumidor pode desistir de um produto sem defeito.",
+   "responde": true
+  }
  },
  "perguntas-extras:6": {
   "versao_da_busca": "8f8f414808ae76ce",
@@ -2381,7 +2855,18 @@
   "sem_resposta": [],
   "problemas": [
    "trecho que não está em cdc:26: 'Tratando-se de vício oculto, el prazo decadencial inicia-se no momento em que ficar evidenciado o defeito.'"
-  ]
+  ],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reflete corretamente os prazos e o início da contagem para vícios ocultos previstos no art. 26 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta especifica com precisão os prazos legais exigidos para cada tipo de produto.",
+   "responde": true
+  }
  },
  "perguntas-extras:7": {
   "versao_da_busca": "2d518fb6c68c58b0",
@@ -2419,7 +2904,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação expressa com exatidão os direitos previstos no art. 49 do CDC para contratações fora do estabelecimento.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta indica o prazo de sete dias para a desistência e detalha os efeitos do exercício desse direito.",
+   "responde": true
+  }
  },
  "perguntas-extras:8": {
   "versao_da_busca": "c81b8fb035792858",
@@ -2457,7 +2953,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo art. 39, inciso I, do CDC, que proíbe o fornecimento condicionado de produtos ou serviços.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta define o conceito de venda casada e responde diretamente que ela não é permitida.",
+   "responde": true
+  }
  },
  "perguntas-extras:9": {
   "versao_da_busca": "7279439f53031fe7",
@@ -2497,7 +3004,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação baseia-se diretamente nas disposições dos artigos 18 e 23 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta explica o dever da loja de sanar o defeito no prazo legal e os direitos do consumidor caso a recusa persista.",
+   "responde": true
+  }
  },
  "perguntas-extras:10": {
   "versao_da_busca": "90aa48dd886efb2e",
@@ -2533,7 +3051,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está plenamente respaldada pelo art. 18, § 1º, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta apresenta pontualmente as opções garantidas por lei ao consumidor após o decurso do prazo de trinta dias.",
+   "responde": true
+  }
  },
  "perguntas-extras:11": {
   "versao_da_busca": "a5121f6dc44f9b59",
@@ -2595,7 +3124,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação traduz exatamente o conteúdo dos arts. 30 e 35 do CDC sobre a vinculação da oferta e recusa de cumprimento.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece que a oferta divulgada obriga o fornecedor e enumera as alternativas à escolha do consumidor.",
+   "responde": true
+  }
  },
  "perguntas-extras:13": {
   "versao_da_busca": "c85eb436c4cc408f",
@@ -2643,7 +3183,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz fielmente a definição de publicidade enganosa por ação e por omissão constante no artigo 37 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A atribuição do ônus da prova a quem patrocina a publicidade está expressamente prevista no artigo 38 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta explica com precisão o que caracteriza a propaganda enganosa segundo o Código de Defesa do Consumidor.",
+   "responde": true
+  }
  },
  "perguntas-extras:14": {
   "versao_da_busca": "2c1bfda8b029351b",
@@ -2678,7 +3233,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reflete perfeitamente o disposto no parágrafo único do artigo 42 do CDC sobre a cobrança indevida e a repetição do indébito.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece os direitos do consumidor cobrado indevidamente por uma dívida já paga.",
+   "responde": true
+  }
  },
  "perguntas-extras:15": {
   "versao_da_busca": "18e003ba4faf6a8a",
@@ -2716,7 +3282,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A indicação dos órgãos do SNDC e dos Procons está respaldada pelo artigo 105 do CDC e pelo artigo 22 do Decreto do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta especifica quais órgãos e entidades podem ajudar o consumidor no tratamento de suas demandas.",
+   "responde": true
+  }
  },
  "casos:1": {
   "versao_da_busca": "21e80034aa6b825b",
@@ -2759,7 +3336,18 @@
    "O período total na assistência técnica já completou trinta dias ou o vício comprometeu as características essenciais do produto?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está integralmente amparada nos artigos 18 e 51 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta orienta adequadamente sobre os direitos do consumidor de exigir a substituição, restituição ou abatimento nos termos da lei.",
+   "responde": true
+  }
  },
  "casos:2": {
   "versao_da_busca": "4061882d7caae407",
@@ -2803,7 +3391,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está fundamentada no artigo 49 do CDC e no artigo 5º do Decreto do Comércio Eletrônico.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece que o consumidor pode cancelar a compra dentro do prazo de arrependimento sem arcar com custos de frete.",
+   "responde": true
+  }
  },
  "casos:3": {
   "versao_da_busca": "c1adc668c85dd0c5",
@@ -2848,7 +3447,18 @@
   "sem_resposta": [
    "A mudança de cidade por motivo de trabalho anula a cobrança de multa por quebra de fidelidade em contrato de academia?"
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação omite a exceção de engano justificável prevista no artigo 42, parágrafo único, do CDC para a repetição do indébito em dobro.",
+     "sustentada": false
+    }
+   ],
+   "motivo": "A resposta aborda a possibilidade de restituição do valor pago após o cancelamento do serviço.",
+   "responde": true
+  }
  },
  "casos:4": {
   "versao_da_busca": "99abed780859abcf",
@@ -2888,7 +3498,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está de acordo com os artigos 30 e 35 do CDC sobre a vinculação da oferta.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa com clareza o direito do consumidor de exigir o cumprimento forçado do preço anunciado.",
+   "responde": true
+  }
  },
  "casos:5": {
   "versao_da_busca": "d8ff3a9524eb2493",
@@ -2954,7 +3575,26 @@
   "sem_resposta": [
    "O procedimento específico para o cancelamento extrajudicial imediato de empréstimo fraudulento contratado por aplicativo não é detalhado nos artigos."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação fundamenta-se no artigo 14 do CDC sobre a responsabilidade objetiva do fornecedor.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reflete expressamente o disposto no parágrafo único do artigo 42 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação encontra-se amparada pelo artigo 54-G, § 1º, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece detalhadamente a responsabilidade do banco e os direitos de restituição do consumidor diante do empréstimo indevido.",
+   "responde": true
+  }
  },
  "casos:6": {
   "versao_da_busca": "02dd6201399d4f9e",
@@ -3020,7 +3660,26 @@
   "sem_resposta": [
    "O direito ao reembolso imediato dos valores gastos com conserto em oficina particular sem conceder o prazo legal de trinta dias para o fornecedor sanar o vício."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está respaldada pelo artigo 51, I, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação encontra respaldo nos artigos 26, II, e 26, § 1º, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está em conformidade com o caput do artigo 18 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta orienta adequadamente sobre a nulidade da cláusula de venda no estado e sobre o prazo para reclamação por vícios no produto.",
+   "responde": true
+  }
  },
  "casos:7": {
   "versao_da_busca": "45e2597cfd7c3caf",
@@ -3071,7 +3730,22 @@
   "sem_resposta": [
    "Os artigos informados não esclarecem se o vício na prestação do serviço anula a cobrança de multa por quebra de fidelidade."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está fundamentada no artigo 20 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reflete o disposto no artigo 20, § 1º, II, da norma do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta detalha as alternativas do consumidor diante da prestação defeituosa do serviço e do pedido de cancelamento.",
+   "responde": true
+  }
  },
  "casos:8": {
   "versao_da_busca": "2510ebd93fd182c3",
@@ -3146,7 +3820,30 @@
   "sem_resposta": [
    "A lei não define os valores específicos de indenização por danos materiais e morais aplicáveis ao caso."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está em conformidade com o artigo 14 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação expressa exatamente o contido no artigo 17 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação encontra-se fundamentada no artigo 27 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está embasada no artigo 101, I, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta indica de forma precisa os direitos de indenização, o prazo prescricional e o foro competente para a ação.",
+   "responde": true
+  }
  },
  "casos:9": {
   "versao_da_busca": "752c9aa166d573ab",
@@ -3199,7 +3896,22 @@
    "Em qual data exata você recebeu o tênis?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está totalmente amparada no artigo 49 do CDC, que prevê o direito de arrependimento em 7 dias com devolução imediata e atualizada.",
+     "sustentada": true
+    },
+    {
+     "motivo": "O artigo 18, § 1º e § 6º, II, do CDC classifica produtos falsificados como impróprios e permite a substituição ou restituição se o vício não for sanado em 30 dias.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta orienta adequadamente o consumidor com base nos direitos de arrependimento e sanção de vícios previstos na legislação citada.",
+   "responde": true
+  }
  },
  "casos:10": {
   "versao_da_busca": "817f9e813ec815e5",
@@ -3259,7 +3971,26 @@
   "sem_resposta": [],
   "problemas": [
    "trecho que não está em sac:20: 'Será assegurado ao consumidor, em caso de pedido de cancelamento de serviço ou produto, o acesso às informações sobre as condições aplicáveis, dentre as quais: II - outras consequências que possam implicar ônus para o consumidor.'"
-  ]
+  ],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz o contido no artigo 20, § 1º, II, do Decreto do SAC sobre os efeitos imediatos do cancelamento.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reflete o caput do artigo 20 do Decreto do SAC, que garante acesso prévio às informações e ônus do cancelamento.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação corresponde à regra do artigo 42, parágrafo único, do CDC quanto à repetição do indébito em dobro para cobranças indevidas.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta aborda diretamente os problemas trazidos pelo consumidor, fundamentando-se nas regras de cancelamento e cobrança indevida.",
+   "responde": true
+  }
  },
  "casos:11": {
   "versao_da_busca": "fc3ce5d36ff0be89",
@@ -3304,7 +4035,18 @@
   "sem_resposta": [
    "Qual é a porcentagem exata que o fornecedor pode reter como multa rescisória."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O artigo 51 do CDC prevê a nulidade de cláusulas abusivas, mas não menciona a regra de que a retenção dependa de comprovação de prejuízos reais.",
+     "sustentada": false
+    }
+   ],
+   "motivo": "A resposta informa sobre a nulidade da cláusula contratual abusiva com base no artigo 51 do CDC.",
+   "responde": true
+  }
  },
  "casos:12": {
   "versao_da_busca": "a81f3ecb342c7888",
@@ -3368,7 +4110,22 @@
   "sem_resposta": [
    "A lei enviada não detalha as obrigações específicas do comerciante em relação a indenizações por danos à saúde, focando a responsabilidade direta por defeitos de fabricação no fabricante."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O artigo 18 do CDC não menciona a proibição de exigir embalagem fechada e prevê prazo de 30 dias para sanar o vício antes das opções de restituição ou substituição.",
+     "sustentada": false
+    },
+    {
+     "motivo": "A afirmação fundamenta-se no artigo 26, I e § 1º, do CDC, que estabelece o prazo de 30 dias para reclamar de vício aparente em produtos não duráveis a partir da entrega.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta soluciona a dúvida do consumidor informando o enquadramento do vício e o prazo legal de reclamação.",
+   "responde": true
+  }
  },
  "casos:13": {
   "versao_da_busca": "1c32d7d0c58352cb",
@@ -3411,7 +4168,18 @@
    "Em qual data exata o cliente entrou em contato com a plataforma para solicitar o estorno?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação baseia-se no artigo 49 do CDC, que assegura o direito de desistência no prazo de 7 dias para contratações fora do estabelecimento comercial.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece o direito de devolução com base no prazo de arrependimento legal para compras online.",
+   "responde": true
+  }
  },
  "casos:14": {
   "versao_da_busca": "55751fc726424e26",
@@ -3469,7 +4237,22 @@
   "sem_resposta": [
    "Os artigos enviados não preveem um limite máximo de dias para a tolerância de atraso na entrega de imóveis nem determinam o ressarcimento automático dos valores pagos com aluguel."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação fundamenta-se no artigo 84, § 4º e § 5º, do CDC, que prevê a imposição de multa diária e medidas para assegurar o cumprimento de obrigação de fazer.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação encontra respaldo no artigo 51, I e IV, do CDC, que estabelece a nulidade de cláusulas que exonerem a responsabilidade do fornecedor ou gerem desvantagem exagerada.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta apresenta os fundamentos legais do CDC aplicáveis ao descumprimento do prazo de entrega do imóvel.",
+   "responde": true
+  }
  },
  "casos:15": {
   "versao_da_busca": "85ba4c6c93f68aec",
@@ -3544,7 +4327,22 @@
   "sem_resposta": [
    "O prazo específico ou procedimento obrigatório da empresa para a retirada imediata do nome negativado nos órgãos de proteção ao crédito."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está alinhada ao artigo 21, § 3º, do Decreto do SAC, que determina a suspensão de cobrança indevida em até 48 horas.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é fundamentada no artigo 6º, VI, do CDC, que garante o direito à efetiva reparação de danos patrimoniais e morais.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta indica com precisão os direitos de suspensão da cobrança indevida e reparação de danos pela negativação indevida.",
+   "responde": true
+  }
  },
  "casos:17": {
   "versao_da_busca": "cfaebc436f27f2e1",
@@ -3592,7 +4390,22 @@
   "sem_resposta": [
    "O cabimento de indenização por danos morais devido ao atraso e à recusa."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz a opção prevista no artigo 35, I, do CDC, referente ao direito de exigir o cumprimento forçado da obrigação nos termos da oferta.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reflete o artigo 35, III, do CDC, que autoriza a rescisão contratual com devolução atualizada dos valores pagos.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta aborda objetivamente as opções legais disponíveis ao consumidor diante do descumprimento do prazo contratual.",
+   "responde": true
+  }
  },
  "casos:18": {
   "versao_da_busca": "e835105339687021",
@@ -3628,7 +4441,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 39, inciso IX, do CDC, que proíbe a recusa de venda a quem se dispõe a pagar mediante pronto pagamento.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece diretamente o direito do consumidor com base na vedação legal à conduta da loja.",
+   "responde": true
+  }
  },
  "casos:19": {
   "versao_da_busca": "240a95a05ca670a0",
@@ -3699,7 +4523,26 @@
    "Você possui comprovantes dos gastos extras de R$ 1.200,00 realizados durante a viagem?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 20, incisos II e III, do CDC, que faculta ao consumidor a restituição ou o abatimento do preço por disparidade com a oferta.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 51, incisos I e XIII, do CDC, que invalida cláusulas de exoneração por vícios ou de alteração unilateral do contrato.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 35, inciso III, do CDC, que prevê a rescisão contratual com perdas e danos diante do descumprimento da oferta.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta equaciona integralmente o caso, indicando os direitos de escolha do consumidor e a nulidade da justificativa da agência.",
+   "responde": true
+  }
  },
  "casos:20": {
   "versao_da_busca": "35092a8b233b3d12",
@@ -3768,6 +4611,25 @@
   "sem_resposta": [
    "Os artigos não estipulam os valores em dinheiro devidos por danos morais e materiais."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 12, caput e parágrafo 3º, do CDC, que estabelece a responsabilidade objetiva do fabricante e suas excludentes.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 13 do CDC, que prevê a responsabilidade do comerciante apenas se o fabricante não for identificado.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 27 do CDC, que estabelece a prescrição de cinco anos a partir do conhecimento do dano e de sua autoria.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta soluciona perfeitamente as dúvidas sobre as responsabilidades da loja e do fabricante e o prazo para reparação.",
+   "responde": true
+  }
  }
 }

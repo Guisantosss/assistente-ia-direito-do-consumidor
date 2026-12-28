@@ -34,7 +34,7 @@ from .questoes import Achados
 from .responder import Assistente
 
 RESPOSTAS = PASTA / "respostas.json"
-JUIZ = "gemini-3.8-flash"
+JUIZ = "gemini-3.6-flash"
 POR_JULGAMENTO = 8
 EM_PARALELO = 2
 
@@ -180,7 +180,7 @@ def julgar_respostas(perguntas: list[dict]) -> None:
         return {c: respostas[c] | {"juiz": JUIZ, "julgamento": julgados[c]} for c in chaves}
 
     feitas = {p["chave"]: respostas[p["chave"]] for p in perguntas if p["chave"] in respostas}
-    sem_juiz = [c for c, r in feitas.items() if r["afirmacoes"] and "julgamento" not in r]
+    sem_juiz = [c for c, r in feitas.items() if r["afirmacoes"] and r.get("juiz") != JUIZ]
     lotes = [sem_juiz[i : i + POR_JULGAMENTO] for i in range(0, len(sem_juiz), POR_JULGAMENTO)]
     _em_paralelo(julgar, lotes, respostas)
 
