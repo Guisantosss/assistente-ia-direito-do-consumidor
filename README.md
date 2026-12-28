@@ -8,7 +8,7 @@
 
 ## O problema
 
-Toda empresa tem um documento que ninguém tem tempo de ler: a política de troca, o regimento, o manual, o contrato. A resposta está lá, mas achar demora. Aí cada pessoa responde de um jeito, ou pergunta sempre para o mesmo colega.
+Quase toda empresa tem um documento que ninguém tem tempo de ler: a política de troca, o regimento, o manual, o contrato. A resposta está lá, mas achar demora. Aí cada pessoa responde de um jeito, ou pergunta sempre para o mesmo colega.
 
 Uma IA comum responde rápido, mas pode inventar. E, sem ver de onde veio a resposta, não dá para saber quando isso aconteceu.
 
@@ -32,7 +32,7 @@ Troque a lei pelos documentos da empresa, e a mesma ideia serve para outras dore
 | **Loja** | Cada vendedor explica a troca de um jeito | "O cliente abriu a caixa. Ainda posso trocar?" |
 | **RH** | As mesmas dúvidas chegam toda semana | "Quantos dias de licença eu tenho?" |
 | **Condomínio** | Ninguém acha a regra no regimento | "Posso fazer obra no sábado?" |
-| **Assistência técnica** | O técnico para o serviço para abrir o manual | "O que significa o erro E4?" |
+| **Assistência técnica** | O técnico interrompe o serviço para abrir o manual | "O que significa o erro E4?" |
 | **Imobiliária** | O contrato é longo e o inquilino quer saber agora | "Qual é a multa se eu sair antes?" |
 | **Escola** | A secretaria repete a mesma resposta o dia todo | "Até quando posso trancar a matrícula?" |
 
