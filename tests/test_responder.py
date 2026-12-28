@@ -34,7 +34,7 @@ class ModeloFalso:
         self.saidas = list(saidas)
         self.mensagens = []
 
-    def __call__(self, modelo, instrucao, mensagem, esquema):
+    def __call__(self, modelo, instrucao, mensagem, esquema, pensar):
         self.mensagens.append(mensagem)
         return self.saidas.pop(0)
 
@@ -102,6 +102,19 @@ def test_sumula_que_o_modelo_sabe_de_memoria_e_recusada():
     resposta, modelo = responder(com_sumula, CERTA)
     assert "súmula" in resposta.problemas[0]
     assert resposta.afirmacoes == CERTA["afirmacoes"]
+
+
+@pytest.mark.parametrize(
+    ("texto", "esperado"),
+    [
+        ("Sim, a loja tem que vender.", "A loja tem que vender."),
+        ("Não. O prazo é de 7 dias.", "O prazo é de 7 dias."),
+        ("Não pode cobrar de novo.", "Não pode cobrar de novo."),
+    ],
+)
+def test_sim_ou_nao_do_modelo_sai_da_frente_da_resposta(texto, esperado):
+    resposta, _ = responder(saida("desistir do contrato, no prazo de 7 dias", texto=texto))
+    assert resposta.afirmacoes[0]["texto"] == esperado
 
 
 def test_perguntas_ao_cliente_nao_viram_afirmacao_sobre_a_lei():

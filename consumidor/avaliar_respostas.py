@@ -30,6 +30,7 @@ from . import questoes, responder
 from .avaliar import CASOS, CONJUNTOS, PASTA, cobertas, ler_casos, ler_perguntas
 from .busca import BASE
 from .gemini import ErroDoGemini, gerar_json
+from .questoes import Achados
 from .responder import Assistente
 
 RESPOSTAS = PASTA / "respostas.json"
@@ -122,13 +123,20 @@ def _em_paralelo(tarefa: Callable, itens: Iterable, respostas: dict[str, dict]) 
             raise
 
 
+def versao_da_busca(pergunta: str) -> str:
+    """Muda quando muda qualquer coisa que influencia os artigos achados."""
+    return _resumo(
+        [questoes.MODELO, questoes.INSTRUCAO, questoes.ESQUEMA, responder.ARTIGOS_POR_PERGUNTA],
+        BASE.read_text("utf-8"),
+        pergunta,
+    )
+
+
 def versao(pergunta: str) -> str:
     """Muda quando muda qualquer coisa que influencia a resposta."""
     return _resumo(
-        [questoes.MODELO, questoes.INSTRUCAO, questoes.ESQUEMA],
-        [responder.MODELO, responder.INSTRUCAO, responder.ESQUEMA, responder.ARTIGOS_POR_PERGUNTA],
-        BASE.read_text("utf-8"),
-        pergunta,
+        versao_da_busca(pergunta),
+        [responder.MODELO, responder.INSTRUCAO, responder.ESQUEMA, responder.PENSAR],
     )
 
 
@@ -137,9 +145,14 @@ def gerar_respostas(perguntas: list[dict]) -> None:
     respostas = ler_respostas()
 
     def fazer(p: dict) -> dict[str, dict]:
-        r = assistente.responder(p["texto"])
+        antiga = respostas.get(p["chave"], {})
+        achados = None
+        if antiga.get("versao_da_busca") == versao_da_busca(p["texto"]):
+            achados = Achados(antiga["buscas"], antiga["buscados"])
+        r = assistente.responder(p["texto"], achados)
         return {
             p["chave"]: {
+                "versao_da_busca": versao_da_busca(p["texto"]),
                 "versao": versao(p["texto"]),
                 "modelo": responder.MODELO,
                 "pergunta": p["texto"],

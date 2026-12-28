@@ -53,8 +53,13 @@ def _pedido(texto: str) -> dict:
     }
 
 
-def gerar_json(modelo: str, instrucao: str, mensagem: str, esquema: dict) -> dict:
-    """Pede uma resposta no formato do esquema. A instrução vai separada da mensagem."""
+def gerar_json(
+    modelo: str, instrucao: str, mensagem: str, esquema: dict, pensar: str | None = None
+) -> dict:
+    """Pede uma resposta no formato do esquema. A instrução vai separada da mensagem.
+
+    "pensar" é quanto o modelo raciocina antes de responder: low, medium ou high.
+    """
     resposta = _enviar(
         modelo,
         "generateContent",
@@ -64,6 +69,7 @@ def gerar_json(modelo: str, instrucao: str, mensagem: str, esquema: dict) -> dic
             "generationConfig": {
                 "responseMimeType": "application/json",
                 "responseJsonSchema": esquema,
+                **({"thinkingConfig": {"thinkingLevel": pensar}} if pensar else {}),
             },
         },
     )

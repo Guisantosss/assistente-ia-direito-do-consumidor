@@ -17,10 +17,12 @@ from dataclasses import dataclass, field
 from .busca import BASE, sem_notas_de_alteracao
 from .dispositivo import comparavel, localizar
 from .gemini import ErroDoGemini, gerar_json
-from .questoes import BuscaPorQuestoes
+from .questoes import Achados, BuscaPorQuestoes
 from .semantica import BuscaSemantica
 
 MODELO = "gemini-3.5-flash-lite"
+# Sem raciocinar antes, o mesmo modelo recusava ou respondia a mesma pergunta conforme a vez.
+PENSAR = "medium"
 ARTIGOS_POR_PERGUNTA = 8
 MINIMO_DE_PALAVRAS = 4
 MAXIMO_DA_PERGUNTA = 3000
@@ -44,18 +46,18 @@ importante. Uma dúvida simples pede uma ou duas.
 - "tema": o assunto em até 8 palavras.
 - "texto": de uma a três frases, em português claro. O trecho da lei já aparece embaixo, então \
 não o repita: aplique a lei aos fatos contados (datas, valores, o que cada lado disse) e comece \
-pela conclusão, como "Sim, a loja tem que..." ou "Pode exigir..., porque já passaram 40 dias". \
+pela conclusão, dizendo quem pode ou deve fazer o quê, como "A loja tem que..." ou "O cliente \
+pode exigir..., porque já passaram 40 dias". \
 Depois, a condição, o prazo ou a exceção que pode mudar o resultado, inclusive a defesa que a \
 própria lei dá ao fornecedor.
-- Só comece com "sim" ou "não" se a pergunta pede isso, e confira se a palavra responde a ela. \
-"Quantos dias eu tenho?" começa com o número de dias. "Podem me cobrar de novo o que já paguei?" \
-começa com "não".
+- Não comece com "sim" ou "não". A frase precisa fazer sentido para quem não leu a pergunta.
 - "citacoes": o que sustenta o texto. "artigo" é o código do artigo, como "cdc:49". "trecho" é \
 uma cópia exata de um pedaço contínuo do texto dele, com pelo menos 4 palavras. Não resuma, \
 não corrija, não use reticências e não junte partes separadas: para citar o começo de uma \
 lista e um item dela, faça duas citações.
 - Traga o dado concreto que a lei dá: quantos dias, qual porcentagem, o que pode ser exigido. \
-Nunca diga só que existe um prazo ou limite.
+Nunca diga só que existe um prazo ou limite. Em prazo, diga quanto dura e quando começa a contar, mesmo que cada parte esteja em um ponto \
+diferente do artigo.
 - Só afirme o que os trechos citados sustentam. Se a aplicação ao caso depende de um fato que \
 o relato não conta, diga de qual. Regra sobre cláusula de contrato só serve se o relato fala \
 do que está no contrato.
@@ -70,6 +72,9 @@ ele já conta, nem com outras palavras. Lista vazia em dúvida geral, que não c
 "sem_resposta": até 3 questões jurídicas do relato que os artigos enviados não resolvem, em uma \
 frase curta cada, sem dar a resposta. Fato que falta no relato não entra aqui: vira pergunta ao \
 cliente. Lista vazia se não houver.
+
+A lei fala em termos gerais. Aplicar uma regra geral a uma situação do dia a dia que cabe nela é \
+o seu trabalho, mesmo que a pergunta use outras palavras.
 
 Quando os artigos não respondem:
 - Marque "encontrou" como false e deixe "afirmacoes" vazia se os artigos não tratam do que \
@@ -153,6 +158,12 @@ def conferir(saida: dict, registros: dict[str, dict]) -> list[str]:
     return problemas
 
 
+def _sem_sim_ou_nao(texto: str) -> str:
+    """O modelo às vezes escreve "Sim" quando a resposta é não. A frase que vem depois basta."""
+    corpo = re.sub(r"^(sim|não)[,.:;] *", "", texto.strip(), flags=re.I)
+    return corpo[:1].upper() + corpo[1:]
+
+
 def _so_perguntas(textos: list[str]) -> list[str]:
     """Essa lista não tem citação, então só passa o que é pergunta, e não afirmação sobre a lei."""
     return [t for t in textos if t.strip().endswith("?") and not FORA_DOS_DOCUMENTOS.search(t)]
@@ -174,11 +185,12 @@ class Assistente:
         paragrafos = self.registros[artigo]["paragrafos"]
         return "\n".join(sem_notas_de_alteracao(p["texto"]).strip() for p in paragrafos)
 
-    def responder(self, pergunta: str) -> Resposta:
+    def responder(self, pergunta: str, achados: Achados | None = None) -> Resposta:
+        """Quem já tem os artigos da busca pode passar em "achados" e poupar essa etapa."""
         pergunta = pergunta.strip()
         if not pergunta or len(pergunta) > MAXIMO_DA_PERGUNTA:
             raise ValueError(f"a pergunta precisa ter de 1 a {MAXIMO_DA_PERGUNTA} caracteres")
-        achados = self._busca.buscar(pergunta, ARTIGOS_POR_PERGUNTA)
+        achados = achados or self._busca.buscar(pergunta, ARTIGOS_POR_PERGUNTA)
         if not achados.artigos:
             return Resposta([], [], achados.buscas)
         enviados = {artigo: self.registros[artigo] for artigo in achados.artigos}
@@ -190,13 +202,13 @@ class Assistente:
             aviso = ""
             if problemas:
                 aviso = "\n\nSUA TENTATIVA ANTERIOR FOI RECUSADA\n\n- " + "\n- ".join(problemas)
-            saida = self._gerar(MODELO, INSTRUCAO, mensagem + aviso, ESQUEMA)
+            saida = self._gerar(MODELO, INSTRUCAO, mensagem + aviso, ESQUEMA, PENSAR)
             if not saida["encontrou"] or not saida["afirmacoes"]:
                 break
             novos = conferir(saida, enviados)
             if not novos:
                 return Resposta(
-                    saida["afirmacoes"],
+                    [a | {"texto": _sem_sim_ou_nao(a["texto"])} for a in saida["afirmacoes"]],
                     achados.artigos,
                     achados.buscas,
                     _so_perguntas(saida["perguntas_ao_cliente"]),
