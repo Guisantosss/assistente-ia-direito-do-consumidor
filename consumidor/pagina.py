@@ -57,7 +57,7 @@ class Limitador:
     """Conta os pedidos de cada visitante na memória do servidor.
 
     A Vercel pode ligar mais de um servidor, e cada um conta sozinho. Por isso existe também uma
-    regra no firewall dela, descrita no README.
+    regra no firewall dela, descrita em docs/detalhes-tecnicos.md.
     """
 
     def __init__(self, limites=LIMITES, agora=time.monotonic):

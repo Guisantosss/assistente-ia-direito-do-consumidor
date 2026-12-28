@@ -44,7 +44,7 @@ def test_posicao_e_acertos():
     ("caminho", "esperado"), [(PERGUNTAS, [30, 30, 44, 39]), (PERGUNTAS_EXTRAS, [8, 7, 14, 11])]
 )
 def test_busca_nao_piora_sem_ninguem_perceber(caminho, esperado):
-    # Resultados publicados no README, na ordem da tabela. Se mudarem, atualize os dois lugares.
+    # Resultados publicados em docs/detalhes-tecnicos.md, na ordem da tabela. Se mudarem, atualize os dois lugares.
     perguntas = ler_perguntas(caminho)
     assert [acertos(medir(b, perguntas), 5) for b in buscas(caminho).values()] == esperado
 

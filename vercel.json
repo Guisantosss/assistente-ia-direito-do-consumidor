@@ -4,7 +4,7 @@
   "functions": {
     "api/caso.py": {
       "maxDuration": 60,
-      "excludeFiles": "{avaliacao,data/pdfs,ferramentas,public,tests}/**"
+      "excludeFiles": "{avaliacao,data/pdfs,docs,ferramentas,public,tests}/**"
     }
   },
   "headers": [

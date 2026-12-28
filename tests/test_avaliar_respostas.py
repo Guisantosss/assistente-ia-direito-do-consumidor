@@ -52,7 +52,7 @@ def test_respostas_gravadas_cobrem_as_perguntas_e_citam_a_lei():
     }
     for chave, r in respostas.items():
         assert conferir(r, registros) == [], chave
-    # Resultados publicados no README. Se mudarem, atualize os dois lugares.
+    # Resultados publicados em docs/detalhes-tecnicos.md. Se mudarem, atualize os dois lugares.
     vistas = calcular([p for p in perguntas if "questoes" not in p], respostas)
     assert vistas["Artigo certo"] == (59, 59)
     assert vistas["Recusa certa"] == (16, 16)
