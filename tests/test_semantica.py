@@ -67,7 +67,7 @@ def test_vetores_de_outro_texto_sao_recusados(tmp_path):
 
 
 def test_embeddings_mantem_a_ordem_entre_lotes_e_saem_com_tamanho_1(monkeypatch):
-    def enviar(modelo, metodo, corpo):
+    def enviar(modelo, metodo, corpo, esperas):
         textos = [p["content"]["parts"][0]["text"] for p in corpo["requests"]]
         return {"embeddings": [{"values": [int(t), 1]} for t in textos]}
 

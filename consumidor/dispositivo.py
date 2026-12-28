@@ -31,8 +31,46 @@ def comparavel(texto: str) -> str:
 
 
 def _limpo(texto: str) -> str:
-    texto = re.sub(r"[“”\"'‘’]", "", texto.lower())
-    return " ".join(re.sub(r"[–—]", "-", texto).split())
+    return _limpo_com_origem(texto)[0]
+
+
+def _limpo_com_origem(texto: str) -> tuple[str, list[int]]:
+    """O texto comparável e, para cada caractere dele, a posição no texto original."""
+    limpo, origem = [], []
+    for posicao, caractere in enumerate(texto):
+        if caractere in "“”\"'‘’":
+            continue
+        if caractere.isspace():
+            if not limpo or limpo[-1] == " ":
+                continue
+            caractere = " "
+        elif caractere in "–—":
+            caractere = "-"
+        for c in caractere.lower():
+            limpo.append(c)
+            origem.append(posicao)
+    if limpo and limpo[-1] == " ":
+        limpo.pop()
+        origem.pop()
+    return "".join(limpo), origem
+
+
+def destacar(registro: dict, trecho: str) -> list[tuple[int, int, int]]:
+    """Onde pintar o trecho: (parágrafo, início, fim), no texto sem as notas de alteração."""
+    corpo, lugares = "", []
+    for i, paragrafo in enumerate(registro["paragrafos"]):
+        limpo, origem = _limpo_com_origem(sem_notas_de_alteracao(paragrafo["texto"]))
+        corpo += limpo + " "
+        lugares += [(i, posicao) for posicao in origem] + [(i, None)]
+    procurado = comparavel(trecho)
+    inicio = corpo.find(procurado)
+    if inicio < 0:
+        return []
+    marcas: dict[int, list[int]] = {}
+    for i, posicao in lugares[inicio : inicio + len(procurado)]:
+        if posicao is not None:
+            marcas.setdefault(i, []).append(posicao)
+    return [(i, posicoes[0], posicoes[-1] + 1) for i, posicoes in marcas.items()]
 
 
 def localizar(registro: dict, trecho: str) -> Dispositivo | None:
@@ -65,6 +103,9 @@ def localizar(registro: dict, trecho: str) -> Dispositivo | None:
     partes = [p for p in (paragrafo, inciso, alinea) if p] or ["caput"]
     if len(registro["paragrafos"]) == 1:
         partes = []
-    numero = registro["artigo"]
+    return Dispositivo(", ".join([nome_do_artigo(registro["artigo"]), *partes]), pagina)
+
+
+def nome_do_artigo(numero: str) -> str:
     ordinal = "º" if numero.isdigit() and int(numero) < 10 else ""
-    return Dispositivo(", ".join([f"art. {numero}{ordinal}", *partes]), pagina)
+    return f"art. {numero}{ordinal}"

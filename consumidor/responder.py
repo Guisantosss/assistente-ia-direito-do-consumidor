@@ -13,10 +13,11 @@ import re
 import sys
 import tomllib
 from dataclasses import dataclass, field
+from functools import partial
 
 from .busca import BASE, sem_notas_de_alteracao
 from .dispositivo import comparavel, localizar
-from .gemini import ErroDoGemini, gerar_json
+from .gemini import ESPERAS, ErroDoGemini, gerar_embeddings, gerar_json
 from .questoes import Achados, BuscaPorQuestoes
 from .semantica import BuscaSemantica
 
@@ -169,6 +170,13 @@ def _so_perguntas(textos: list[str]) -> list[str]:
     return [t for t in textos if t.strip().endswith("?") and not FORA_DOS_DOCUMENTOS.search(t)]
 
 
+def validar(pergunta: str) -> str:
+    pergunta = pergunta.strip()
+    if not pergunta or len(pergunta) > MAXIMO_DA_PERGUNTA:
+        raise ValueError(f"a pergunta precisa ter de 1 a {MAXIMO_DA_PERGUNTA} caracteres")
+    return pergunta
+
+
 class Assistente:
     def __init__(self, busca, registros: list[dict], gerar=gerar_json):
         self._busca = busca
@@ -176,21 +184,26 @@ class Assistente:
         self.registros = {f"{r['documento']}:{r['artigo']}": r for r in registros}
 
     @classmethod
-    def da_base(cls) -> Assistente:
+    def da_base(cls, esperas: tuple[int, ...] = ESPERAS) -> Assistente:
+        """"esperas" são os segundos entre as tentativas quando o Gemini está cheio."""
+        gerar = partial(gerar_json, esperas=esperas)
+        embeddings = partial(gerar_embeddings, esperas=esperas)
         # A busca por questões calcula os vetores ela mesma, todos em uma chamada.
         semantica = BuscaSemantica.da_base(vetor_da_pergunta=None)
-        return cls(BuscaPorQuestoes(semantica), json.loads(BASE.read_text("utf-8")))
+        busca = BuscaPorQuestoes(semantica, gerar, embeddings)
+        return cls(busca, json.loads(BASE.read_text("utf-8")), gerar)
 
     def texto(self, artigo: str) -> str:
         paragrafos = self.registros[artigo]["paragrafos"]
         return "\n".join(sem_notas_de_alteracao(p["texto"]).strip() for p in paragrafos)
 
+    def buscar(self, pergunta: str) -> Achados:
+        return self._busca.buscar(validar(pergunta), ARTIGOS_POR_PERGUNTA)
+
     def responder(self, pergunta: str, achados: Achados | None = None) -> Resposta:
         """Quem já tem os artigos da busca pode passar em "achados" e poupar essa etapa."""
-        pergunta = pergunta.strip()
-        if not pergunta or len(pergunta) > MAXIMO_DA_PERGUNTA:
-            raise ValueError(f"a pergunta precisa ter de 1 a {MAXIMO_DA_PERGUNTA} caracteres")
-        achados = achados or self._busca.buscar(pergunta, ARTIGOS_POR_PERGUNTA)
+        pergunta = validar(pergunta)
+        achados = achados or self.buscar(pergunta)
         if not achados.artigos:
             return Resposta([], [], achados.buscas)
         enviados = {artigo: self.registros[artigo] for artigo in achados.artigos}

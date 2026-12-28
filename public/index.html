@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consumidor com fonte</title>
+<meta name="description" content="Conte um caso de direito do consumidor e veja o artigo da lei que responde cada parte dele, com o trecho marcado.">
+<meta property="og:title" content="Consumidor com fonte">
+<meta property="og:description" content="Conte o caso e veja o artigo da lei que responde cada parte dele.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="/icone.svg" type="image/svg+xml">
+<link rel="preload" href="/fontes/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/estilo.css">
+<script src="/pagina.js" type="module"></script>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="/">Consumidor com fonte</a>
+  <nav aria-label="Nesta página">
+    <a href="#como">Como funciona</a>
+    <a href="#acerto">Quanto acerta</a>
+  </nav>
+</header>
+
+<main>
+  <section id="entrada" class="dupla">
+    <form id="caso">
+      <h1>Conte o caso. A&nbsp;lei vem marcada.</h1>
+      <label for="relato">O que aconteceu entre o cliente e a empresa?</label>
+      <textarea id="relato" name="relato" rows="9" required aria-describedby="privacidade contagem"
+        placeholder="Comprei um sofá, a loja prometeu entregar em 10 dias e já faz um mês. Agora dizem que só devolvem metade se eu cancelar."></textarea>
+      <p id="contagem" class="contagem" hidden></p>
+      <p id="privacidade" class="miudo">Não escreva nome, CPF, telefone nem endereço. O texto vai para a versão gratuita do Gemini, do Google, que pode guardar, ler e usar o que recebe.</p>
+      <div class="acao">
+        <button id="analisar" class="principal" type="submit">Analisar o caso</button>
+        <p id="andamento" class="andamento" role="status"></p>
+      </div>
+      <p id="erro" class="erro" role="alert" hidden></p>
+      <div class="exemplos">
+        <p id="rotulo-exemplos">Ou abra um exemplo já respondido:</p>
+        <ul id="exemplos" aria-labelledby="rotulo-exemplos"></ul>
+      </div>
+    </form>
+
+    <figure class="folha" aria-label="Exemplo de artigo com o trecho marcado">
+      <figcaption class="cabeco"><span>Código de Defesa do Consumidor</span><span>13</span></figcaption>
+      <span class="etiqueta">art. 49</span>
+      <div class="lei">
+        <p><b>Art. 49.</b> O consumidor pode <mark>desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto</mark> ou serviço, sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial, especialmente por telefone ou a domicílio.</p>
+        <p>Parágrafo único. Se o consumidor exercitar o direito de arrependimento previsto neste artigo, <mark>os valores eventualmente pagos, a qualquer título, durante o prazo de reflexão, serão devolvidos, de imediato, monetariamente atualizados.</mark></p>
+      </div>
+    </figure>
+  </section>
+
+  <section id="resultado" hidden aria-labelledby="titulo-resultado"></section>
+
+  <section class="sobre" id="como">
+    <h2>Como funciona</h2>
+    <div>
+      <p>O assistente separa o caso em questões, procura cada uma na lei e responde só com os artigos que achou. Para cada resposta, ele precisa copiar o trecho que a sustenta.</p>
+      <p>Um programa confere se o trecho está mesmo no artigo, palavra por palavra, e marca o lugar. Se não estiver, a resposta não aparece.</p>
+      <p>Ele lê o Código de Defesa do Consumidor, o Decreto do Comércio Eletrônico e o Decreto do SAC. Súmulas, decisões dos tribunais, Código Civil e outras leis ficam de fora.</p>
+    </div>
+  </section>
+
+  <section class="sobre" id="acerto">
+    <h2>Quanto acerta</h2>
+    <div>
+      <p>Em 20 casos que ele nunca tinha visto, com 33 questões, respondeu <strong>24 com o artigo esperado</strong>. Outro modelo de IA conferiu as 19 respostas dadas e considerou <strong>16 fiéis à lei</strong>.</p>
+      <p>Ou seja, ele adianta a pesquisa, mas erra. O erro mais comum é esquecer uma exceção ou deixar uma questão do caso sem tratar. Leia o artigo antes de usar a resposta.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p>Conteúdo informativo, para maiores de 18 anos. Não substitui a orientação de um advogado.</p>
+  <p>Feito por <a href="https://github.com/Guisantosss">Guilherme Santos</a>.</p>
+</footer>
+</body>
+</html>

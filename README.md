@@ -1,6 +1,6 @@
 # Consumidor com fonte
 
-Assistente que lê o relato de um caso de direito do consumidor, separa as questões e mostra o dispositivo da lei que sustenta cada resposta, até o parágrafo e o inciso. **Em construção:** a busca e a resposta com citação funcionam pela linha de comando. Falta a página web.
+Assistente que lê o relato de um caso de direito do consumidor, separa as questões e mostra o dispositivo da lei que sustenta cada resposta, até o parágrafo e o inciso. **Em construção:** a página web funciona no computador e falta publicar.
 
 O conteúdo é informativo e não substitui orientação jurídica.
 
@@ -155,6 +155,23 @@ Citar o artigo esperado também não é acertar tudo. No caso 6, do carro usado,
 
 As respostas estão em `avaliacao/respostas.json`, e `python -m consumidor.avaliar_respostas` mostra as medidas sem gastar cota. Com `--gerar`, ele refaz o que mudou. Com `--julgar`, pede ao `gemini-3.6-flash` os julgamentos que faltam.
 
+## Página web
+
+A pessoa escreve o caso e vê cada resposta ao lado da folha da lei, com o trecho citado marcado. São arquivos estáticos em `public/`, sem framework, e uma função Python em `api/caso.py`.
+
+- **Cada caso são dois pedidos.** O primeiro busca os artigos e o segundo responde com eles. Assim a página mostra o que está sendo procurado enquanto a resposta não chega.
+- **O servidor calcula a marca.** Ele devolve o artigo inteiro e a posição exata do trecho, então o que aparece marcado é o que foi conferido.
+- **Os exemplos são respostas gravadas da avaliação.** Eles abrem na hora e funcionam mesmo sem cota.
+- **Limite por visitante:** 5 casos a cada 10 minutos e 20 por dia. A contagem fica na memória do servidor, e a Vercel pode ligar mais de um. Por isso a publicação também precisa de uma regra no firewall dela: 10 pedidos a cada 10 minutos por IP em `/api/caso`. Se tudo falhar, a cota gratuita do Gemini acaba e nada é cobrado.
+- **Dados pessoais:** o Gemini gratuito pode guardar, ler e usar o que recebe. A página avisa, e o servidor recusa texto com CPF, e-mail ou telefone antes de enviar. Nome e endereço ele não reconhece.
+- **Europa:** os [termos do Gemini](https://ai.google.dev/gemini-api/terms) não permitem oferecer a versão gratuita no Espaço Econômico Europeu, no Reino Unido e na Suíça. Lá só os exemplos funcionam.
+
+Para abrir no computador, com a variável `GEMINI_API_KEY` definida:
+
+```bash
+python ferramentas/pagina_local.py    # http://localhost:8000
+```
+
 ## Rodando
 
 Precisa de Python 3.11 ou mais novo.
@@ -168,7 +185,7 @@ python -m consumidor.preparar    # lê data/pdfs e grava data/artigos.json
 python -m consumidor.avaliar     # mede as buscas e lista os erros
 ```
 
-Se a base ou as perguntas mudarem, `python -m consumidor.vetorizar` refaz os vetores. Esse comando, `responder` e `avaliar_respostas` com `--gerar` ou `--julgar` precisam da variável `GEMINI_API_KEY`.
+Se a base ou as perguntas mudarem, `python -m consumidor.vetorizar` refaz os vetores. Se as respostas mudarem, `python -m consumidor.exemplos` refaz os exemplos da página. O `vetorizar`, o `responder` e `avaliar_respostas` com `--gerar` ou `--julgar` precisam da variável `GEMINI_API_KEY`.
 
 ## Próximos passos
 
@@ -179,8 +196,9 @@ Se a base ou as perguntas mudarem, `python -m consumidor.vetorizar` refaz os vet
 - [x] Separar o caso em questões e citar o dispositivo exato
 - [x] Medir a fidelidade
 - [ ] Recuperar as questões que os casos mostraram, e medir com casos novos
-- [ ] Página web
+- [x] Página web
+- [ ] Publicar
 
 ## Licença
 
-MIT. Feito por [Guilherme Santos](https://github.com/Guisantosss).
+MIT. As fontes em `public/fontes` têm licença própria (SIL OFL 1.1). Feito por [Guilherme Santos](https://github.com/Guisantosss).

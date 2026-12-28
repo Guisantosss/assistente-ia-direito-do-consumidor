@@ -21,6 +21,10 @@ class ErroDoGemini(Exception):
     pass
 
 
+class CotaDoDiaAcabou(ErroDoGemini):
+    pass
+
+
 def como_pergunta(texto: str) -> str:
     """Formato que o gemini-embedding-2 pede para a pergunta de uma busca."""
     return f"task: search result | query: {texto}"
@@ -31,12 +35,13 @@ def como_documento(titulo: str, texto: str) -> str:
     return f"title: {titulo} | text: {texto}"
 
 
-def gerar_embeddings(textos: list[str]) -> np.ndarray:
+def gerar_embeddings(textos: list[str], esperas: tuple[int, ...] = ESPERAS) -> np.ndarray:
     """Um vetor de tamanho 1 por texto, na mesma ordem."""
     vetores: list[list[float]] = []
     for i in range(0, len(textos), POR_LOTE):
         lote = textos[i : i + POR_LOTE]
-        resposta = _enviar(MODELO, "batchEmbedContents", {"requests": [_pedido(t) for t in lote]})
+        corpo = {"requests": [_pedido(t) for t in lote]}
+        resposta = _enviar(MODELO, "batchEmbedContents", corpo, esperas)
         recebidos = [e["values"] for e in resposta["embeddings"]]
         if len(recebidos) != len(lote):
             raise ErroDoGemini(f"pedi {len(lote)} vetores e vieram {len(recebidos)}")
@@ -54,7 +59,12 @@ def _pedido(texto: str) -> dict:
 
 
 def gerar_json(
-    modelo: str, instrucao: str, mensagem: str, esquema: dict, pensar: str | None = None
+    modelo: str,
+    instrucao: str,
+    mensagem: str,
+    esquema: dict,
+    pensar: str | None = None,
+    esperas: tuple[int, ...] = ESPERAS,
 ) -> dict:
     """Pede uma resposta no formato do esquema. A instrução vai separada da mensagem.
 
@@ -72,6 +82,7 @@ def gerar_json(
                 **({"thinkingConfig": {"thinkingLevel": pensar}} if pensar else {}),
             },
         },
+        esperas,
     )
     candidato = (resposta.get("candidates") or [{}])[0]
     if candidato.get("finishReason") != "STOP":
@@ -83,7 +94,7 @@ def gerar_json(
         raise ErroDoGemini("a resposta não veio em JSON") from erro
 
 
-def _enviar(modelo: str, metodo: str, corpo: dict) -> dict:
+def _enviar(modelo: str, metodo: str, corpo: dict, esperas: tuple[int, ...] = ESPERAS) -> dict:
     chave = os.environ.get("GEMINI_API_KEY")
     if not chave:
         raise ErroDoGemini("defina a variável GEMINI_API_KEY")
@@ -92,14 +103,14 @@ def _enviar(modelo: str, metodo: str, corpo: dict) -> dict:
         data=json.dumps(corpo).encode(),
         headers={"content-type": "application/json", "x-goog-api-key": chave},
     )
-    for espera in (*ESPERAS, None):
+    for espera in (*esperas, None):
         try:
             with urllib.request.urlopen(pedido, timeout=300) as resposta:
                 return json.load(resposta)
         except urllib.error.HTTPError as erro:
             detalhe = erro.read().decode(errors="replace")
             if "PerDay" in detalhe:
-                raise ErroDoGemini(f"acabou a cota gratuita de hoje do {modelo}") from erro
+                raise CotaDoDiaAcabou(f"acabou a cota gratuita de hoje do {modelo}") from erro
             if erro.code in (429, 500, 502, 503) and espera is not None:
                 time.sleep(espera)
                 continue
