@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Consumidor com fonte</title>
-<meta name="description" content="Conte um caso de direito do consumidor e veja o artigo da lei que responde cada parte dele, com o trecho marcado.">
+<meta name="description" content="Teve problema com uma compra? Conte o que aconteceu e veja o que a lei diz, com o trecho marcado.">
 <meta property="og:title" content="Consumidor com fonte">
-<meta property="og:description" content="Conte o caso e veja o artigo da lei que responde cada parte dele.">
+<meta property="og:description" content="Teve problema com uma compra? Conte o que aconteceu e veja o que a lei diz.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <link rel="icon" href="/icone.svg" type="image/svg+xml">
@@ -16,66 +16,120 @@
 </head>
 <body>
 <header class="topo">
-  <a class="marca" href="/">Consumidor com fonte</a>
-  <nav aria-label="Nesta página">
-    <a href="#como">Como funciona</a>
-    <a href="#acerto">Quanto acerta</a>
-  </nav>
+  <div class="largura">
+    <a class="marca" href="/">Consumidor com fonte</a>
+    <nav aria-label="Nesta página">
+      <a href="#como">Como funciona</a>
+      <a href="#acerto">Quanto acerta</a>
+      <a href="#empresa">Na sua empresa</a>
+    </nav>
+  </div>
 </header>
 
 <main>
-  <section id="entrada" class="dupla">
-    <form id="caso">
-      <h1>Conte o caso. A&nbsp;lei vem marcada.</h1>
-      <label for="relato">O que aconteceu entre o cliente e a empresa?</label>
-      <textarea id="relato" name="relato" rows="9" required aria-describedby="privacidade contagem"
-        placeholder="Comprei um sofá, a loja prometeu entregar em 10 dias e já faz um mês. Agora dizem que só devolvem metade se eu cancelar."></textarea>
-      <p id="contagem" class="contagem" hidden></p>
-      <p id="privacidade" class="miudo">Não escreva nome, CPF, telefone nem endereço. O texto vai para a versão gratuita do Gemini, do Google, que pode guardar, ler e usar o que recebe.</p>
-      <div class="acao">
-        <button id="analisar" class="principal" type="submit">Analisar o caso</button>
-        <p id="andamento" class="andamento" role="status"></p>
+  <section id="entrada">
+    <div class="largura abertura">
+      <div class="chamada">
+        <h1><span>Teve problema com uma compra?</span> <span>Veja o que a lei diz.</span></h1>
+        <p>Conte o que aconteceu, do seu jeito. A resposta vem em português simples, com o trecho da lei pintado de amarelo para você conferir.</p>
       </div>
-      <p id="erro" class="erro" role="alert" hidden></p>
+
+      <form id="caso" novalidate>
+        <div id="perguntas">
+          <fieldset>
+            <legend><span class="passo">1</span>O que deu errado?</legend>
+            <div class="tipos">
+          <label class="tipo"><input type="radio" name="tipo" value="defeito"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M12 9l-2 3h4l-2 3"/></svg><span>Veio com defeito</span></label>
+          <label class="tipo"><input type="radio" name="tipo" value="atraso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h12v10H2zM14 10h4l4 3v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>A entrega atrasou</span></label>
+          <label class="tipo"><input type="radio" name="tipo" value="cobranca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg><span>Cobraram errado</span></label>
+          <label class="tipo"><input type="radio" name="tipo" value="desistir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5L4 10l5 5"/><path d="M4 10h10a5 5 0 010 10h-3"/></svg><span>Quero desistir</span></label>
+          <label class="tipo"><input type="radio" name="tipo" value="anuncio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v5h4l9 4V6l-9 4z"/><path d="M20 10v5M7 15l1 5h3"/></svg><span>Não é o que prometeram</span></label>
+          <label class="tipo"><input type="radio" name="tipo" value="outro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11h-9l-4 4v-4H4z"/><path d="M8 10.5h.01M12 10.5h.01M16 10.5h.01"/></svg><span>Outro problema</span></label>
+            </div>
+          </fieldset>
+          <label class="pergunta" for="relato"><span class="passo">2</span>Conte o que aconteceu</label>
+          <textarea id="relato" name="relato" rows="6" required aria-describedby="dicas privacidade contagem"
+            placeholder="Comprei um sofá, a loja prometeu entregar em 10 dias e já faz um mês. Agora dizem que só devolvem metade se eu cancelar."></textarea>
+          <p id="contagem" class="contagem" hidden></p>
+          <div id="dicas" class="dicas">
+            <p>Ajuda muito dizer:</p>
+            <ul id="lista-dicas"></ul>
+          </div>
+          <p id="erro" class="erro" role="alert" hidden></p>
+          <button id="analisar" class="principal" type="submit">Ver o que a lei diz</button>
+          <p class="garantia">Grátis, sem cadastro. Leva uns 30 segundos.</p>
+          <p id="privacidade" class="miudo">Não escreva nome, CPF, telefone nem endereço. O texto vai para a versão gratuita do Gemini, do Google, que pode guardar, ler e usar o que recebe.</p>
+        </div>
+        <div id="espera" class="espera" hidden>
+          <h2 id="titulo-espera" tabindex="-1">Procurando a resposta na lei</h2>
+          <ol id="etapas" role="status"></ol>
+          <p class="miudo">Costuma levar uns 30 segundos. Deixe esta página aberta.</p>
+        </div>
+      </form>
+
       <div class="exemplos">
-        <p id="rotulo-exemplos">Ou abra um exemplo já respondido:</p>
+        <h2 id="rotulo-exemplos">Só quer ver como fica? Abra um caso pronto</h2>
         <ul id="exemplos" aria-labelledby="rotulo-exemplos"></ul>
       </div>
-    </form>
-
-    <figure class="folha" aria-label="Exemplo de artigo com o trecho marcado">
-      <figcaption class="cabeco"><span>Código de Defesa do Consumidor</span><span>13</span></figcaption>
-      <span class="etiqueta">art. 49</span>
-      <div class="lei">
-        <p><b>Art. 49.</b> O consumidor pode <mark>desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto</mark> ou serviço, sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial, especialmente por telefone ou a domicílio.</p>
-        <p>Parágrafo único. Se o consumidor exercitar o direito de arrependimento previsto neste artigo, <mark>os valores eventualmente pagos, a qualquer título, durante o prazo de reflexão, serão devolvidos, de imediato, monetariamente atualizados.</mark></p>
-      </div>
-    </figure>
+    </div>
   </section>
 
   <section id="resultado" hidden aria-labelledby="titulo-resultado"></section>
 
-  <section class="sobre" id="como">
-    <h2>Como funciona</h2>
-    <div>
-      <p>O assistente separa o caso em questões, procura cada uma na lei e responde só com os artigos que achou. Para cada resposta, ele precisa copiar o trecho que a sustenta.</p>
-      <p>Um programa confere se o trecho está mesmo no artigo, palavra por palavra, e marca o lugar. Se não estiver, a resposta não aparece.</p>
-      <p>Ele lê o Código de Defesa do Consumidor, o Decreto do Comércio Eletrônico e o Decreto do SAC. Súmulas, decisões dos tribunais, Código Civil e outras leis ficam de fora.</p>
+  <section class="faixa" id="como">
+    <div class="largura">
+      <h2>Como funciona</h2>
+      <ol class="passos">
+        <li>
+          <div class="cena cena-relato" aria-hidden="true"><p>Comprei pela internet, chegou ontem e não gostei. Posso devolver?</p></div>
+          <h3>Você conta</h3>
+          <p>Escreva como contaria para um amigo. Não precisa saber nenhum termo da lei.</p>
+        </li>
+        <li>
+          <div class="cena cena-busca" aria-hidden="true"><span>art. 18</span><span>art. 35</span><span class="achado">art. 49</span></div>
+          <h3>Ele procura na lei</h3>
+          <p>O assistente lê o Código de Defesa do Consumidor, o Decreto do Comércio Eletrônico e o Decreto do SAC, e separa os artigos que servem.</p>
+        </li>
+        <li>
+          <div class="cena cena-lei" aria-hidden="true"><p>O consumidor pode <mark>desistir do contrato, no prazo de 7 dias</mark> a contar de sua assinatura…</p></div>
+          <h3>A resposta vem com a prova</h3>
+          <p>Um programa confere se o trecho está mesmo na lei, palavra por palavra. Se não estiver, a resposta não aparece.</p>
+        </li>
+      </ol>
+      <p class="nota">Súmulas, decisões dos tribunais, Código Civil e outras leis ficam de fora.</p>
     </div>
   </section>
 
-  <section class="sobre" id="acerto">
-    <h2>Quanto acerta</h2>
-    <div>
-      <p>Em 20 casos que ele nunca tinha visto, com 33 questões, respondeu <strong>24 com o artigo esperado</strong>. Outro modelo de IA conferiu as 19 respostas dadas e considerou <strong>16 fiéis à lei</strong>.</p>
-      <p>Ou seja, ele adianta a pesquisa, mas erra. O erro mais comum é esquecer uma exceção ou deixar uma questão do caso sem tratar. Leia o artigo antes de usar a resposta.</p>
+  <section class="faixa clara" id="acerto">
+    <div class="largura placar">
+      <div>
+        <h2>Quanto acerta</h2>
+        <p>Em 20 casos que ele nunca tinha visto, com 33 questões, respondeu <strong>24 com o artigo esperado</strong>. Outro modelo de IA conferiu as 19 respostas dadas e considerou <strong>16 fiéis à lei</strong>.</p>
+        <p>Ou seja, ele adianta a pesquisa, mas erra. O erro mais comum é esquecer uma exceção ou deixar uma questão do caso sem tratar. Leia o artigo antes de usar a resposta.</p>
+      </div>
+      <figure>
+        <div class="pontos" aria-hidden="true"><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span class="certa"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <figcaption>Cada quadrado é uma questão do teste. Os amarelos tiveram o artigo certo.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="faixa" id="empresa">
+    <div class="largura">
+      <h2>E na sua empresa?</h2>
+      <p class="intro">Troque a lei pelos documentos da empresa e a ideia é a mesma: alguém pergunta, e a resposta vem com o trecho que prova.</p>
+      <div class="lugares" id="lugares" role="group" aria-label="Escolha um lugar"></div>
+      <div class="demonstracao" id="demonstracao" aria-live="polite"></div>
+      <p class="nota">Estas regras são inventadas, só para mostrar a ideia. O que está pronto aqui é o de direito do consumidor.</p>
     </div>
   </section>
 </main>
 
 <footer class="rodape">
-  <p>Conteúdo informativo, para maiores de 18 anos. Não substitui a orientação de um advogado.</p>
-  <p>Feito por <a href="https://github.com/Guisantosss">Guilherme Santos</a>.</p>
+  <div class="largura">
+    <p>Conteúdo informativo, para maiores de 18 anos. Não substitui a orientação de um advogado.</p>
+    <p>Feito por <a href="https://github.com/Guisantosss">Guilherme Santos</a>.</p>
+  </div>
 </footer>
 </body>
 </html>

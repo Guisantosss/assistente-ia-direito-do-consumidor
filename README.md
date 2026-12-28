@@ -4,7 +4,7 @@
 
 ### [Abrir o site e testar](https://consumidor-com-fonte.vercel.app)
 
-[![Página do assistente: à esquerda, a explicação sobre uma queda no supermercado. À direita, o artigo 14 do Código de Defesa do Consumidor com o trecho citado marcado em amarelo.](docs/tela.png)](https://consumidor-com-fonte.vercel.app)
+[![Página inicial: a pergunta "Teve problema com uma compra?", seis tipos de problema para escolher e um quadro para contar o que aconteceu.](docs/tela.png)](https://consumidor-com-fonte.vercel.app)
 
 ## O problema
 
@@ -20,6 +20,8 @@ Um assistente que só responde com base nos documentos que recebeu, e sempre mos
 2. **Ele procura nos documentos** e responde em português simples.
 3. **Um programa confere** se o trecho citado está mesmo no documento, palavra por palavra. Se não estiver, a resposta não aparece.
 4. **Se os documentos não respondem, ele avisa.**
+
+![Uma resposta pronta: à esquerda, a explicação sobre uma queda no supermercado. À direita, o artigo 14 do Código de Defesa do Consumidor com o trecho citado pintado de amarelo.](docs/resposta.png)
 
 O exemplo daqui é o direito do consumidor, porque a lei é pública e quase todo mundo já teve problema com uma compra.
 

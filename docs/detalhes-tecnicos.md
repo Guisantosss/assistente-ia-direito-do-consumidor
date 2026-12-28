@@ -167,6 +167,7 @@ A pessoa escreve o caso e vê cada resposta ao lado da folha da lei, com o trech
 
 - **Cada caso são dois pedidos.** O primeiro busca os artigos e o segundo responde com eles. Assim a página mostra o que está sendo procurado enquanto a resposta não chega.
 - **O servidor calcula a marca.** Ele devolve o artigo inteiro e a posição exata do trecho, então o que aparece marcado é o que foi conferido.
+- **O tipo de problema só ajuda a escrever.** Ele põe um começo no quadro e mostra o que vale contar. O modelo recebe apenas o texto.
 - **Os exemplos são respostas gravadas da avaliação.** Eles abrem na hora e funcionam mesmo sem cota.
 - **Limite por visitante:** 5 casos a cada 10 minutos e 20 por dia. A contagem fica na memória do servidor, e a Vercel pode ligar mais de um. Por isso o firewall dela tem uma segunda regra, um pouco mais folgada: 15 pedidos a cada 10 minutos por IP em `/api/caso`. Se tudo falhar, a cota gratuita do Gemini acaba e nada é cobrado.
 - **Dados pessoais:** o Gemini gratuito pode guardar, ler e usar o que recebe. A página avisa, e o servidor recusa texto com CPF, e-mail ou telefone antes de enviar. Nome e endereço ele não reconhece.
