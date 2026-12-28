@@ -21,6 +21,7 @@ PASTA = Path(__file__).resolve().parent.parent / "avaliacao"
 PERGUNTAS = PASTA / "perguntas.toml"
 PERGUNTAS_EXTRAS = PASTA / "perguntas-extras.toml"
 CASOS = PASTA / "casos.toml"
+CASOS_NOVOS = PASTA / "casos-novos.toml"
 CONJUNTOS = {"Primeiro conjunto": PERGUNTAS, "Perguntas extras": PERGUNTAS_EXTRAS}
 
 
@@ -42,8 +43,8 @@ def ler_perguntas(caminho: Path = PERGUNTAS) -> list[dict]:
     return tomllib.loads(caminho.read_text("utf-8"))["pergunta"]
 
 
-def ler_casos() -> list[dict]:
-    return tomllib.loads(CASOS.read_text("utf-8"))["caso"]
+def ler_casos(caminho: Path = CASOS) -> list[dict]:
+    return tomllib.loads(caminho.read_text("utf-8"))["caso"]
 
 
 def cobertas(caso: dict, artigos: Iterable[str]) -> int:

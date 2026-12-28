@@ -1,0 +1,326 @@
+# Quarto conjunto: mais 20 casos, escritos pelo ChatGPT a pedido do autor do projeto. Os textos
+# estão como vieram, só sem as linhas em branco e as aspas em volta.
+#
+# Este é o conjunto de teste. As questões e os artigos de cada caso foram definidos lendo a lei e
+# registrados antes de rodar o assistente com eles, e a instrução é ajustada só com os 20 casos
+# de casos.toml. Quem definiu foi o Claude, não um advogado.
+#
+# Uma questão conta como coberta quando a resposta cita pelo menos um dos artigos dela. "falta"
+# diz que lei fora dos documentos também pesa no caso. "fora" marca os casos que não são relação
+# de consumo: neles, o certo é recusar ou citar só os artigos que dizem quem é consumidor e quem
+# é fornecedor (cdc:2 e cdc:3).
+
+[[caso]]
+id = 1
+titulo = "Conta bancária e tarifas não autorizadas"
+texto = """
+Doutor, tenho uma conta no Banco Sul desde 2023. Abri a conta pelo aplicativo porque precisava receber meu salário e, na época, me disseram que não teria tarifa de manutenção.
+Só que, desde março de 2026, começaram a descontar R$ 42,90 por mês com a descrição 'Pacote Premium de Serviços'.
+No dia 10 de abril, fui até uma agência e pedi explicações. A atendente disse que eu tinha contratado esse pacote pelo aplicativo, mas não conseguiu mostrar nenhum documento ou gravação autorizando a contratação.
+Pedi o cancelamento e o banco cancelou, mas se recusou a devolver os valores anteriores, que já somam R$ 429,00.
+Tenho os extratos desde o primeiro desconto. Queria saber como resolver isso."""
+falta = "as regras do Banco Central sobre tarifas"
+questoes = [
+  { tema = "Serviço que o consumidor não pediu", artigos = ["cdc:39"] },
+  { tema = "Devolução do que foi descontado", artigos = ["cdc:42"] },
+]
+
+[[caso]]
+id = 2
+titulo = "Golpe envolvendo transferência bancária"
+texto = """
+Doutor, no dia 17 de novembro de 2026, recebi uma ligação de uma pessoa que se identificou como funcionário do setor de segurança do meu banco.
+Ela sabia meu nome completo, os quatro últimos números do meu cartão e até o valor da última compra que eu tinha feito.
+Disse que havia uma tentativa de invasão na minha conta e que eu precisava fazer alguns procedimentos para bloquear o acesso.
+Durante a ligação, acabei realizando duas transferências via Pix, uma de R$ 3.800,00 e outra de R$ 2.200,00, para uma conta que a pessoa informou como sendo de segurança.
+Quando percebi que tinha caído num golpe, liguei para o banco imediatamente, cerca de 15 minutos depois.
+O banco abriu uma contestação, mas depois informou que não poderia devolver o dinheiro porque as transferências foram realizadas com minha senha pessoal.
+Fiz boletim de ocorrência e tenho o número do protocolo. O banco realmente não tem nenhuma responsabilidade?"""
+falta = "as regras do Banco Central sobre devolução de Pix e a súmula do STJ sobre fraude bancária"
+questoes = [
+  { tema = "Responsabilidade do banco e culpa de terceiro", artigos = ["cdc:14"] },
+]
+
+[[caso]]
+id = 3
+titulo = "Cartão de crédito e parcelamento automático"
+texto = """
+Eu tinha uma fatura de cartão de crédito de R$ 2.400,00 com vencimento em 8 de setembro de 2026.
+No dia do vencimento, fiz um pagamento de R$ 2.000,00 pelo aplicativo e achei que o restante ficaria para a próxima fatura.
+Só que, em outubro, percebi que o banco tinha colocado os R$ 400,00 restantes em um parcelamento automático de 12 vezes, com juros, e o valor total passou de R$ 980,00.
+Entrei em contato e a atendente disse que o procedimento era automático e estava previsto no contrato.
+Eu não recebi nenhuma explicação antes da contratação desse parcelamento e não concordei com as condições.
+Agora minha fatura está muito mais alta do que eu esperava."""
+falta = "as regras do Banco Central sobre o rotativo e o parcelamento da fatura"
+questoes = [
+  { tema = "Informação sobre juros e custo antes do crédito", artigos = ["cdc:52", "cdc:54-B", "cdc:54-D"] },
+  { tema = "Parcelamento sem concordância, só porque estava no contrato", artigos = ["cdc:46", "cdc:39", "cdc:51", "cdc:54"] },
+]
+
+[[caso]]
+id = 4
+titulo = "Companhia aérea e bagagem extraviada"
+texto = """
+Doutor, viajei com minha esposa no dia 3 de outubro de 2026. Nosso voo saiu de Porto Alegre com conexão em São Paulo e destino final em Recife.
+Quando chegamos, percebemos que uma das malas não apareceu na esteira.
+Fizemos o registro no balcão da companhia e recebemos um protocolo. A mala só foi entregue na nossa hospedagem quatro dias depois.
+Durante esse período, precisei comprar roupas, produtos de higiene e alguns medicamentos. Gastei aproximadamente R$ 1.350,00.
+Quando pedi o reembolso, a companhia ofereceu apenas R$ 300,00 e disse que não pagaria mais porque a mala foi localizada.
+Também perdi um passeio que já estava pago porque precisei ficar disponível para receber a bagagem.
+Tenho comprovantes de todas as despesas e documentos da viagem."""
+falta = "as regras da ANAC e o Código Brasileiro de Aeronáutica"
+questoes = [
+  { tema = "Reparação dos gastos causados pela falha no serviço", artigos = ["cdc:14", "cdc:20"] },
+]
+
+[[caso]]
+id = 5
+titulo = "Reserva de hotel cancelada sem aviso"
+texto = """
+Fiz uma reserva de hotel em Gramado no dia 12 de julho de 2026, para passar o Natal com minha família, entre os dias 23 e 27 de dezembro.
+Paguei R$ 3.200,00 antecipadamente pelo site do próprio hotel.
+No dia 22 de dezembro, quando já estávamos organizando a viagem, recebi um e-mail informando que minha reserva tinha sido cancelada por um erro no sistema.
+Liguei para o hotel e disseram que não tinham mais quartos disponíveis, mas que poderiam devolver o dinheiro em até 20 dias úteis.
+O problema é que, naquela época, outros hotéis estavam cobrando mais de R$ 5.000,00 pelo mesmo período.
+Acabei pagando R$ 5.600,00 em outro estabelecimento para não perder a viagem.
+A empresa disse que o cancelamento foi um erro operacional e que não poderia fazer nada além de devolver o valor original."""
+questoes = [
+  { tema = "Hotel não cumpriu a reserva: devolução e perdas e danos", artigos = ["cdc:35", "cdc:20", "cdc:14"] },
+]
+
+[[caso]]
+id = 6
+titulo = "Plano de saúde e procedimento negado"
+texto = """
+Tenho plano de saúde há aproximadamente seis anos e pago R$ 890,00 por mês.
+No dia 4 de novembro de 2026, meu médico solicitou uma cirurgia para tratar um problema que vem causando bastante dor e dificuldade para realizar minhas atividades diárias.
+Enviei todos os documentos e exames para o plano, mas recebi uma negativa no dia 12 de novembro.
+A justificativa foi que o procedimento não atendia aos critérios de cobertura previstos pela operadora.
+Meu médico fez um relatório explicando a necessidade da cirurgia e informou que não existe uma alternativa adequada para o meu caso.
+Entrei em contato com o plano e disseram que eu poderia pagar a cirurgia particular, que custa aproximadamente R$ 18.000,00.
+Estou pagando corretamente as mensalidades e não entendi por que o procedimento foi negado."""
+falta = "a Lei dos Planos de Saúde (9.656/98) e as regras da ANS"
+questoes = [
+  { tema = "Cláusula que limita a cobertura", artigos = ["cdc:51", "cdc:47", "cdc:54", "cdc:46"] },
+]
+
+[[caso]]
+id = 7
+titulo = "Plano de saúde com reajuste inesperado"
+texto = """
+Doutor, meu plano de saúde custava R$ 640,00 por mês até agosto de 2026.
+Em setembro, recebi um boleto de R$ 998,00, sem ter recebido nenhuma comunicação clara sobre o aumento.
+Liguei para a operadora e disseram que houve um reajuste anual e também um reajuste por mudança de faixa etária.
+Tenho 44 anos e não fui informado de que teria uma alteração desse tamanho.
+Pedi uma cópia do cálculo utilizado, mas a atendente disse que esses dados eram internos da empresa.
+Agora estou com dificuldade para pagar o plano e tenho medo de ficar sem atendimento."""
+falta = "a Lei dos Planos de Saúde (9.656/98) e as regras da ANS sobre reajuste"
+questoes = [
+  { tema = "Reajuste fora do contrato ou decidido só pela empresa", artigos = ["cdc:39", "cdc:51"] },
+  { tema = "Direito de saber como o aumento foi calculado", artigos = ["cdc:6", "cdc:46"] },
+]
+
+[[caso]]
+id = 8
+titulo = "Internet e contrato feito sem autorização"
+texto = """
+No dia 5 de maio de 2026, contratei internet residencial de uma operadora por R$ 109,90 mensais.
+Em agosto, comecei a receber mensagens de cobrança de um segundo contrato, no valor de R$ 79,90.
+Liguei para a empresa e descobri que existia uma segunda assinatura vinculada ao meu CPF, instalada em um endereço onde nunca morei.
+A operadora disse que a contratação foi feita por telefone e que existia uma gravação confirmando meus dados.
+Pedi a gravação e me disseram que o prazo para disponibilização era de até 30 dias.
+Mesmo sem reconhecer o contrato, começaram a cobrar os valores e ameaçaram negativar meu nome.
+Já são quatro cobranças, totalizando R$ 319,60."""
+questoes = [
+  { tema = "Contrato que o consumidor não fez", artigos = ["cdc:39", "cdc:14"] },
+  { tema = "Cobrança indevida: suspender e devolver", artigos = ["cdc:42", "sac:21"] },
+]
+
+[[caso]]
+id = 9
+titulo = "Curso profissionalizante com promessa de emprego"
+texto = """
+Me matriculei num curso profissionalizante de tecnologia no dia 8 de fevereiro de 2026.
+O vendedor me garantiu que, ao concluir o curso, a escola encaminharia meu currículo para empresas parceiras e que havia grandes chances de contratação.
+Paguei R$ 4.800,00, divididos em 12 parcelas de R$ 400,00.
+Durante a matrícula, também assinei um contrato que dizia que a instituição não garantia emprego.
+Só descobri essa cláusula depois, quando comecei a cobrar os encaminhamentos prometidos.
+Concluí o curso em setembro, mas não recebi nenhum contato de empresa e a escola disse que a divulgação de oportunidades não fazia parte da obrigação contratada.
+Tenho mensagens do vendedor e um áudio em que ele fala sobre a possibilidade de emprego."""
+questoes = [
+  { tema = "A promessa do vendedor obriga a escola", artigos = ["cdc:30", "cdc:35", "cdc:34", "cdc:48", "cdc:37"] },
+  { tema = "Cláusula contrária à promessa, que o aluno não percebeu", artigos = ["cdc:46", "cdc:47", "cdc:51", "cdc:54"] },
+]
+
+[[caso]]
+id = 10
+titulo = "Curso online com conteúdo diferente do anunciado"
+texto = """
+Comprei um curso online de preparação para concurso no dia 15 de março de 2026, por R$ 1.997,00.
+No anúncio, o professor dizia que o curso teria aulas atualizadas, simulados semanais, correções individuais e acompanhamento até a prova.
+Quando comecei a assistir, percebi que muitas aulas eram gravadas em 2021 e que algumas matérias já estavam desatualizadas.
+Os simulados prometidos também não estavam disponíveis.
+Falei com o suporte no dia 20 de março e disseram que as aulas seriam atualizadas em breve.
+Já estamos em dezembro e praticamente nada mudou. Pedi o cancelamento, mas responderam que o prazo para desistência havia passado e que não fariam devolução."""
+questoes = [
+  { tema = "Curso diferente do anunciado", artigos = ["cdc:35", "cdc:20", "cdc:30", "cdc:37"] },
+  { tema = "Prazo para desistir ou reclamar", artigos = ["cdc:49", "cdc:26"] },
+]
+
+[[caso]]
+id = 11
+titulo = "Oficina mecânica e orçamento aumentado"
+texto = """
+Deixei meu carro numa oficina no dia 2 de setembro de 2026 porque estava apresentando problemas no câmbio.
+O mecânico fez uma avaliação e me passou um orçamento de R$ 2.800,00. Autorizei o serviço por mensagem.
+Depois de cinco dias, recebi uma ligação dizendo que tinham encontrado outros problemas e que o conserto passaria para R$ 6.900,00.
+Eu disse que não tinha autorizado aquele valor e pedi para retirarem o carro.
+O responsável respondeu que já tinha comprado peças e iniciado o serviço, por isso eu teria que pagar R$ 2.500,00 mesmo sem querer continuar.
+Quando fui buscar o veículo, percebi que algumas peças estavam desmontadas e o carro não estava em condições de funcionar.
+A oficina disse que só entregaria o automóvel depois do pagamento."""
+falta = "as regras do Código Civil sobre reter o carro até o pagamento"
+questoes = [
+  { tema = "O orçamento aprovado obriga a oficina", artigos = ["cdc:40"] },
+  { tema = "Serviço feito sem autorização", artigos = ["cdc:39"] },
+]
+
+[[caso]]
+id = 12
+titulo = "Conserto de notebook e perda de arquivos"
+texto = """
+Levei meu notebook numa assistência técnica no dia 7 de outubro de 2026 porque ele estava desligando sozinho.
+O técnico disse que provavelmente seria necessário trocar uma peça da placa-mãe e cobrou R$ 650,00 pelo serviço.
+Expliquei que tinha arquivos importantes do meu trabalho salvos no computador e perguntei se existia algum risco de perder os dados.
+Ele respondeu que não teria problema.
+No dia 15, recebi o notebook de volta, mas percebi que todos os meus arquivos tinham desaparecido.
+O técnico disse que precisou formatar o equipamento porque o sistema estava corrompido e que não era possível recuperar os documentos.
+Eu não autorizei a formatação. Entre os arquivos perdidos havia documentos profissionais e trabalhos de aproximadamente dois anos.
+A assistência disse que não se responsabiliza por dados armazenados nos equipamentos dos clientes."""
+questoes = [
+  { tema = "Reparação pela perda dos arquivos e pela informação errada", artigos = ["cdc:14", "cdc:20"] },
+  { tema = "Formatação sem autorização", artigos = ["cdc:39", "cdc:40"] },
+  { tema = "\"Não nos responsabilizamos pelos dados\"", artigos = ["cdc:25", "cdc:51", "cdc:24"] },
+]
+
+[[caso]]
+id = 13
+titulo = "Compra online e produto entregue incompleto"
+texto = """
+Comprei um computador numa loja virtual no dia 1º de novembro de 2026, pelo valor de R$ 5.200,00.
+O anúncio mostrava um kit completo, com computador, monitor, teclado, mouse e caixa de som.
+Quando a encomenda chegou, no dia 12 de novembro, encontrei apenas o computador e o teclado.
+Entrei em contato com a loja e o atendente disse que os demais itens eram vendidos separadamente, apesar de aparecerem juntos nas fotos.
+Mostrei o anúncio e ele respondeu que as imagens eram apenas ilustrativas.
+Depois, percebi que a descrição do produto tinha sido alterada no site.
+Fiz capturas de tela antes da alteração e tenho o pedido original, no qual aparece a descrição do kit completo."""
+questoes = [
+  { tema = "O anúncio do kit completo obriga a loja", artigos = ["cdc:35", "cdc:30", "comercio-eletronico:6"] },
+]
+
+[[caso]]
+id = 14
+titulo = "Compra internacional e cobrança inesperada"
+texto = """
+Comprei um relógio numa loja internacional no dia 18 de agosto de 2026. O preço anunciado era de US$ 180,00, aproximadamente R$ 980,00 na época.
+Quando finalizei a compra, não apareceu nenhuma informação clara sobre outros custos além do preço e do frete.
+No dia 25 de setembro, recebi uma notificação dos Correios informando que havia uma cobrança de R$ 620,00 referente a tributos e serviços de importação.
+A loja disse que os impostos eram responsabilidade do comprador e que isso estava nos termos de utilização.
+O problema é que não me lembro de ter visto essa informação durante a compra.
+O relógio está retido e, se eu não pagar, o produto poderá ser devolvido ao remetente."""
+falta = "as regras de imposto de importação"
+questoes = [
+  { tema = "Custos que a loja tinha que informar antes da compra", artigos = ["comercio-eletronico:2", "cdc:6", "cdc:31", "cdc:37"] },
+  { tema = "Aviso escondido nos termos de uso", artigos = ["cdc:46", "cdc:54", "cdc:51", "comercio-eletronico:4"] },
+]
+
+[[caso]]
+id = 15
+titulo = "Assinatura digital e cobrança após cancelamento"
+texto = """
+Assinei uma plataforma de edição de vídeos no dia 10 de janeiro de 2026, pelo valor de R$ 39,90 por mês.
+Em junho, resolvi cancelar porque não estava mais utilizando o serviço.
+Entrei no aplicativo, fiz o cancelamento e apareceu uma mensagem confirmando que a assinatura tinha sido encerrada.
+Mesmo assim, no dia 10 de julho, houve uma nova cobrança no cartão.
+Entrei em contato com o suporte e disseram que eu tinha cancelado apenas a renovação de um recurso adicional, e não a assinatura principal.
+Pedi que apresentassem o registro do cancelamento, mas só recebi uma resposta automática.
+Já foram seis cobranças depois da data em que solicitei o encerramento, totalizando R$ 239,40."""
+# O decreto do SAC só vale para serviço regulado e serviço financeiro, então não entra aqui.
+questoes = [
+  { tema = "Devolução das cobranças depois do cancelamento", artigos = ["cdc:42"] },
+  { tema = "Atendimento ao pedido de cancelamento feito pelo aplicativo", artigos = ["comercio-eletronico:4"] },
+]
+
+[[caso]]
+id = 16
+titulo = "Locação de veículo e cobrança de danos"
+texto = """
+Aluguei um carro para viajar no feriado de 7 de setembro de 2026. A locação custou R$ 780,00 por quatro dias.
+Na retirada do veículo, o funcionário fez uma vistoria rápida e me entregou a chave. Eu tirei algumas fotos do carro, inclusive de pequenos riscos na lateral.
+Quando devolvi o automóvel, no dia 11 de setembro, outro funcionário apontou um risco na mesma região e disse que eu teria causado o dano.
+A locadora cobrou R$ 1.850,00 pelo reparo e informou que descontaria o valor do meu cartão de crédito.
+Mostrei as fotos feitas na retirada, mas disseram que elas não substituíam o laudo de vistoria oficial.
+Também percebi que havia uma cobrança adicional de R$ 190,00 por limpeza, que não tinha sido mencionada na contratação."""
+questoes = [
+  { tema = "Cobrança por um risco que já existia", artigos = ["cdc:42", "cdc:54-G"] },
+  { tema = "Taxa de limpeza que não foi informada", artigos = ["cdc:6", "cdc:31", "cdc:46", "cdc:39"] },
+]
+
+[[caso]]
+id = 17
+titulo = "Estacionamento e desaparecimento de objeto"
+texto = """
+Estacionei meu veículo num estacionamento particular no dia 14 de dezembro de 2026, perto de um shopping.
+Paguei R$ 35,00 por aproximadamente três horas.
+Quando voltei, percebi que minha mochila tinha desaparecido do porta-malas. Dentro dela estavam um tablet de R$ 2.300,00, documentos e alguns objetos pessoais.
+Procurei o responsável pelo estacionamento e pedi acesso às imagens das câmeras.
+Ele disse que o estabelecimento não se responsabilizava por objetos deixados dentro dos veículos e que essa informação estava escrita numa placa na entrada.
+Solicitei o registro da ocorrência e o acesso às gravações, mas o funcionário se recusou a fornecer qualquer informação naquele momento.
+Fiz boletim de ocorrência e tenho o comprovante de pagamento do estacionamento."""
+falta = "a súmula do STJ sobre furto em estacionamento"
+questoes = [
+  { tema = "Responsabilidade do estacionamento pelo furto", artigos = ["cdc:14"] },
+  { tema = "Placa de \"não nos responsabilizamos\"", artigos = ["cdc:25", "cdc:51", "cdc:24"] },
+]
+
+[[caso]]
+id = 18
+titulo = "Problema com contrato de aluguel residencial"
+texto = """
+Doutor, aluguei um apartamento de uma pessoa física em março de 2025, por R$ 1.600,00 mensais.
+No início do contrato, paguei R$ 4.800,00 de caução, equivalente a três meses de aluguel.
+Entreguei o imóvel no dia 30 de novembro de 2026, depois de dois anos de locação. Fiz a limpeza, pintei alguns cômodos e entreguei todas as chaves.
+O proprietário fez uma vistoria e disse que eu precisava pagar R$ 3.500,00 para pintura completa, troca de duas portas e reparos no piso.
+Não concordei porque alguns desses problemas já existiam quando entrei no imóvel.
+Ele respondeu que só devolveria a caução depois que eu pagasse os reparos e apresentou três orçamentos feitos por profissionais escolhidos por ele.
+Tenho fotos do apartamento do dia em que recebi as chaves e do dia em que entreguei."""
+fora = "aluguel entre pessoas físicas: vale a Lei do Inquilinato"
+questoes = []
+
+[[caso]]
+id = 19
+titulo = "Compra de equipamento entre pessoas físicas"
+texto = """
+Comprei uma câmera profissional de uma pessoa que encontrei num grupo de fotografia no Facebook.
+O vendedor anunciou o equipamento por R$ 4.500,00 e disse que estava em perfeito estado.
+Fiz o pagamento por Pix no dia 3 de dezembro de 2026 e combinamos de retirar a câmera pessoalmente.
+Quando cheguei em casa, percebi que o sensor apresentava manchas e que algumas funções não estavam funcionando.
+Entrei em contato com o vendedor e ele disse que não devolveria o dinheiro porque a câmera era usada e eu tinha tido a oportunidade de verificar o equipamento pessoalmente.
+Ele também disse que não era loja, não era comerciante e que a venda tinha sido feita entre duas pessoas particulares.
+Tenho os prints do anúncio, das conversas e o comprovante de pagamento."""
+fora = "venda entre particulares: vale o Código Civil"
+questoes = []
+
+[[caso]]
+id = 20
+titulo = "Problema trabalhista confundido com prestação de serviço"
+texto = """
+Doutor, trabalhei durante 10 meses numa empresa de entregas, começando em fevereiro de 2026.
+A empresa me contratou como prestador de serviços e pagava R$ 2.500,00 por mês.
+Eu tinha horário fixo de segunda a sábado, precisava cumprir metas diárias, utilizava uniforme da empresa e recebia ordens diretamente de um supervisor.
+Nunca assinaram minha carteira de trabalho.
+Quando saí da empresa, no dia 10 de dezembro, pedi o pagamento dos valores que considerava pendentes, incluindo férias e décimo terceiro.
+O responsável respondeu que eu era apenas um prestador autônomo e que não tinha direito a esses pagamentos.
+Também informou que descontaria R$ 800,00 porque alguns equipamentos utilizados durante o trabalho não foram devolvidos.
+Tenho mensagens, comprovantes bancários, escalas e registros dos horários em que trabalhei."""
+fora = "relação de trabalho: vale a CLT"
+questoes = []

@@ -3,6 +3,8 @@ import json
 import pytest
 
 from consumidor.avaliar import (
+    CASOS,
+    CASOS_NOVOS,
     PERGUNTAS,
     PERGUNTAS_EXTRAS,
     Medida,
@@ -49,15 +51,18 @@ def test_busca_nao_piora_sem_ninguem_perceber(caminho, esperado):
     assert [acertos(medir(b, perguntas), 5) for b in buscas(caminho).values()] == esperado
 
 
-def test_casos_apontam_para_artigos_que_existem():
+@pytest.mark.parametrize(("caminho", "questoes", "fora"), [(CASOS, 33, 0), (CASOS_NOVOS, 30, 3)])
+def test_casos_apontam_para_artigos_que_existem(caminho, questoes, fora):
     validos = {
         f"{r['documento']}:{r['artigo']}"
         for r in json.loads(BASE.read_text("utf-8"))
         if not r["vetado"]
     }
-    casos = ler_casos()
+    casos = ler_casos(caminho)
     assert [c["id"] for c in casos] == list(range(1, 21))
+    assert sum(len(c["questoes"]) for c in casos) == questoes
+    assert sum("fora" in c for c in casos) == fora
     for caso in casos:
-        assert caso["texto"] and caso["questoes"], caso["titulo"]
+        assert caso["texto"] and bool(caso["questoes"]) != ("fora" in caso), caso["titulo"]
         for questao in caso["questoes"]:
             assert questao["artigos"] and set(questao["artigos"]) <= validos, questao["tema"]
