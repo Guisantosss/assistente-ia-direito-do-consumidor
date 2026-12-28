@@ -40,9 +40,12 @@ async function pedir(corpo) {
   } catch {
     throw new Error("Não consegui falar com o servidor. Confira a internet e tente de novo.");
   }
-  // Se a função passar do tempo, a Vercel responde uma página, e não JSON.
+  // Se a função passar do tempo ou o firewall barrar, a Vercel responde uma página, e não JSON.
   const dados = await resposta.json().catch(() => ({}));
   if (!resposta.ok) {
+    if (resposta.status === 429 && !dados.erro) {
+      throw new Error("Você já analisou muitos casos. Tente de novo em 10 minutos.");
+    }
     throw new Error(dados.erro ?? "A análise demorou demais e foi interrompida. Tente de novo.");
   }
   return dados;

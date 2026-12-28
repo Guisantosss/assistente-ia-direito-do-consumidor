@@ -1,6 +1,6 @@
 # Consumidor com fonte
 
-Assistente que lê o relato de um caso de direito do consumidor, separa as questões e mostra o dispositivo da lei que sustenta cada resposta, até o parágrafo e o inciso. **Em construção:** a página web funciona no computador e falta publicar.
+Assistente que lê o relato de um caso de direito do consumidor, separa as questões e mostra o dispositivo da lei que sustenta cada resposta, até o parágrafo e o inciso. **No ar:** [consumidor-com-fonte.vercel.app](https://consumidor-com-fonte.vercel.app)
 
 O conteúdo é informativo e não substitui orientação jurídica.
 
@@ -162,7 +162,7 @@ A pessoa escreve o caso e vê cada resposta ao lado da folha da lei, com o trech
 - **Cada caso são dois pedidos.** O primeiro busca os artigos e o segundo responde com eles. Assim a página mostra o que está sendo procurado enquanto a resposta não chega.
 - **O servidor calcula a marca.** Ele devolve o artigo inteiro e a posição exata do trecho, então o que aparece marcado é o que foi conferido.
 - **Os exemplos são respostas gravadas da avaliação.** Eles abrem na hora e funcionam mesmo sem cota.
-- **Limite por visitante:** 5 casos a cada 10 minutos e 20 por dia. A contagem fica na memória do servidor, e a Vercel pode ligar mais de um. Por isso a publicação também precisa de uma regra no firewall dela: 10 pedidos a cada 10 minutos por IP em `/api/caso`. Se tudo falhar, a cota gratuita do Gemini acaba e nada é cobrado.
+- **Limite por visitante:** 5 casos a cada 10 minutos e 20 por dia. A contagem fica na memória do servidor, e a Vercel pode ligar mais de um. Por isso o firewall dela tem uma segunda regra, um pouco mais folgada: 15 pedidos a cada 10 minutos por IP em `/api/caso`. Se tudo falhar, a cota gratuita do Gemini acaba e nada é cobrado.
 - **Dados pessoais:** o Gemini gratuito pode guardar, ler e usar o que recebe. A página avisa, e o servidor recusa texto com CPF, e-mail ou telefone antes de enviar. Nome e endereço ele não reconhece.
 - **Europa:** os [termos do Gemini](https://ai.google.dev/gemini-api/terms) não permitem oferecer a versão gratuita no Espaço Econômico Europeu, no Reino Unido e na Suíça. Lá só os exemplos funcionam.
 
@@ -197,7 +197,7 @@ Se a base ou as perguntas mudarem, `python -m consumidor.vetorizar` refaz os vet
 - [x] Medir a fidelidade
 - [ ] Recuperar as questões que os casos mostraram, e medir com casos novos
 - [x] Página web
-- [ ] Publicar
+- [x] Publicar
 
 ## Licença
 
