@@ -29,7 +29,7 @@ class BuscaFalsa:
     def buscar(self, relato, k):
         if self.erro:
             raise self.erro
-        return Achados(["direito de arrependimento"], ["cdc:49"])
+        return Achados(["direito de arrependimento"], ["cdc:49"], ["Posso desistir?"])
 
 
 def assistente(erro=None):
@@ -47,8 +47,12 @@ def assistente(erro=None):
 
 def test_um_caso_sao_dois_pedidos():
     busca = atender({"relato": "quero devolver"}, "BR", assistente())
-    assert busca == {"buscas": ["direito de arrependimento"], "artigos": ["cdc:49"]}
-    resposta = atender({"relato": "quero devolver", "artigos": busca["artigos"]}, "BR", assistente())
+    assert busca == {
+        "buscas": ["direito de arrependimento"],
+        "artigos": ["cdc:49"],
+        "questoes": ["Posso desistir?"],
+    }
+    resposta = atender({"relato": "quero devolver", **busca}, "BR", assistente())
     artigo = resposta["afirmacoes"][0]["artigos"][0]
     assert artigo["dispositivos"] == ["art. 49, caput"]
     assert artigo["fonte"].endswith(".pdf#page=13")
@@ -65,9 +69,12 @@ def test_um_caso_sao_dois_pedidos():
         {"relato": "  "},
         {"relato": "a" * 3001},
         {"relato": "caso", "artigos": []},
-        {"relato": "caso", "artigos": ["cdc:1"] * 9},
+        {"relato": "caso", "artigos": ["cdc:1"] * 11},
         {"relato": "caso", "artigos": [1]},
         {"relato": "caso", "artigos": ["cdc:999"]},
+        {"relato": "caso", "artigos": ["cdc:1"], "questoes": "uma"},
+        {"relato": "caso", "artigos": ["cdc:1"], "questoes": ["a"] * 7},
+        {"relato": "caso", "artigos": ["cdc:1"], "questoes": ["a" * 401]},
     ],
 )
 def test_pedido_errado_e_recusado(pedido):

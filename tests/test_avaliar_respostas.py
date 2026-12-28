@@ -1,7 +1,15 @@
 import json
 
-from consumidor.avaliar_respostas import calcular, ler_respostas, perguntas_de_todos
+import pytest
+
+from consumidor.avaliar_respostas import (
+    ContaPedidos,
+    calcular,
+    ler_respostas,
+    perguntas_de_todos,
+)
 from consumidor.busca import BASE
+from consumidor.gemini import CotaDoDiaAcabou
 from consumidor.responder import conferir
 
 
@@ -61,3 +69,11 @@ def test_respostas_gravadas_cobrem_as_perguntas_e_citam_a_lei():
     assert casos["Questões na busca"] == (30, 33)
     assert casos["Questões cobertas"] == (24, 33)
     assert casos["Fidelidade"] == (16, 19)
+
+
+def test_avaliacao_para_antes_de_gastar_a_cota_do_site(tmp_path):
+    uso = tmp_path / "uso.json"
+    contar = ContaPedidos(lambda *_: {"ok": True}, uso, maximo=2)
+    assert contar("m") == contar("m") == {"ok": True}
+    with pytest.raises(CotaDoDiaAcabou):
+        ContaPedidos(lambda *_: {}, uso, maximo=2)("m")

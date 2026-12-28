@@ -24,7 +24,7 @@ from .semantica import BuscaSemantica
 MODELO = "gemini-3.5-flash-lite"
 # Sem raciocinar antes, o mesmo modelo recusava ou respondia a mesma pergunta conforme a vez.
 PENSAR = "medium"
-ARTIGOS_POR_PERGUNTA = 8
+ARTIGOS_POR_PERGUNTA = 10
 MINIMO_DE_PALAVRAS = 4
 MAXIMO_DA_PERGUNTA = 3000
 RECUSA = (
@@ -43,7 +43,12 @@ Você ajuda quem trabalha com direito do consumidor no Brasil a analisar um caso
 usando somente os artigos de lei enviados.
 
 "afirmacoes": de 1 a 6, uma para cada questão jurídica, da mais importante para a menos \
-importante. Uma dúvida simples pede uma ou duas.
+importante. Uma dúvida simples pede uma ou duas. O relato vem com uma lista de questões. Passe \
+por cada uma: ela vira uma afirmação ou, se nenhum artigo enviado serve para ela, vai para \
+"sem_resposta". Junte as repetidas e acrescente a que faltar.
+- Toda multa, taxa, cláusula, prazo, regra interna ou aviso que a empresa usa contra o cliente é \
+uma questão. Diga se as regras gerais da lei sobre cláusula abusiva, prática abusiva ou oferta \
+alcançam aquilo, e em que condição.
 - "tema": o assunto em até 8 palavras.
 - "texto": de uma a três frases, em português claro. O trecho da lei já aparece embaixo, então \
 não o repita: aplique a lei aos fatos contados (datas, valores, o que cada lado disse) e comece \
@@ -61,7 +66,10 @@ Nunca diga só que existe um prazo ou limite. Em prazo, diga quanto dura e quand
 diferente do artigo.
 - Só afirme o que os trechos citados sustentam. Se a aplicação ao caso depende de um fato que \
 o relato não conta, diga de qual. Regra sobre cláusula de contrato só serve se o relato fala \
-do que está no contrato.
+de uma regra, multa ou condição da empresa.
+- Leia até o fim cada artigo que citar. Se ele traz "salvo", "exceto", "desde que" ou um \
+parágrafo que muda a regra neste caso, diga isso no texto. Quem pede devolução em dobro, por \
+exemplo, precisa saber que o engano justificável afasta o dobro.
 - Não escreva número de artigo no texto: ele aparece ao lado. Não cite súmula nem decisão de \
 tribunal.
 - Não repita a mesma questão e não inclua artigo que não ajuda no caso.
@@ -72,7 +80,8 @@ ele já conta, nem com outras palavras. Lista vazia em dúvida geral, que não c
 
 "sem_resposta": até 3 questões jurídicas do relato que os artigos enviados não resolvem, em uma \
 frase curta cada, sem dar a resposta. Fato que falta no relato não entra aqui: vira pergunta ao \
-cliente. Lista vazia se não houver.
+cliente. Questão que uma regra geral da lei alcança também não: responda com a regra geral em \
+"afirmacoes" e diga de que fato o resultado depende. Lista vazia se não houver.
 
 A lei fala em termos gerais. Aplicar uma regra geral a uma situação do dia a dia que cabe nela é \
 o seu trabalho, mesmo que a pergunta use outras palavras.
@@ -184,9 +193,9 @@ class Assistente:
         self.registros = {f"{r['documento']}:{r['artigo']}": r for r in registros}
 
     @classmethod
-    def da_base(cls, esperas: tuple[int, ...] = ESPERAS) -> Assistente:
+    def da_base(cls, esperas: tuple[int, ...] = ESPERAS, gerar=gerar_json) -> Assistente:
         """"esperas" são os segundos entre as tentativas quando o Gemini está cheio."""
-        gerar = partial(gerar_json, esperas=esperas)
+        gerar = partial(gerar, esperas=esperas)
         embeddings = partial(gerar_embeddings, esperas=esperas)
         # A busca por questões calcula os vetores ela mesma, todos em uma chamada.
         semantica = BuscaSemantica.da_base(vetor_da_pergunta=None)
@@ -209,6 +218,8 @@ class Assistente:
         enviados = {artigo: self.registros[artigo] for artigo in achados.artigos}
         artigos = "\n\n".join(f"[{artigo}]\n{self.texto(artigo)}" for artigo in enviados)
         mensagem = f"ARTIGOS\n\n{artigos}\n\nRELATO\n\n{pergunta}"
+        if achados.questoes:
+            mensagem += "\n\nQUESTÕES DO RELATO\n\n- " + "\n- ".join(achados.questoes)
 
         problemas: list[str] = []
         for _ in range(2):

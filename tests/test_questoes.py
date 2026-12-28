@@ -24,10 +24,14 @@ def test_relato_original_vem_na_frente_das_buscas_escritas_pelo_modelo():
         pedidos.extend(textos)
         return np.arange(len(textos)).reshape(-1, 1)
 
-    busca = BuscaPorQuestoes(
-        SemanticaFalsa(), lambda *_: {"buscas": ["vício do produto", " ", "prazo"]}, embeddings
-    )
+    questoes = [
+        {"questao": "O celular pifou", "busca": "vício do produto"},
+        {"questao": "Sem busca", "busca": " "},
+        {"questao": "Dá tempo de reclamar?", "busca": "prazo"},
+    ]
+    busca = BuscaPorQuestoes(SemanticaFalsa(), lambda *_: {"questoes": questoes}, embeddings)
     achados = busca.buscar("meu celular pifou", 8)
     assert achados.buscas == ["vício do produto", "prazo"]
+    assert achados.questoes == ["O celular pifou", "Dá tempo de reclamar?"]
     assert achados.artigos == ["cdc:0", "cdc:1", "cdc:2"]
     assert "meu celular pifou" in pedidos[0] and "vício do produto" in pedidos[1]

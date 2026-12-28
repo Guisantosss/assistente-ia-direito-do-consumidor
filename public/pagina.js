@@ -111,9 +111,9 @@ async function analisar(evento) {
       if (minha !== vez) return;
       busca = { relato: texto, ...achados };
     }
-    const { buscas, artigos } = busca;
+    const { buscas, artigos, questoes } = busca;
     andamento(1, `Procurei por ${lista(buscas)}`, `Lendo ${artigos.length} artigos e escrevendo a resposta`);
-    const resposta = await pedir({ relato: texto, artigos });
+    const resposta = await pedir({ relato: texto, artigos, questoes });
     if (minha === vez) mostrar({ relato: texto, buscas, resposta });
   } catch (erro) {
     if (minha !== vez) return;

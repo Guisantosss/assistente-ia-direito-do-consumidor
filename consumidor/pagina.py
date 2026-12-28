@@ -15,7 +15,7 @@ from functools import cache
 from .busca import sem_notas_de_alteracao
 from .dispositivo import destacar, localizar, nome_do_artigo
 from .gemini import CotaDoDiaAcabou, ErroDoGemini
-from .questoes import Achados
+from .questoes import MAXIMO_DE_QUESTOES, Achados
 from .responder import (
     ARTIGOS_POR_PERGUNTA,
     LIMITE,
@@ -31,6 +31,7 @@ ESPERAS = (3, 8, 15)
 DEZ_MINUTOS, UM_DIA = 600, 24 * 60 * 60
 # Em pedidos. Cada caso são dois.
 LIMITES = ((DEZ_MINUTOS, 10), (UM_DIA, 40))
+MAXIMO_DA_QUESTAO = 400
 
 # A versão gratuita do Gemini não pode ser oferecida no Espaço Econômico Europeu, no Reino Unido
 # nem na Suíça: https://ai.google.dev/gemini-api/terms
@@ -101,15 +102,20 @@ def atender(pedido: object, pais: str = "", assistente: Assistente | None = None
             "A análise não funciona no seu país por uma regra do Gemini gratuito. "
             "Os exemplos prontos continuam disponíveis.",
         )
-    relato, artigos = _conferir(pedido)
+    relato, artigos, questoes = _conferir(pedido)
     assistente = assistente or _assistente()
     if artigos is not None and not all(a in assistente.registros for a in artigos):
         raise PedidoRecusado(400, "O pedido traz um artigo que não existe na base.")
     try:
         if artigos is None:
             achados = assistente.buscar(relato)
-            return {"buscas": achados.buscas, "artigos": achados.artigos}
-        return montar(assistente.responder(relato, Achados([], artigos)), assistente.registros)
+            return {
+                "buscas": achados.buscas,
+                "artigos": achados.artigos,
+                "questoes": [q[:MAXIMO_DA_QUESTAO] for q in achados.questoes],
+            }
+        resposta = assistente.responder(relato, Achados([], artigos, questoes))
+        return montar(resposta, assistente.registros)
     except CotaDoDiaAcabou as erro:
         raise PedidoRecusado(
             503,
@@ -122,7 +128,7 @@ def atender(pedido: object, pais: str = "", assistente: Assistente | None = None
         ) from erro
 
 
-def _conferir(pedido: object) -> tuple[str, list[str] | None]:
+def _conferir(pedido: object) -> tuple[str, list[str] | None, list[str]]:
     if not isinstance(pedido, dict) or not isinstance(pedido.get("relato"), str):
         raise PedidoRecusado(400, "O pedido não traz o relato do caso.")
     relato = pedido["relato"].strip()
@@ -144,7 +150,14 @@ def _conferir(pedido: object) -> tuple[str, list[str] | None]:
         and all(isinstance(a, str) for a in artigos)
     ):
         raise PedidoRecusado(400, "A lista de artigos do pedido não é válida.")
-    return relato, artigos
+    questoes = pedido.get("questoes", [])
+    if not (
+        isinstance(questoes, list)
+        and len(questoes) <= MAXIMO_DE_QUESTOES
+        and all(isinstance(q, str) and len(q) <= MAXIMO_DA_QUESTAO for q in questoes)
+    ):
+        raise PedidoRecusado(400, "A lista de questões do pedido não é válida.")
+    return relato, artigos, questoes
 
 
 def montar(resposta: Resposta, registros: dict[str, dict]) -> dict:

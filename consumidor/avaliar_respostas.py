@@ -22,21 +22,28 @@ from __future__ import annotations
 import hashlib
 import json
 import sys
+import threading
 from collections.abc import Callable, Iterable
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from . import questoes, responder
 from .avaliar import CASOS, CONJUNTOS, PASTA, cobertas, ler_casos, ler_perguntas
 from .busca import BASE
-from .gemini import ErroDoGemini, gerar_json
+from .gemini import CotaDoDiaAcabou, ErroDoGemini, gerar_json
 from .questoes import Achados
 from .responder import Assistente
 
 RESPOSTAS = PASTA / "respostas.json"
+USO = PASTA / ".uso-do-dia.json"
 JUIZ = "gemini-3.6-flash"
 POR_JULGAMENTO = 8
 EM_PARALELO = 2
+# O site no ar usa a mesma cota gratuita, de 500 pedidos por dia. A avaliação para antes do fim
+# dela para sobrar pelo menos 75 casos para os visitantes.
+PEDIDOS_POR_DIA = 350
 
 INSTRUCAO_DO_JUIZ = """\
 Você confere respostas sobre direito do consumidor. Cada item traz a pergunta, as afirmações \
@@ -140,15 +147,37 @@ def versao(pergunta: str) -> str:
     )
 
 
+class ContaPedidos:
+    """Conta os pedidos do dia em um arquivo e para a avaliação quando chegam ao máximo."""
+
+    def __init__(self, gerar=gerar_json, caminho: Path = USO, maximo: int = PEDIDOS_POR_DIA):
+        self._gerar, self._caminho, self._maximo = gerar, caminho, maximo
+        self._trava = threading.Lock()
+
+    def __call__(self, *args, **opcoes) -> dict:
+        # A cota renova à meia-noite do horário do Pacífico.
+        hoje = datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
+        with self._trava:
+            uso = json.loads(self._caminho.read_text("utf-8")) if self._caminho.exists() else {}
+            feitos = uso.get(hoje, 0)
+            if feitos >= self._maximo:
+                raise CotaDoDiaAcabou(
+                    f"a avaliação já fez {feitos} pedidos hoje, e o resto da cota é do site"
+                )
+            self._caminho.write_text(json.dumps({hoje: feitos + 1}), "utf-8")
+        return self._gerar(*args, **opcoes)
+
+
 def gerar_respostas(perguntas: list[dict]) -> None:
-    assistente = Assistente.da_base()
+    assistente = Assistente.da_base(gerar=ContaPedidos())
     respostas = ler_respostas()
 
     def fazer(p: dict) -> dict[str, dict]:
         antiga = respostas.get(p["chave"], {})
         achados = None
         if antiga.get("versao_da_busca") == versao_da_busca(p["texto"]):
-            achados = Achados(antiga["buscas"], antiga["buscados"])
+            achados = Achados(antiga["buscas"], antiga["buscados"], antiga["questoes"])
+        achados = achados or assistente.buscar(p["texto"])
         r = assistente.responder(p["texto"], achados)
         return {
             p["chave"]: {
@@ -156,6 +185,7 @@ def gerar_respostas(perguntas: list[dict]) -> None:
                 "versao": versao(p["texto"]),
                 "modelo": responder.MODELO,
                 "pergunta": p["texto"],
+                "questoes": achados.questoes,
                 "buscas": r.buscas,
                 "buscados": r.buscados,
                 "afirmacoes": r.afirmacoes,

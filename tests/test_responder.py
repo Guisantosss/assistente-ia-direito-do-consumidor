@@ -155,3 +155,10 @@ def test_aspas_maiusculas_e_espacos_nao_derrubam_a_citacao():
 def test_pergunta_vazia_ou_longa_demais_e_recusada_antes_do_modelo(pergunta):
     with pytest.raises(ValueError):
         responder(pergunta=pergunta)
+
+
+def test_questoes_do_relato_vao_para_o_modelo():
+    modelo = ModeloFalso(CERTA)
+    achados = Achados([], ["cdc:49"], ["Dá tempo de desistir?"])
+    Assistente(BuscaFixa(), REGISTROS, modelo).responder("Posso devolver?", achados)
+    assert modelo.mensagens[0].endswith("QUESTÕES DO RELATO\n\n- Dá tempo de desistir?")
