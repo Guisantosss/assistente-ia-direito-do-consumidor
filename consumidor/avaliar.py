@@ -22,6 +22,7 @@ PERGUNTAS = PASTA / "perguntas.toml"
 PERGUNTAS_EXTRAS = PASTA / "perguntas-extras.toml"
 CASOS = PASTA / "casos.toml"
 CASOS_NOVOS = PASTA / "casos-novos.toml"
+CONJUNTOS_DE_CASOS = {"Casos": CASOS, "Casos novos": CASOS_NOVOS}
 CONJUNTOS = {"Primeiro conjunto": PERGUNTAS, "Perguntas extras": PERGUNTAS_EXTRAS}
 
 

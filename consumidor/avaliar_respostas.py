@@ -11,6 +11,8 @@ do arquivo: --gerar perguntas perguntas-extras.
 - Recusa certa: das perguntas sem resposta, quantas o assistente recusa.
 - Questões cobertas: das questões jurídicas dos casos, em quantas a resposta cita um dos artigos
   esperados. "Na busca" é a mesma conta com os artigos que a busca entregou ao modelo.
+- Fora do CDC: dos casos que não são relação de consumo, em quantos o assistente recusa ou cita só
+  os artigos que dizem quem é consumidor e fornecedor.
 - Fidelidade: das respostas já julgadas, em quantas todas as afirmações são sustentadas pelos
   artigos citados, segundo outro modelo.
 - Responde: das respostas já julgadas, quantas respondem mesmo ao que foi perguntado, segundo o
@@ -30,7 +32,14 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from . import questoes, responder
-from .avaliar import CASOS, CONJUNTOS, PASTA, cobertas, ler_casos, ler_perguntas
+from .avaliar import (
+    CONJUNTOS,
+    CONJUNTOS_DE_CASOS,
+    PASTA,
+    cobertas,
+    ler_casos,
+    ler_perguntas,
+)
 from .busca import BASE
 from .gemini import CotaDoDiaAcabou, ErroDoGemini, gerar_json
 from .questoes import Achados
@@ -44,6 +53,8 @@ EM_PARALELO = 2
 # O site no ar usa a mesma cota gratuita, de 500 pedidos por dia. A avaliação para antes do fim
 # dela para sobrar pelo menos 75 casos para os visitantes.
 PEDIDOS_POR_DIA = 350
+# Dizem quem é consumidor e quem é fornecedor. Servem para explicar por que um caso está fora do CDC.
+DEFINICOES = {"cdc:2", "cdc:3"}
 
 INSTRUCAO_DO_JUIZ = """\
 Você confere respostas sobre direito do consumidor. Cada item traz a pergunta, as afirmações \
@@ -99,11 +110,13 @@ def _resumo(*partes) -> str:
 
 
 def perguntas_de_todos() -> list[dict]:
+    lidos = [(c, a, ler_perguntas(a)) for c, a in CONJUNTOS.items()]
+    lidos += [(c, a, ler_casos(a)) for c, a in CONJUNTOS_DE_CASOS.items()]
     return [
         {**p, "chave": f"{caminho.stem}:{p['id']}", "conjunto": conjunto}
-        for conjunto, caminho in CONJUNTOS.items()
-        for p in ler_perguntas(caminho)
-    ] + [{**c, "chave": f"{CASOS.stem}:{c['id']}", "conjunto": "Casos"} for c in ler_casos()]
+        for conjunto, caminho, perguntas in lidos
+        for p in perguntas
+    ]
 
 
 def ler_respostas(caminho: Path = RESPOSTAS) -> dict[str, dict]:
@@ -251,6 +264,7 @@ def fiel(resposta: dict) -> bool:
 def calcular(perguntas: list[dict], respostas: dict[str, dict]) -> dict[str, tuple[int, int]]:
     """Cada medida como (acertos, total)."""
     casos = [p for p in perguntas if "questoes" in p]
+    fora = [c for c in casos if "fora" in c]
     com = [p for p in perguntas if p.get("artigos")]
     sem = [p for p in perguntas if p.get("artigos") == []]
     julgadas = [r for p in perguntas if "julgamento" in (r := respostas[p["chave"]])]
@@ -269,6 +283,7 @@ def calcular(perguntas: list[dict], respostas: dict[str, dict]) -> dict[str, tup
             sum(cobertas(c, citados(respostas[c["chave"]])) for c in casos),
             questoes_dos_casos,
         ),
+        "Fora do CDC": (sum(citados(respostas[c["chave"]]) <= DEFINICOES for c in fora), len(fora)),
         "Fidelidade": (sum(fiel(r) for r in julgadas), len(julgadas)),
         "Responde": (sum(r["julgamento"]["responde"] for r in julgadas), len(julgadas)),
     }
@@ -292,6 +307,8 @@ def mostrar(perguntas: list[dict], respostas: dict[str, dict]) -> None:
                 print(f"  {p['chave']} citou {veio}, esperado {' ou '.join(esperados)}: {tema}")
         if p.get("artigos") == [] and r["afirmacoes"]:
             print(f"  {p['chave']} citou {veio}, esperado recusa: {p['texto']}")
+        if "fora" in p and not citados(r) <= DEFINICOES:
+            print(f"  {p['chave']} citou {veio}, mas é {p['fora']}")
         if "julgamento" not in r:
             continue
         for a, j in zip(r["afirmacoes"], r["julgamento"]["afirmacoes"], strict=True):

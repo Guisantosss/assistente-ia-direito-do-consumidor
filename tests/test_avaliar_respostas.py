@@ -31,6 +31,8 @@ def test_medidas():
         {"chave": "fora", "artigos": []},
         {"chave": "inventou", "artigos": []},
         {"chave": "caso", "questoes": [{"artigos": ["cdc:5", "cdc:6"]}, {"artigos": ["cdc:7"]}]},
+        {"chave": "aluguel", "questoes": [], "fora": "lei do inquilinato"},
+        {"chave": "trabalho", "questoes": [], "fora": "CLT"},
     ]
     respostas = {
         "certa": resposta("cdc:2", sustentada=True, responde=False),
@@ -39,12 +41,15 @@ def test_medidas():
         "fora": {"afirmacoes": []},
         "inventou": resposta("cdc:1"),
         "caso": resposta("cdc:6"),
+        "aluguel": resposta("cdc:18"),
+        "trabalho": resposta("cdc:3"),
     }
     assert calcular(perguntas, respostas) == {
         "Artigo certo": (1, 3),
         "Recusa certa": (1, 2),
         "Questões na busca": (2, 2),
         "Questões cobertas": (1, 2),
+        "Fora do CDC": (1, 2),
         "Fidelidade": (1, 2),
         "Responde": (1, 2),
     }
