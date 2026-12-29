@@ -112,7 +112,7 @@ async function analisar(evento) {
       busca = { relato: texto, ...achados };
     }
     const { buscas, artigos, questoes } = busca;
-    andamento(1, `Procurei por ${lista(buscas)}`, `Lendo ${artigos.length} artigos e escrevendo a resposta`);
+    andamento(1, `Procurei ${assuntos(buscas)} na lei`, `Lendo ${artigos.length} artigos e escrevendo a resposta`);
     const resposta = await pedir({ relato: texto, artigos, questoes });
     if (minha === vez) mostrar({ relato: texto, buscas, resposta });
   } catch (erro) {
@@ -123,8 +123,8 @@ async function analisar(evento) {
   }
 }
 
-function lista(itens) {
-  return new Intl.ListFormat("pt-BR").format(itens);
+function assuntos(buscas) {
+  return buscas.length === 1 ? "1 assunto" : `${buscas.length} assuntos`;
 }
 
 function voltarAoFormulario() {
@@ -179,7 +179,12 @@ function contexto(cabeca, texto, buscas, resposta, gravado) {
             el("h3", {}, temas.length === 1 ? "Achei 1 resposta" : `Achei ${temas.length} respostas`),
             el("ol", {}, ...temas.map((a, i) => el("li", {}, el("a", { href: `#resposta-${i + 1}` }, a.tema)))))
         : null),
-    buscas.length ? el("p", { class: "origem" }, `Procurei na lei por ${lista(buscas)}.${gravado ? " Esta resposta foi gerada antes e está gravada, sem retoque." : ""}`) : null,
+    buscas.length
+      ? el("details", { class: "origem" },
+          el("summary", {}, `Ver o que eu procurei na lei (${assuntos(buscas)})`),
+          el("ul", {}, ...buscas.map((b) => el("li", {}, b))))
+      : null,
+    gravado ? el("p", { class: "origem" }, "Esta resposta foi gerada antes e está gravada, sem retoque.") : null,
   ));
 }
 

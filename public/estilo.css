@@ -228,6 +228,10 @@ mark { padding-block: 0.08em; background: linear-gradient(var(--amarelo), var(--
 .indice a { display: inline-block; padding-block: 0.1875rem; font-weight: 600; }
 .legenda { padding-top: 2.5rem; font-weight: 600; }
 .origem { margin-top: 1.5rem; font-size: 0.9375rem; }
+.origem summary { width: fit-content; padding-block: 0.375rem; font-weight: 600; cursor: pointer; }
+.origem ul { padding-left: 1.125rem; list-style: disc; }
+.origem li { padding-block: 0.125rem; }
+.origem li::first-letter { text-transform: uppercase; }
 .afirmacao { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 1.5rem 4rem; align-items: start; padding-block: 3.5rem; scroll-margin-top: 0; }
 .legenda + .afirmacao { padding-top: 2rem; }
 .afirmacao + .afirmacao { border-top: 2px solid var(--linha); }
