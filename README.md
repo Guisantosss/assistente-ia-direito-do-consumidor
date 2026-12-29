@@ -2,6 +2,8 @@
 
 **Você conta o problema em português comum. Ele responde e mostra, marcado, o trecho da lei em que se baseou.**
 
+Projeto criado por **[Guilherme Santos](https://github.com/Guisantosss)**.
+
 ### [Abrir o site e testar](https://consumidor-com-fonte.vercel.app)
 
 [![Página inicial: a pergunta "Teve problema com uma compra?", seis tipos de problema para escolher e um quadro para contar o que aconteceu.](docs/tela.png)](https://consumidor-com-fonte.vercel.app)
@@ -25,20 +27,23 @@ Um assistente que só responde com base nos documentos que recebeu, e sempre mos
 
 O exemplo daqui é o direito do consumidor, porque a lei é pública e quase todo mundo já teve problema com uma compra.
 
-## E na sua empresa?
+## Onde mais resolve
 
-Troque a lei pelos documentos da empresa, e a mesma ideia serve para outras dores:
+O consumidor foi o primeiro caso. O problema se repete em todo lugar onde a regra está escrita, mas quem precisa dela não acha. Trocando a lei pelos documentos do lugar, a mesma ideia serve para outras dores:
 
 | Onde | A dor | O que daria para perguntar |
 | --- | --- | --- |
+| **Condomínio** | Ninguém acha a regra no regimento, e tudo vai parar no síndico | "Posso fazer obra no sábado?" |
+| **Empresa grande** | Muita gente trabalha lá e não conhece as diretrizes | "Preciso de aprovação para esta compra?" |
 | **Loja** | Cada vendedor explica a troca de um jeito | "O cliente abriu a caixa. Ainda posso trocar?" |
 | **RH** | As mesmas dúvidas chegam toda semana | "Quantos dias de licença eu tenho?" |
-| **Condomínio** | Ninguém acha a regra no regimento | "Posso fazer obra no sábado?" |
 | **Assistência técnica** | O técnico interrompe o serviço para abrir o manual | "O que significa o erro E4?" |
 | **Imobiliária** | O contrato é longo e o inquilino quer saber agora | "Qual é a multa se eu sair antes?" |
 | **Escola** | A secretaria repete a mesma resposta o dia todo | "Até quando posso trancar a matrícula?" |
 
 Estes são exemplos do que daria para fazer. O que está pronto e no ar é o de direito do consumidor. Com documentos internos, ainda seria preciso ter login e uma IA contratada que não use os dados da empresa.
+
+O passo a passo está em **[como adaptar para uma empresa](docs/adaptar-para-empresa.md)**.
 
 ## Dá para confiar?
 
@@ -60,6 +65,6 @@ As decisões, as medidas completas, os limites e como rodar estão em **[detalhe
 
 ## Quem fez
 
-[Guilherme Santos](https://github.com/Guisantosss), que está estudando engenharia de IA. O código foi escrito com a ajuda do Claude, uma IA de programação.
+A ideia e o projeto são de [Guilherme Santos](https://github.com/Guisantosss), que está estudando engenharia de IA. O código foi escrito com a ajuda do Claude, uma IA de programação.
 
 Licença MIT. As fontes em `public/fontes` têm licença própria (SIL OFL 1.1).
