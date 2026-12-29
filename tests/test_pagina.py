@@ -69,11 +69,11 @@ def test_um_caso_sao_dois_pedidos():
         {"relato": "  "},
         {"relato": "a" * 3001},
         {"relato": "caso", "artigos": []},
-        {"relato": "caso", "artigos": ["cdc:1"] * 11},
+        {"relato": "caso", "artigos": ["cdc:1"] * 13},
         {"relato": "caso", "artigos": [1]},
         {"relato": "caso", "artigos": ["cdc:999"]},
         {"relato": "caso", "artigos": ["cdc:1"], "questoes": "uma"},
-        {"relato": "caso", "artigos": ["cdc:1"], "questoes": ["a"] * 7},
+        {"relato": "caso", "artigos": ["cdc:1"], "questoes": ["a"] * 12},
         {"relato": "caso", "artigos": ["cdc:1"], "questoes": ["a" * 401]},
     ],
 )

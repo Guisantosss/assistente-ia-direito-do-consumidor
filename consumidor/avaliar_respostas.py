@@ -133,7 +133,13 @@ def _em_paralelo(tarefa: Callable, itens: Iterable, respostas: dict[str, dict]) 
 def versao_da_busca(pergunta: str) -> str:
     """Muda quando muda qualquer coisa que influencia os artigos achados."""
     return _resumo(
-        [questoes.MODELO, questoes.INSTRUCAO, questoes.ESQUEMA, responder.ARTIGOS_POR_PERGUNTA],
+        [
+            questoes.MODELO,
+            questoes.INSTRUCAO,
+            questoes.ESQUEMA,
+            questoes.CONFERENCIA,
+            responder.ARTIGOS_POR_PERGUNTA,
+        ],
         BASE.read_text("utf-8"),
         pergunta,
     )

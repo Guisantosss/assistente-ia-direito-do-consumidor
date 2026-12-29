@@ -8,6 +8,7 @@ o assistente recusa.
 
 from __future__ import annotations
 
+import html
 import json
 import re
 import sys
@@ -24,7 +25,7 @@ from .semantica import BuscaSemantica
 MODELO = "gemini-3.5-flash-lite"
 # Sem raciocinar antes, o mesmo modelo recusava ou respondia a mesma pergunta conforme a vez.
 PENSAR = "medium"
-ARTIGOS_POR_PERGUNTA = 10
+ARTIGOS_POR_PERGUNTA = 12
 MINIMO_DE_PALAVRAS = 4
 MAXIMO_DA_PERGUNTA = 3000
 RECUSA = (
@@ -37,6 +38,8 @@ LIMITE = (
 )
 # O modelo conhece súmulas de memória, mas elas não estão nos documentos nem têm como ser conferidas.
 FORA_DOS_DOCUMENTOS = re.compile(r"s[úu]mula|jurisprud[êe]ncia|\bST[JF]\b", re.I)
+# Sobra de um "&atilde;" escrito errado, que não dá para consertar.
+CODIGO_DE_PAGINA = re.compile(r"&\d|&\w+;")
 
 INSTRUCAO = """\
 Você ajuda quem trabalha com direito do consumidor no Brasil a analisar um caso ou uma dúvida, \
@@ -45,17 +48,22 @@ usando somente os artigos de lei enviados.
 "afirmacoes": de 1 a 6, uma para cada questão jurídica, da mais importante para a menos \
 importante. Uma dúvida simples pede uma ou duas. O relato vem com uma lista de questões. Passe \
 por cada uma: ela vira uma afirmação ou, se nenhum artigo enviado serve para ela, vai para \
-"sem_resposta". Junte as repetidas e acrescente a que faltar.
+"sem_resposta", nunca nos dois. Algumas questões da lista são gerais, sem os fatos do caso: \
+junte cada uma com a do mesmo assunto, responda com os fatos do relato e pule a que não muda nada \
+para este cliente.
 - Toda multa, taxa, cláusula, prazo, regra interna ou aviso que a empresa usa contra o cliente é \
 uma questão. Diga se as regras gerais da lei sobre cláusula abusiva, prática abusiva ou oferta \
 alcançam aquilo, e em que condição.
-- "tema": o assunto em até 8 palavras.
+- "tema": o assunto em até 8 palavras, com acentos.
 - "texto": de uma a três frases, em português claro. O trecho da lei já aparece embaixo, então \
 não o repita: aplique a lei aos fatos contados (datas, valores, o que cada lado disse) e comece \
 pela conclusão, dizendo quem pode ou deve fazer o quê, como "A loja tem que..." ou "O cliente \
 pode exigir..., porque já passaram 40 dias". \
 Depois, a condição, o prazo ou a exceção que pode mudar o resultado, inclusive a defesa que a \
-própria lei dá ao fornecedor.
+própria lei dá ao fornecedor. Copiar a regra sem dizer o que ela muda neste caso não serve. \
+Errado: "São nulas as cláusulas que colocam o consumidor em desvantagem exagerada." Certo: "A \
+escola de natação pode ter que devolver a taxa de R$ 150,00 para trocar de turma, porque cobrança \
+que deixa o aluno em desvantagem exagerada é nula. Depende de a troca não ter custo para a escola."
 - Não comece com "sim" ou "não". A frase precisa fazer sentido para quem não leu a pergunta.
 - "citacoes": o que sustenta o texto. "artigo" é o código do artigo, como "cdc:49". "trecho" é \
 uma cópia exata de um pedaço contínuo do texto dele, com pelo menos 4 palavras. Não resuma, \
@@ -69,7 +77,9 @@ o relato não conta, diga de qual. Regra sobre cláusula de contrato só serve s
 de uma regra, multa ou condição da empresa.
 - Leia até o fim cada artigo que citar. Se ele traz "salvo", "exceto", "desde que" ou um \
 parágrafo que muda a regra neste caso, diga isso no texto. Quem pede devolução em dobro, por \
-exemplo, precisa saber que o engano justificável afasta o dobro.
+exemplo, precisa saber que o engano justificável afasta o dobro. O prazo de um defeito que só \
+apareceu com o uso começa quando ele aparece, e não na entrega.
+- Não invente condição nem exceção que o artigo não traz.
 - Não escreva número de artigo no texto: ele aparece ao lado. Não cite súmula nem decisão de \
 tribunal.
 - Não repita a mesma questão e não inclua artigo que não ajuda no caso.
@@ -153,6 +163,8 @@ def conferir(saida: dict, registros: dict[str, dict]) -> list[str]:
     """Problemas das citações. Lista vazia quer dizer que todas estão na lei."""
     problemas = []
     for i, afirmacao in enumerate(saida["afirmacoes"], start=1):
+        if CODIGO_DE_PAGINA.search(afirmacao["texto"]):
+            problemas.append(f"afirmação {i} tem letras trocadas por códigos com &")
         if FORA_DOS_DOCUMENTOS.search(afirmacao["texto"]):
             problemas.append(f"afirmação {i} fala de súmula ou decisão de tribunal")
         if not afirmacao["citacoes"]:
@@ -168,10 +180,21 @@ def conferir(saida: dict, registros: dict[str, dict]) -> list[str]:
     return problemas
 
 
-def _sem_sim_ou_nao(texto: str) -> str:
-    """O modelo às vezes escreve "Sim" quando a resposta é não. A frase que vem depois basta."""
+def _limpar(texto: str) -> str:
+    """Tira o "Sim" ou "Não" do começo, que às vezes contradiz a frase que vem depois."""
     corpo = re.sub(r"^(sim|não)[,.:;] *", "", texto.strip(), flags=re.I)
     return corpo[:1].upper() + corpo[1:]
+
+
+def _sem_codigos(valor):
+    """O modelo às vezes escreve "&ccedil;" no lugar de "ç". Troca em todos os textos da resposta."""
+    if isinstance(valor, str):
+        return html.unescape(valor)
+    if isinstance(valor, list):
+        return [_sem_codigos(v) for v in valor]
+    if isinstance(valor, dict):
+        return {c: _sem_codigos(v) for c, v in valor.items()}
+    return valor
 
 
 def _so_perguntas(textos: list[str]) -> list[str]:
@@ -229,10 +252,11 @@ class Assistente:
             saida = self._gerar(MODELO, INSTRUCAO, mensagem + aviso, ESQUEMA, PENSAR)
             if not saida["encontrou"] or not saida["afirmacoes"]:
                 break
+            saida = _sem_codigos(saida)
             novos = conferir(saida, enviados)
             if not novos:
                 return Resposta(
-                    [a | {"texto": _sem_sim_ou_nao(a["texto"])} for a in saida["afirmacoes"]],
+                    [a | {"texto": _limpar(a["texto"])} for a in saida["afirmacoes"]],
                     achados.artigos,
                     achados.buscas,
                     _so_perguntas(saida["perguntas_ao_cliente"]),

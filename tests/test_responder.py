@@ -162,3 +162,11 @@ def test_questoes_do_relato_vao_para_o_modelo():
     achados = Achados([], ["cdc:49"], ["Dá tempo de desistir?"])
     Assistente(BuscaFixa(), REGISTROS, modelo).responder("Posso devolver?", achados)
     assert modelo.mensagens[0].endswith("QUESTÕES DO RELATO\n\n- Dá tempo de desistir?")
+
+
+def test_letra_escrita_como_codigo_de_pagina():
+    consertada, _ = responder(saida("desistir do contrato, no prazo de 7 dias", texto="N&atilde;o cabe multa."))
+    assert consertada.afirmacoes[0]["texto"] == "Não cabe multa."
+    quebrada = saida("desistir do contrato, no prazo de 7 dias", texto="O prazo m&3nimo.")
+    nova, modelo = responder(quebrada, CERTA)
+    assert "códigos com &" in modelo.mensagens[1] and not nova.recusou

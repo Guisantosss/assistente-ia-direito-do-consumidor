@@ -3296,60 +3296,62 @@
   }
  },
  "casos:1": {
-  "versao_da_busca": "df799a3dbd2550c3",
-  "versao": "4f5f411abf6edcce",
+  "versao_da_busca": "e45a6af8ce316883",
+  "versao": "919176b65ae978ea",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Doutor, comprei um celular Samsung no dia 10 de outubro de 2026, numa loja aqui de Porto Alegre. Paguei R$ 2.899,00 no cartão de crédito, em 10 parcelas.\nSó que, depois de uns 20 dias, o aparelho começou a desligar sozinho e esquentar muito. Levei na loja no dia 5 de novembro e eles disseram que eu precisava procurar a assistência técnica.\nFui até a assistência, deixei o celular por 15 dias e ele voltou com o mesmo problema. Quando reclamei novamente, a loja disse que não poderia devolver meu dinheiro porque eu já tinha usado o aparelho.\nEu preciso do celular para trabalhar. O que posso fazer?",
   "questoes": [
-   "A loja se recusa a devolver o dinheiro pago pelo celular com defeito alegando que o aparelho já foi usado.",
-   "O celular apresentou defeito após vinte dias de uso e a assistência técnica não resolveu o problema em quinze dias.",
-   "O cliente reclama de vício em produto adquirido em loja física e busca o ressarcimento dentro do prazo legal."
+   "O celular apresentou vício após o uso e a assistência técnica não resolveu o problema dentro do prazo legal.",
+   "A loja se recusa a devolver a quantia paga alegando que o aparelho já foi usado.",
+   "Até quando o cliente pode reclamar do defeito?",
+   "A multa, a cláusula ou a regra que a empresa usa é abusiva?"
   ],
   "buscas": [
-   "vício do produto restituição da quantia paga",
-   "responsabilidade por vício do produto prazo para saneamento",
-   "prazo decadencial para reclamar vício aparente"
+   "vício do produto responsabilidade do fornecedor prazo sanar",
+   "restituição da quantia paga vício do produto",
+   "prazo decadencial para reclamar de vício do produto ou do serviço",
+   "cláusulas nulas que colocam o consumidor em desvantagem exagerada"
   ],
   "buscados": [
    "cdc:49",
-   "cdc:19",
    "cdc:18",
+   "cdc:19",
    "cdc:26",
+   "cdc:51",
    "comercio-eletronico:5",
    "cdc:20",
    "cdc:27",
+   "cdc:53",
    "sac:14",
-   "cdc:35",
-   "cdc:51"
+   "cdc:39",
+   "cdc:21"
   ],
   "afirmacoes": [
    {
-    "tema": "Substituição imediata de celular essencial com vício",
-    "texto": "O cliente pode exigir imediatamente a restituição da quantia paga ou a troca do aparelho, porque se trata de produto essencial para o trabalho, dispensando o aguardo do prazo de trinta dias para o conserto.",
+    "tema": "Restituição do valor pago por vício",
+    "texto": "O cliente pode exigir a restituição imediata da quantia paga de R$ 2.899,00, pois a recusa da loja baseada no uso do aparelho é nula. Depende de o vício não ter sido sanado em até trinta dias ou de o celular ser um produto essencial para o trabalho.",
     "citacoes": [
      {
       "artigo": "cdc:18",
-      "trecho": "ou se tratar de produto essencial."
-     }
-    ]
-   },
-   {
-    "tema": "Direito à restituição e abusividade da recusa",
-    "texto": "O cliente pode exigir a restituição imediata da quantia paga, monetariamente atualizada, sendo nula qualquer cláusula ou recusa da loja que subtraia essa opção sob a alegação de uso do aparelho.",
-    "citacoes": [
+      "trecho": "Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha:"
+     },
      {
       "artigo": "cdc:18",
       "trecho": "a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos;"
      },
      {
       "artigo": "cdc:51",
-      "trecho": "subtraiam ao consumidor a opção de reembolso da quantia já paga, nos casos previstos neste código"
+      "trecho": "São nulas de pleno direito, entre outras, as cláusulas contratuais relativas ao fornecimento de produtos e serviços que:"
+     },
+     {
+      "artigo": "cdc:51",
+      "trecho": "impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor por vícios de qualquer natureza dos produtos e serviços ou impliquem renúncia ou disposição de direitos."
      }
     ]
    },
    {
-    "tema": "Prazo de reclamação para produto durável",
-    "texto": "O direito de reclamar do vício do celular caduca em noventa dias, prazo que se inicia a partir da entrega efetiva do produto.",
+    "tema": "Prazo decadencial para reclamar do defeito",
+    "texto": "O cliente pode reclamar do vício no prazo de noventa dias, contados a partir da entrega efetiva do produto ou do momento em que o vício oculto ficou evidenciado.",
     "citacoes": [
      {
       "artigo": "cdc:26",
@@ -3358,72 +3360,225 @@
      {
       "artigo": "cdc:26",
       "trecho": "Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços."
+     },
+     {
+      "artigo": "cdc:26",
+      "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito."
      }
     ]
    }
   ],
   "perguntas_ao_cliente": [
-   "Você possui o comprovante de entrega do aparelho na assistência técnica com a data em que o deixou lá?",
-   "Há algum documento fornecido pela assistência técnica que comprove que o problema não foi solucionado?"
+   "O consumidor possui a ordem de serviço ou comprovante de atendimento da assistência técnica informando as datas em que o aparelho foi deixado e retirado?"
   ],
   "sem_resposta": [],
   "problemas": []
  },
  "casos:2": {
-  "versao_da_busca": "91127fa7eb8dc273",
-  "versao": "79d03cd757eaec2c",
+  "versao_da_busca": "3c938eb2d5024967",
+  "versao": "c5cf97976f161a6b",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Doutor, comprei um sofá pela internet no dia 3 de dezembro, no valor de R$ 3.500,00. A entrega aconteceu no dia 10.\nQuando o sofá chegou, percebi que a cor era completamente diferente da que aparecia no site. No dia seguinte, entrei em contato com a empresa pelo WhatsApp e pedi o cancelamento.\nA atendente disse que não poderia cancelar porque o produto já tinha sido entregue e que, se eu quisesse devolver, teria que pagar R$ 350,00 de frete.\nEu não usei o sofá, ele está embalado e tenho todos os prints da compra. Isso está certo?",
   "questoes": [
-   "O consumidor tem direito ao arrependimento e cancelamento de compra feita pela internet dentro do prazo legal?",
-   "A empresa pode cobrar taxa de frete do consumidor para a devolução de produto adquirido fora do estabelecimento comercial?",
-   "O produto entregue com cor diferente da anunciada configura descumprimento de oferta e vício do produto?"
+   "O consumidor pode desistir da compra de um sofá feita pela internet dentro do prazo legal?",
+   "A empresa pode cobrar taxa de frete ou recusar o cancelamento de produto comprado fora do estabelecimento físico?",
+   "O que foi anunciado ou prometido obriga a empresa?",
+   "A multa, a cláusula ou a regra que a empresa usa é abusiva?"
   ],
   "buscas": [
-   "direito de arrependimento compra fora da loja prazo de reflexão",
-   "restituição da quantia paga e ônus da devolução no comércio eletrônico",
-   "vinculação à oferta e vício de qualidade do produto"
+   "direito de arrependimento prazo de reflexão comércio eletrônico",
+   "restituição da quantia paga devolução do valor frete abusivo",
+   "oferta e publicidade obrigam o fornecedor, recusa de cumprimento da oferta",
+   "cláusulas nulas que colocam o consumidor em desvantagem exagerada"
   ],
   "buscados": [
    "comercio-eletronico:5",
    "cdc:49",
-   "cdc:20",
-   "comercio-eletronico:6",
-   "cdc:18",
+   "cdc:35",
+   "cdc:51",
+   "cdc:30",
+   "cdc:53",
    "comercio-eletronico:4",
    "comercio-eletronico:1",
-   "cdc:19",
-   "sac:14",
-   "cdc:35"
+   "cdc:41",
+   "cdc:33",
+   "cdc:39",
+   "sac:14"
   ],
   "afirmacoes": [
    {
-    "tema": "Prazo para desistência de compra online",
-    "texto": "O cliente pode desistir da compra feita pela internet e exigir a restituição imediata do valor pago, pois a solicitação foi feita dentro do prazo de sete dias contados do recebimento do produto.",
+    "tema": "Direito de arrependimento em compra online",
+    "texto": "O cliente pode cancelar a compra do sofá feita pela internet, porque a lei garante o prazo de 7 dias para desistência a contar do recebimento do produto. O pedido foi feito no dia seguinte à entrega, respeitando totalmente o prazo legal.",
     "citacoes": [
      {
       "artigo": "cdc:49",
-      "trecho": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço"
+      "trecho": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial, especialmente por telefone ou a domicílio."
      }
     ]
    },
    {
-    "tema": "Isenção de custos na devolução",
-    "texto": "A empresa não pode cobrar taxa de frete para a devolução, porque o exercício do direito de arrependimento implica a rescisão sem qualquer ônus para o consumidor.",
+    "tema": "Devolução sem ônus e reembolso integral",
+    "texto": "A empresa não pode cobrar a taxa de frete de R$ 350,00 para a devolução, pois o exercício do direito de arrependimento rescinde o contrato sem qualquer ônus para o consumidor e garante a restituição imediata dos valores pagos.",
     "citacoes": [
      {
       "artigo": "comercio-eletronico:5",
       "trecho": "O exercício do direito de arrependimento implica a rescisão dos contratos acessórios, sem qualquer ônus para o consumidor."
+     },
+     {
+      "artigo": "cdc:49",
+      "trecho": "Se o consumidor exercitar o direito de arrependimento previsto neste artigo, os valores eventualmente pagos, a qualquer título, durante o prazo de reflexão, serão devolvidos, de imediato, monetariamente atualizados."
      }
     ]
    },
    {
-    "tema": "Descumprimento de oferta por cor divergente",
-    "texto": "O cliente pode rescindir o contrato com direito à restituição imediata do valor pago caso a empresa recuse o cumprimento da oferta anunciada.",
+    "tema": "Obrigatoriedade da oferta anunciada",
+    "texto": "A empresa é obrigada a cumprir o que foi anunciado, pois a informação e a publicidade veiculadas integram o contrato celebrado com o consumidor.",
+    "citacoes": [
+     {
+      "artigo": "cdc:30",
+      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [
+   "O direito a indenização por danos morais decorrente do envio de produto com cor diferente."
+  ],
+  "problemas": []
+ },
+ "casos:3": {
+  "versao_da_busca": "bd8e541962a2e7b1",
+  "versao": "6890c2279c84f86f",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Eu fiz um plano anual numa academia no dia 15 de janeiro de 2026. O contrato era de R$ 120,00 por mês, com fidelidade de 12 meses.\nEm abril, precisei me mudar de cidade por causa do trabalho e pedi o cancelamento. A academia disse que eu teria que pagar uma multa de R$ 600,00.\nMesmo depois de eu solicitar o cancelamento, continuaram cobrando mensalidades no meu cartão. Em junho, recebi uma mensagem dizendo que meu nome seria enviado para o SPC.\nJá paguei R$ 480,00 depois de ter pedido o cancelamento. Quero saber se posso recuperar esse dinheiro.",
+  "questoes": [
+   "Posso reaver os valores cobrados no cartão após o pedido de cancelamento do plano anual da academia?",
+   "A academia pode cobrar multa de fidelidade em caso de mudança de cidade por motivo de trabalho?",
+   "A academia pode negativar meu nome por cobranças geradas após a solicitação de cancelamento?",
+   "A multa, a cláusula ou a regra que a empresa usa é abusiva?",
+   "O cliente recebe de volta o que foi cobrado a mais?",
+   "Como corrigir o nome no cadastro de inadimplentes?",
+   "A empresa responde pelo prejuízo que causou?"
+  ],
+  "buscas": [
+   "restituição da quantia paga cobrança indevida",
+   "rescisão contratual multa rescisória abusividade",
+   "indébito cadastro de inadimplentes dano moral",
+   "cláusulas nulas que colocam o consumidor em desvantagem exagerada",
+   "cobrança de quantia indevida e repetição do indébito",
+   "correção de dados inexatos em cadastros de consumidores",
+   "responsabilidade do fornecedor pela reparação dos danos causados"
+  ],
+  "buscados": [
+   "sac:20",
+   "cdc:42",
+   "cdc:51",
+   "cdc:43",
+   "cdc:14",
+   "cdc:19",
+   "cdc:53",
+   "cdc:73",
+   "cdc:54-G",
+   "cdc:12",
+   "comercio-eletronico:5",
+   "cdc:52"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Restituição de valores cobrados indevidamente",
+    "texto": "O cliente pode exigir a restituição em dobro do valor pago indevidamente após o pedido de cancelamento, acrescido de correção e juros. O direito é garantido caso não haja a hipótese de engano justificável por parte da empresa.",
+    "citacoes": [
+     {
+      "artigo": "cdc:42",
+      "trecho": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável."
+     }
+    ]
+   },
+   {
+    "tema": "Efeitos imediatos do cancelamento",
+    "texto": "Os efeitos do pedido de cancelamento devem ser imediatos após a solicitação pelo consumidor. A única exceção ocorre se houver justificativa expressa para a necessidade de processamento técnico da demanda.",
+    "citacoes": [
+     {
+      "artigo": "sac:20",
+      "trecho": "os efeitos do pedido de cancelamento serão imediatos, independentemente do adimplemento contratual, exceto quando for justificada expressamente a necessidade de processamento técnico da demanda"
+     }
+    ]
+   },
+   {
+    "tema": "Correção de dados em cadastros",
+    "texto": "O cliente pode exigir a imediata correção de dados inexatos em cadastros de inadimplentes. O arquivista deve comunicar a alteração aos eventuais destinatários no prazo de cinco dias úteis.",
+    "citacoes": [
+     {
+      "artigo": "cdc:43",
+      "trecho": "O consumidor, sempre que encontrar inexatidão nos seus dados e cadastros, poderá exigir sua imediata correção, devendo o arquivista, no prazo de cinco dias úteis, comunicar a alteração aos eventuais destinatários das informações incorretas."
+     }
+    ]
+   },
+   {
+    "tema": "Responsabilidade por defeitos nos serviços",
+    "texto": "A academia responde independentemente de culpa pela reparação dos danos causados por falhas na prestação dos serviços. O fornecedor só se livra da responsabilidade se provar que o defeito inexiste ou que houve culpa exclusiva do consumidor ou de terceiro.",
+    "citacoes": [
+     {
+      "artigo": "cdc:14",
+      "trecho": "O fornecedor de serviços responde, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos relativos à prestação dos serviços, bem como por informações insuficientes ou inadequadas sobre sua fruição e riscos."
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [
+   "Qual foi a data exata em que você enviou ou registrou o pedido de cancelamento na academia?"
+  ],
+  "sem_resposta": [
+   "A academia pode cobrar multa de fidelidade em caso de mudança de cidade por motivo de trabalho?"
+  ],
+  "problemas": []
+ },
+ "casos:4": {
+  "versao_da_busca": "b6e34c074f650711",
+  "versao": "a3878e023f3dee5e",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Doutor, fui numa loja comprar uma televisão que estava anunciada por R$ 1.999,00. Tirei até uma foto da etiqueta na prateleira.\nQuando cheguei ao caixa, o funcionário passou o valor de R$ 2.499,00. Mostrei a foto e ele disse que a promoção tinha acabado no dia anterior, mas que ninguém tinha retirado a etiqueta.\nO gerente falou que não tinha obrigação de vender pelo preço antigo porque o sistema já estava atualizado.\nEu queria levar a televisão, mas não aceitei pagar mais caro. Como fica essa situação?",
+  "questoes": [
+   "O fornecedor é obrigado a cumprir a oferta anunciada na etiqueta da prateleira quando o preço no caixa é superior?",
+   "O que foi anunciado ou prometido obriga a empresa?"
+  ],
+  "buscas": [
+   "vinculação da oferta cumprimento forçado da obrigação divergência de preço",
+   "oferta e publicidade obrigam o fornecedor, recusa de cumprimento da oferta"
+  ],
+  "buscados": [
+   "cdc:35",
+   "cdc:41",
+   "cdc:30",
+   "cdc:33",
+   "comercio-eletronico:5",
+   "cdc:34",
+   "cdc:48",
+   "cdc:39",
+   "comercio-eletronico:2",
+   "cdc:31",
+   "cdc:20",
+   "comercio-eletronico:6"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Cumprimento obrigatório da oferta anunciada",
+    "texto": "O cliente pode exigir o cumprimento forçado da obrigação para levar a televisão pelo preço de R$ 1.999,00, porque a recusa da oferta anunciada dá ao consumidor o direito de escolher essa alternativa.",
     "citacoes": [
      {
       "artigo": "cdc:35",
-      "trecho": "rescindir o contrato, com direito à restituição de quantia eventualmente antecipada, monetariamente atualizada, e a perdas e danos."
+      "trecho": "Se o fornecedor de produtos ou serviços recusar cumprimento à oferta, apresentação ou publicidade, o consumidor poderá, alternativamente e à sua livre escolha: I - exigir o cumprimento forçado da obrigação, nos termos da oferta, apresentação ou publicidade;"
+     }
+    ]
+   },
+   {
+    "tema": "Obrigatoriedade da informação e publicidade",
+    "texto": "A loja é obrigada a manter o preço de R$ 1.999,00 visto na etiqueta da televisão, porque toda informação suficientemente precisa veiculada na oferta obriga o fornecedor e integra o contrato.",
+    "citacoes": [
+     {
+      "artigo": "cdc:30",
+      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
      }
     ]
    }
@@ -3432,146 +3587,58 @@
   "sem_resposta": [],
   "problemas": []
  },
- "casos:3": {
-  "versao_da_busca": "77cd0aba86a1b0db",
-  "versao": "ed553da818ca29b0",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Eu fiz um plano anual numa academia no dia 15 de janeiro de 2026. O contrato era de R$ 120,00 por mês, com fidelidade de 12 meses.\nEm abril, precisei me mudar de cidade por causa do trabalho e pedi o cancelamento. A academia disse que eu teria que pagar uma multa de R$ 600,00.\nMesmo depois de eu solicitar o cancelamento, continuaram cobrando mensalidades no meu cartão. Em junho, recebi uma mensagem dizendo que meu nome seria enviado para o SPC.\nJá paguei R$ 480,00 depois de ter pedido o cancelamento. Quero saber se posso recuperar esse dinheiro.",
-  "questoes": [
-   "A academia pode cobrar uma multa de R$ 600,00 pelo cancelamento do plano anual devido a mudanca de cidade?",
-   "O consumidor tem direito à restituição em dobro dos R$ 480,00 cobrados indevidamente no cartão após o pedido de cancelamento?",
-   "A academia pode negativar o nome do consumidor no SPC por valores cobrados após a solicitação de cancelamento?"
-  ],
-  "buscas": [
-   "cláusula abusiva rescisão contratual multa proporcional",
-   "repetição do indébito cobrança indevida restituição da quantia paga",
-   "inexigibilidade de dívida cadastro de inadimplentes dano moral"
-  ],
-  "buscados": [
-   "sac:20",
-   "cdc:51",
-   "cdc:42",
-   "cdc:53",
-   "comercio-eletronico:5",
-   "cdc:54-G",
-   "cdc:52",
-   "cdc:20",
-   "cdc:104-A",
-   "cdc:49"
-  ],
-  "afirmacoes": [
-   {
-    "tema": "Restituicao em dobro",
-    "texto": "O cliente pode exigir a restituição em dobro dos valores pagos após o pedido de cancelamento, porque a cobrança após a solicitação é indevida, salvo se houver engano justificável.",
-    "citacoes": [
-     {
-      "artigo": "cdc:42",
-      "trecho": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável."
-     }
-    ]
-   },
-   {
-    "tema": "Efeitos do cancelamento",
-    "texto": "O cliente tem direito a efeitos imediatos do cancelamento para interromper cobranças, porque a interrupção deve ser imediata, exceto se houver justificativa expressa para processamento técnico.",
-    "citacoes": [
-     {
-      "artigo": "sac:20",
-      "trecho": "os efeitos do pedido de cancelamento serão imediatos, independentemente do adimplemento contratual, exceto quando for justificada expressamente a necessidade de processamento técnico da demanda;"
-     }
-    ]
-   }
-  ],
-  "perguntas_ao_cliente": [
-   "A empresa enviou confirmação eletrônica ou comprovante do pedido de cancelamento realizado em abril?"
-  ],
-  "sem_resposta": [
-   "A legislação enviada não determina se a mudança de cidade por motivo de trabalho dispensa o pagamento de multa por quebra de fidelidade."
-  ],
-  "problemas": []
- },
- "casos:4": {
-  "versao_da_busca": "f6059ad5f273d989",
-  "versao": "225bfc4998193105",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Doutor, fui numa loja comprar uma televisão que estava anunciada por R$ 1.999,00. Tirei até uma foto da etiqueta na prateleira.\nQuando cheguei ao caixa, o funcionário passou o valor de R$ 2.499,00. Mostrei a foto e ele disse que a promoção tinha acabado no dia anterior, mas que ninguém tinha retirado a etiqueta.\nO gerente falou que não tinha obrigação de vender pelo preço antigo porque o sistema já estava atualizado.\nEu queria levar a televisão, mas não aceitei pagar mais caro. Como fica essa situação?",
-  "questoes": [
-   "A loja e obrigada a cumprir a oferta anunciada na etiqueta da prateleira quando o preco no caixa e superior?",
-   "A alegacao de que a promocao havia acabado e o sistema estava atualizado exime a loja de vender pelo preco menor?"
-  ],
-  "buscas": [
-   "vinculacao da oferta e cumprimento da oferta",
-   "pratica abusiva e erro na publicidade"
-  ],
-  "buscados": [
-   "cdc:35",
-   "cdc:30",
-   "cdc:37",
-   "cdc:41",
-   "cdc:39",
-   "cdc:34",
-   "cdc:67",
-   "comercio-eletronico:5",
-   "comercio-eletronico:6",
-   "cdc:6"
-  ],
-  "afirmacoes": [
-   {
-    "tema": "Obrigatoriedade de cumprimento da oferta anunciada",
-    "texto": "O cliente pode exigir o cumprimento forçado da obrigação pelo preço de mil novecentos e noventa e nove reais, pois toda informação suficientemente precisa veiculada obriga o fornecedor. A loja precisa honrar o preço da etiqueta fotografada, independentemente de alegações de falha na atualização do sistema ou término da promoção.",
-    "citacoes": [
-     {
-      "artigo": "cdc:30",
-      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor"
-     },
-     {
-      "artigo": "cdc:35",
-      "trecho": "exigir o cumprimento forçado da obrigação, nos termos da oferta, apresentação ou publicidade"
-     }
-    ]
-   }
-  ],
-  "perguntas_ao_cliente": [
-   "A foto da etiqueta na prateleira mostra claramente o valor de mil novecentos e noventa e nove reais e a identificação do produto?"
-  ],
-  "sem_resposta": [],
-  "problemas": []
- },
  "casos:5": {
-  "versao_da_busca": "4c4b1aeeec2af509",
-  "versao": "edc262f7ebd0b73d",
+  "versao_da_busca": "0ab0cdfdb528a386",
+  "versao": "16e1611d2f10ded4",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Recebi minha aposentadoria normalmente até perceber que estavam descontando R$ 89,90 todos os meses.\nFui ao banco no dia 20 de novembro e descobri que existia um empréstimo consignado no meu nome, feito em agosto, no valor de R$ 4.500,00.\nEu nunca solicitei esse empréstimo e não reconheço a assinatura do contrato. O banco disse que a contratação foi realizada pelo aplicativo e que, portanto, não poderia fazer nada.\nTenho 67 anos e não sei mexer muito bem em celular. Estou preocupado porque o desconto continua acontecendo.",
   "questoes": [
-   "O banco realizou um emprestimo consignado e efetuou descontos na aposentadoria sem solicitacao previa do cliente.",
-   "O banco se recusou a resolver o problema sob a alegacao de que a contratacao ocorreu pelo aplicativo.",
-   "O consumidor idoso sofreu descontos indevidos em sua aposentadoria por emprestimo nao reconhecido."
+   "O banco realizou um empréstimo consignado pelo aplicativo sem a solicitação ou consentimento do aposentado.",
+   "O consumidor sofre descontos mensais indevidos em sua aposentadoria decorrentes de empréstimo que não reconhece.",
+   "A instituição financeira se recusa a resolver o problema sob alegação de que a contratação ocorreu por meio eletrônico.",
+   "O cliente recebe de volta o que foi cobrado a mais?",
+   "A empresa pode cobrar pelo que o cliente não pediu?"
   ],
   "buscas": [
-   "fornecer servico sem solicitacao previa",
-   "pratica abusiva e responsabilidade civil do fornecedor",
-   "repeticao do indébito e restituicao da quantia paga"
+   "contrato não solicitado inexistência de débito empréstimo consignado",
+   "repetição do indébito cobrança indevida desconto em benefício previdenciário",
+   "responsabilidade civil fraude em meio eletrônico falha na prestação do serviço",
+   "cobrança de quantia indevida e repetição do indébito",
+   "prática abusiva de fornecer serviço sem solicitação prévia"
   ],
   "buscados": [
    "cdc:49",
-   "cdc:39",
+   "cdc:54-G",
    "cdc:42",
+   "comercio-eletronico:4",
+   "cdc:39",
    "comercio-eletronico:5",
+   "cdc:14",
    "cdc:40",
-   "cdc:41",
-   "cdc:19",
    "cdc:104-B",
-   "sac:21",
-   "cdc:14"
+   "cdc:54-C",
+   "comercio-eletronico:2",
+   "cdc:71"
   ],
   "afirmacoes": [
    {
-    "tema": "Cobrança indevida de empréstimo não solicitado",
-    "texto": "O cliente não tem obrigação de pagar por serviços não solicitados e pode exigir a devolução em dobro dos valores descontados indevidamente, salvo hipótese de engano justificável do banco.",
+    "tema": "Cobrança de serviço não solicitado",
+    "texto": "O aposentado não tem obrigação de pagar pelo empréstimo, porque o fornecimento de serviços sem solicitação prévia equivale a amostra grátis. Isso depende da comprovação de que o crédito não foi pedido.",
     "citacoes": [
      {
       "artigo": "cdc:39",
-      "trecho": "enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, ou fornecer qualquer serviço;"
+      "trecho": "enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, ou fornecer qualquer serviço"
      },
+     {
+      "artigo": "cdc:39",
+      "trecho": "Os serviços prestados e os produtos remetidos ou entregues ao consumidor, na hipótese prevista no inciso III, equiparam-se às amostras grátis, inexistindo obrigação de pagamento."
+     }
+    ]
+   },
+   {
+    "tema": "Direito à devolução em dobro",
+    "texto": "O cliente pode exigir a devolução em dobro do valor pago em excesso, com correção monetária e juros legais, porque a cobrança indevida garante esse direito. A exceção ocorre se o banco comprovar engano justificável.",
+    "citacoes": [
      {
       "artigo": "cdc:42",
       "trecho": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável."
@@ -3579,8 +3646,8 @@
     ]
    },
    {
-    "tema": "Responsabilidade do banco pela falha no serviço",
-    "texto": "O banco responde independentemente de culpa pelos danos causados por defeitos na prestação do serviço, sendo responsabilizado a menos que prove que o defeito não existe ou houve culpa exclusiva.",
+    "tema": "Responsabilidade por defeito no serviço",
+    "texto": "O banco responde independentemente de culpa pelos danos causados por defeitos na prestação dos serviços. A responsabilidade é afastada apenas se a instituição provar a inexistência do defeito ou culpa exclusiva do consumidor ou de terceiro.",
     "citacoes": [
      {
       "artigo": "cdc:14",
@@ -3591,620 +3658,156 @@
       "trecho": "O fornecedor de serviços só não será responsabilizado quando provar: I - que, tendo prestado o serviço, o defeito inexiste; II - a culpa exclusiva do consumidor ou de terceiro."
      }
     ]
-   },
-   {
-    "tema": "Prática abusiva contra consumidor vulnerável",
-    "texto": "É vedado ao fornecedor prevalecer-se da idade ou do conhecimento do consumidor para impingir-lhe produtos ou serviços.",
-    "citacoes": [
-     {
-      "artigo": "cdc:39",
-      "trecho": "prevalecer-se da fraqueza ou ignorância do consumidor, tendo em vista sua idade, saúde, conhecimento ou condição social, para impingir-lhe seus produtos ou serviços;"
-     }
-    ]
    }
   ],
   "perguntas_ao_cliente": [
-   "O valor de R$ 4.500,00 chegou a ser depositado em sua conta bancária?",
-   "O senhor chegou a utilizar ou movimentar o valor depositado?"
+   "Você chegou a receber o valor de R$ 4.500,00 referente a esse empréstimo em sua conta bancária?",
+   "Você tentou formalizar por escrito a contestação desse empréstimo junto ao banco?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [
+   "trecho que não está em cdc:39: 'prevalecer-se da fraqueza ou ignorância do consumidor, tendo em vista sua idade, saúde, conhecimento ou condição social, para impingir-lhe produtos ou serviços'"
+  ]
  },
  "casos:6": {
-  "versao_da_busca": "4ef70fb246c38f00",
-  "versao": "b7fd4589c0f20a7e",
+  "versao_da_busca": "32fb3715601a2bc0",
+  "versao": "931cb13f76d9776b",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Comprei um carro usado numa revenda no dia 2 de setembro de 2026, por R$ 42.000,00. O vendedor disse que o veículo estava revisado e em perfeito estado.\nDuas semanas depois, o motor começou a fazer um barulho estranho. Levei em um mecânico e ele encontrou problemas no sistema de arrefecimento e no motor.\nO conserto ficou em R$ 7.800,00. Quando procurei a revenda, disseram que a garantia era somente de três meses e que eu deveria ter feito uma avaliação antes de comprar.\nO vendedor também disse que o contrato informava que o veículo era vendido no estado em que se encontrava.\nTenho o contrato e as conversas com o vendedor.",
   "questoes": [
-   "O consumidor tem direito ao reparo de vício oculto apresentado no motor e no sistema de arrefecimento de veículo usado?",
-   "A cláusula contratual que estipula a venda de veículo no estado em que se encontra exime o fornecedor da responsabilidade por defeitos?",
-   "A alegação de que o consumidor deveria ter feito uma avaliação prévia afasta o dever de garantia da revenda?"
+   "O consumidor tem direito ao conserto de defeitos graves em motor de veículo usado comprado em revenda?",
+   "A cláusula contratual que vende veículo no estado em que se encontra afasta a garantia legal?",
+   "Até quando o cliente pode reclamar do defeito?",
+   "A multa, a cláusula ou a regra que a empresa usa é abusiva?"
   ],
   "buscas": [
-   "vício oculto do produto direito de reparação",
-   "cláusula abusiva responsabilidade pelo vício do produto",
-   "dever de informação vício do produto"
+   "vício do produto responsabilidade do fornecedor veículo usado",
+   "cláusula abusiva garantia legal vício oculto",
+   "prazo decadencial para reclamar de vício do produto ou do serviço",
+   "cláusulas nulas que colocam o consumidor em desvantagem exagerada"
   ],
   "buscados": [
    "cdc:35",
+   "cdc:18",
+   "cdc:51",
    "cdc:26",
-   "cdc:18",
    "cdc:49",
-   "cdc:21",
-   "cdc:25",
-   "cdc:23",
-   "cdc:51",
    "cdc:20",
-   "cdc:12"
-  ],
-  "afirmacoes": [
-   {
-    "tema": "Direito de reclamação por vício oculto em veículo",
-    "texto": "O cliente pode exigir a solução para o problema porque o fornecedor responde por vícios de qualidade que diminuam o valor do produto durável, sendo de noventa dias o prazo para reclamar, contado a partir do momento em que o vício oculto ficou evidenciado.",
-    "citacoes": [
-     {
-      "artigo": "cdc:18",
-      "trecho": "Os fornecedores de produtos de consumo duráveis ou não duráveis respondem solidariamente pelos vícios de qualidade ou quantidade que os tornem impróprios ou inadequados ao consumo a que se destinam ou lhes diminuam o valor"
-     },
-     {
-      "artigo": "cdc:26",
-      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis"
-     },
-     {
-      "artigo": "cdc:26",
-      "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito"
-     }
-    ]
-   },
-   {
-    "tema": "Nulidade de cláusula de venda no estado",
-    "texto": "A revenda não pode se eximir da responsabilidade pelo defeito usando a cláusula de venda no estado em que o veículo se encontra, pois são nulas as disposições que exoneram o fornecedor por vícios de qualquer natureza.",
-    "citacoes": [
-     {
-      "artigo": "cdc:51",
-      "trecho": "São nulas de pleno direito, entre outras, as cláusulas contratuais relativas ao fornecimento de produtos e serviços que"
-     },
-     {
-      "artigo": "cdc:51",
-      "trecho": "impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor por vícios de qualquer natureza dos produtos e serviços"
-     },
-     {
-      "artigo": "cdc:25",
-      "trecho": "É vedada a estipulação contratual de cláusula que impossibilite, exonere ou atenue a obrigação de indenizar prevista nesta e nas seções anteriores"
-     }
-    ]
-   },
-   {
-    "tema": "Responsabilidade do fornecedor e avaliação prévia",
-    "texto": "O cliente tem direito à garantia independentemente de não ter feito uma avaliação prévia do carro, visto que a falta de conhecimento do fornecedor sobre os vícios não o isenta de responsabilidade.",
-    "citacoes": [
-     {
-      "artigo": "cdc:23",
-      "trecho": "A ignorância do fornecedor sobre os vícios de qualidade por inadequação dos produtos e serviços não o exime de responsabilidade"
-     }
-    ]
-   }
-  ],
-  "perguntas_ao_cliente": [
-   "O cliente formalizou a reclamação por escrito perante a revenda e possui o comprovante ou a resposta inequívoca da empresa?"
-  ],
-  "sem_resposta": [],
-  "problemas": []
- },
- "casos:7": {
-  "versao_da_busca": "3f528831d10558c8",
-  "versao": "588b53e30e195223",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Contratei um plano de internet de 600 mega por R$ 119,90 mensais no dia 5 de agosto.\nDesde a instalação, a internet nunca passou de 100 mega nos testes que fiz. Já liguei para a empresa umas seis vezes e sempre dizem que vão mandar um técnico.\nNo dia 18 de setembro, um funcionário veio até minha casa, mexeu no roteador e disse que estava tudo normal.\nMesmo assim, continuo pagando o valor integral. Quando pedi o cancelamento, disseram que teria uma multa de R$ 480,00 porque ainda estou no período de fidelidade de 12 meses.\nNão estou recebendo o serviço que contratei e ainda querem cobrar multa para eu sair.",
-  "questoes": [
-   "A operadora entrega menos velocidade que o contratado, gerando vício na prestação do serviço.",
-   "A empresa cobra multa de fidelidade quando o consumidor quer cancelar por causa do serviço ruim."
-  ],
-  "buscas": [
-   "vício do serviço restituição da quantia paga abatimento proporcional do preço",
-   "rescisão contratual sem cobrança de multa por descumprimento contratual"
-  ],
-  "buscados": [
-   "sac:20",
-   "cdc:20",
-   "cdc:51",
-   "cdc:49",
-   "cdc:19",
-   "comercio-eletronico:5",
-   "cdc:18",
-   "cdc:54-F",
-   "cdc:14",
-   "cdc:35"
-  ],
-  "afirmacoes": [
-   {
-    "tema": "V&iacute;cio de qualidade na velocidade contratada",
-    "texto": "O cliente pode exigir a reexecu&ccedil;&atilde;o do servi&ccedil;o sem custo adicional, a restitui&ccedil;&atilde;o imediata da quantia paga ou o abatimento proporcional do pre&ccedil;o, devido &agrave; diferen&ccedil;a entre a velocidade entregue e a oferta. A escolha entre essas op&ccedil;&otilde;es cabe exclusivamente ao consumidor.",
-    "citacoes": [
-     {
-      "artigo": "cdc:20",
-      "trecho": "O fornecedor de serviços responde pelos vícios de qualidade que os tornem impróprios ao consumo ou lhes diminuam o valor, assim como por aqueles decorrentes da disparidade com as indicações constantes da oferta ou mensagem publicitária, podendo o consumidor exigir, alternativamente e à sua escolha:"
-     }
-    ]
-   },
-   {
-    "tema": "Efeitos e regras do pedido de cancelamento",
-    "texto": "A empresa deve processar o cancelamento com efeitos imediatos, independentemente do pagamento, salvo se houver justificativa expressa para processamento t&eacute;cnico, e deve informar as multas de perman&ecirc;ncia m&3nima aplic&aacute;veis.",
-    "citacoes": [
-     {
-      "artigo": "sac:20",
-      "trecho": "Será assegurado ao consumidor, em caso de pedido de cancelamento de serviço ou produto, o acesso às informações sobre as condições aplicáveis, dentre as quais: I - as multas decorrentes de cláusulas de permanência mínima, quando couber;"
-     },
-     {
-      "artigo": "sac:20",
-      "trecho": "os efeitos do pedido de cancelamento serão imediatos, independentemente do adimplemento contratual, exceto quando for justificada expressamente a necessidade de processamento técnico da demanda;"
-     }
-    ]
-   }
-  ],
-  "perguntas_ao_cliente": [
-   "A operadora apresentou alguma justificativa técnica expressa para não processar imediatamente o cancelamento?",
-   "Existe previsão contratual escrita sobre a multa por quebra de fidelidade e o seu valor exato?"
-  ],
-  "sem_resposta": [
-   "Se a cobrança de multa de permanência mínima é proibida quando o cancelamento ocorre devido à falha na qualidade do serviço."
-  ],
-  "problemas": []
- },
- "casos:8": {
-  "versao_da_busca": "744d2fe9eb50f933",
-  "versao": "de5af943bc1b3114",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Fui ao supermercado no dia 12 de dezembro, por volta das 18h. Estava caminhando pelo corredor de bebidas quando escorreguei em um líquido que estava derramado no chão.\nCaí e machuquei o braço. Fui atendido no hospital e precisei ficar afastado do trabalho por cinco dias.\nUm funcionário disse que não tinha visto o líquido e que provavelmente algum cliente tinha derrubado uma garrafa.\nPedi para falar com o gerente e ele ofereceu apenas um vale-compras de R$ 100,00.\nTive gastos com medicamentos, transporte e consultas. Tenho fotos do local e testemunhas que presenciaram a queda.",
-  "questoes": [
-   "O supermercado é responsável pelos danos materiais e pessoais causados pela queda do cliente devido a líquido derramado no chão do estabelecimento?",
-   "O consumidor tem direito ao reembolso dos gastos com medicamentos, transporte e consultas decorrentes da queda no supermercado?",
-   "A oferta de um vale-compras de valor irrisório pelo gerente exime o fornecedor da reparação integral pelos prejuízos sofridos?"
-  ],
-  "buscas": [
-   "responsabilidade civil do fornecedor por acidente de consumo",
-   "reparação de danos patrimoniais e ressarcimento de despesas",
-   "responsabilidade pela reparação integral dos danos causados"
-  ],
-  "buscados": [
-   "cdc:101",
-   "cdc:14",
-   "cdc:6",
-   "cdc:13",
+   "cdc:24",
    "cdc:27",
-   "cdc:12",
-   "cdc:19",
-   "cdc:99",
-   "cdc:25",
-   "cdc:18"
-  ],
-  "afirmacoes": [
-   {
-    "tema": "Responsabilidade do supermercado por queda",
-    "texto": "O supermercado deve reparar os danos causados pela queda, pois responde independentemente de culpa pela falha na segurança, salvo se provar culpa exclusiva de terceiro ou do consumidor.",
-    "citacoes": [
-     {
-      "artigo": "cdc:14",
-      "trecho": "O fornecedor de serviços responde, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos relativos à prestação dos serviços"
-     },
-     {
-      "artigo": "cdc:14",
-      "trecho": "a culpa exclusiva do consumidor ou de terceiro"
-     }
-    ]
-   },
-   {
-    "tema": "Direito ao reembolso de despesas",
-    "texto": "O consumidor pode exigir a reparação integral dos prejuízos materiais sofridos com o acidente, garantindo a efetiva prevenção e reparação de danos.",
-    "citacoes": [
-     {
-      "artigo": "cdc:6",
-      "trecho": "a efetiva prevenção e reparação de danos patrimoniais e morais"
-     }
-    ]
-   },
-   {
-    "tema": "Proibição de exoneração de responsabilidade",
-    "texto": "A empresa não pode se eximir da obrigação de indenizar com oferta de valor inferior, sendo vedada a estipulação que exonere tal dever.",
-    "citacoes": [
-     {
-      "artigo": "cdc:25",
-      "trecho": "É vedada a estipulação contratual de cláusula que impossibilite, exonere ou atenue a obrigação de indenizar"
-     }
-    ]
-   }
-  ],
-  "perguntas_ao_cliente": [
-   "Há comprovação de quanto tempo o líquido permaneceu no chão antes do acidente?"
-  ],
-  "sem_resposta": [],
-  "problemas": []
- },
- "casos:9": {
-  "versao_da_busca": "008b9b66c433a4eb",
-  "versao": "48fb2349b1a4d0c9",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Comprei um tênis anunciado como original numa loja de Instagram. O valor era R$ 699,00 e fiz o pagamento via Pix.\nQuando recebi o produto, percebi que a caixa era diferente e que o tênis apresentava características de falsificação.\nEntrei em contato com a loja e o vendedor disse que era um produto importado, mas não apresentou nota fiscal nem comprovante de autenticidade.\nDepois de reclamar, ele me bloqueou no Instagram e apagou os anúncios.\nTenho o comprovante do Pix, prints das conversas e o endereço que constava no perfil da loja.",
-  "questoes": [
-   "O cliente comprou um tênis anunciado como original mas recebeu um produto falsificado, configurando publicidade enganosa.",
-   "O produto apresenta indícios de falsificação, configurando vício de qualidade e produto impróprio para o consumo.",
-   "O cliente realizou o pagamento via Pix e busca a devolução integral do valor após a recusa injustificada da loja.",
-   "A empresa se recusou a resolver o problema, bloqueou o consumidor e removeu os anúncios, dificultando a identificação e o contato."
-  ],
-  "buscas": [
-   "produto diferente do anunciado publicidade enganosa",
-   "vício do produto responsabilidade por vício",
-   "restituição da quantia paga perdas e danos",
-   "prática abusiva direito de informação"
-  ],
-  "buscados": [
-   "comercio-eletronico:5",
-   "cdc:37",
-   "cdc:18",
-   "cdc:19",
+   "cdc:53",
+   "cdc:23",
    "cdc:39",
-   "cdc:66",
-   "cdc:20",
-   "cdc:52",
-   "cdc:49",
-   "cdc:12"
+   "cdc:21"
   ],
   "afirmacoes": [
    {
-    "tema": "Produto falsificado e impróprio para consumo",
-    "texto": "O cliente pode exigir a restituição do valor pago porque o tênis falsificado é considerado produto impróprio para o uso e consumo. A loja responde solidariamente pelos vícios de qualidade.",
-    "citacoes": [
-     {
-      "artigo": "cdc:18",
-      "trecho": "Os fornecedores de produtos de consumo duráveis ou não duráveis respondem solidariamente pelos vícios de qualidade ou quantidade que os tornem impróprios ou inadequados ao consumo"
-     },
-     {
-      "artigo": "cdc:18",
-      "trecho": "os produtos deteriorados, alterados, adulterados, avariados, falsificados, corrompidos, fraudados"
-     }
-    ]
-   },
-   {
-    "tema": "Restituição imediata da quantia paga",
-    "texto": "O consumidor pode exigir a restituição imediata da quantia de R$ 699,00 monetariamente atualizada, caso o vício não seja sanado no prazo máximo de trinta dias.",
+    "tema": "Defeito em veículo usado",
+    "texto": "O comprador pode exigir a reparação ou substituição se o vício não for sanado, porque a garantia legal de adequação independe de termo expresso. Depende de o defeito não decorrer de mau uso.",
     "citacoes": [
      {
       "artigo": "cdc:18",
       "trecho": "Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha:"
      },
      {
-      "artigo": "cdc:18",
-      "trecho": "a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos"
+      "artigo": "cdc:24",
+      "trecho": "A garantia legal de adequação do produto ou serviço independe de termo expresso, vedada a exoneração contratual do fornecedor."
      }
     ]
    },
    {
-    "tema": "Publicidade enganosa na venda",
-    "texto": "A loja cometeu infração ao anunciar um produto como original e entregar falsificação, sendo proibida toda publicidade enganosa capaz de induzir o consumidor em erro.",
-    "citacoes": [
-     {
-      "artigo": "cdc:37",
-      "trecho": "É proibida toda publicidade enganosa ou abusiva."
-     }
-    ]
-   },
-   {
-    "tema": "Direito de arrependimento em compra online",
-    "texto": "O consumidor pode desistir da compra feita pela internet no prazo de 7 dias a contar da data de recebimento do produto, com direito à devolução imediata e atualizada de todo o valor pago.",
-    "citacoes": [
-     {
-      "artigo": "cdc:49",
-      "trecho": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto"
-     }
-    ]
-   }
-  ],
-  "perguntas_ao_cliente": [
-   "Em qual data exata o produto foi entregue no seu endereço?"
-  ],
-  "sem_resposta": [],
-  "problemas": []
- },
- "casos:10": {
-  "versao_da_busca": "57cddb7823d6acf1",
-  "versao": "3ec6ce7e1a1c5e2a",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Eu tinha um serviço de televisão por assinatura e pedi o cancelamento no dia 1º de outubro de 2026.\nA atendente confirmou o cancelamento e me passou um número de protocolo. Mesmo assim, no mês seguinte apareceu uma cobrança de R$ 159,90 no meu cartão.\nLiguei novamente e disseram que o cancelamento não tinha sido concluído porque faltava devolver um equipamento.\nO problema é que ninguém me informou isso no primeiro atendimento. Além disso, a empresa não disponibilizou nenhuma orientação para fazer a devolução.\nAgora estão me cobrando duas mensalidades e ameaçando enviar meu nome para os órgãos de proteção ao crédito.",
-  "questoes": [
-   "A empresa cobrou mensalidades apos o pedido de cancelamento feito pelo consumidor.",
-   "A empresa condicionou o cancelamento a devolucao de equipamento sem informar previamente o consumidor.",
-   "A empresa ameaçou enviar o nome do consumidor aos órgãos de proteção ao crédito por cobrança indevida."
-  ],
-  "buscas": [
-   "direito de cancelamento do servico e restituicao da quantia paga",
-   "dever de informacao clara e cobranca abusiva no servico",
-   "inexigibilidade de divida e cadastro de inadimplentes indevido"
-  ],
-  "buscados": [
-   "sac:20",
-   "cdc:49",
-   "cdc:52",
-   "cdc:42",
-   "comercio-eletronico:5",
-   "cdc:40",
-   "cdc:54-G",
-   "cdc:51",
-   "cdc:54-F",
-   "sac:14"
-  ],
-  "afirmacoes": [
-   {
-    "tema": "Cobrança após pedido de cancelamento",
-    "texto": "O consumidor tem direito ao cancelamento com efeitos imediatos a partir de 1 de outubro de 2026, sendo indevida a cobrança posterior, salvo se houver justificativa expressa para processamento técnico.",
-    "citacoes": [
-     {
-      "artigo": "sac:20",
-      "trecho": "os efeitos do pedido de cancelamento serão imediatos, independentemente do adimplemento contratual, exceto quando for justificada expressamente a necessidade de processamento técnico da demanda"
-     }
-    ]
-   },
-   {
-    "tema": "Informação prévia sobre ônus e cancelamento",
-    "texto": "A empresa deve garantir o acesso prévio às informações sobre ônus e condições aplicáveis, como consequências relacionadas ao contrato.",
-    "citacoes": [
-     {
-      "artigo": "sac:20",
-      "trecho": "o acesso às informações sobre as condições aplicáveis, dentre as quais"
-     }
-    ]
-   },
-   {
-    "tema": "Proteção contra ameaças em cobranças",
-    "texto": "O consumidor não pode ser submetido a ameaças ou constrangimentos durante a cobrança de débitos.",
-    "citacoes": [
-     {
-      "artigo": "cdc:42",
-      "trecho": "nem será submetido a qualquer tipo de constrangimento ou ameaça."
-     }
-    ]
-   }
-  ],
-  "perguntas_ao_cliente": [
-   "Você chegou a pagar efetivamente a cobrança de R$ 159,90 lançada no seu cartão?",
-   "Você guardou o comprovante ou o número do protocolo do primeiro atendimento em que pediu o cancelamento?"
-  ],
-  "sem_resposta": [
-   "A legislação enviada não define regras específicas sobre o procedimento de devolução física do equipamento de televisão."
-  ],
-  "problemas": []
- },
- "casos:11": {
-  "versao_da_busca": "eabe0649f04c26ee",
-  "versao": "5fd2ed3bcf96a2e3",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Contratei um salão de festas para realizar meu casamento no dia 20 de março de 2027. O pacote custava R$ 12.000,00 e paguei R$ 3.000,00 de entrada.\nNo contrato estava previsto que, caso houvesse cancelamento, o valor da entrada não seria devolvido em nenhuma hipótese.\nInfelizmente, tivemos um problema familiar e precisamos cancelar o evento em novembro de 2026, quatro meses antes da data.\nO salão disse que não devolveria absolutamente nada, mesmo que conseguisse alugar o espaço para outra pessoa naquela data.\nEu entendo que eles tiveram algum prejuízo, mas acho injusto perder os R$ 3.000,00 inteiros.",
-  "questoes": [
-   "O consumidor tem direito à restituição do valor da entrada após o cancelamento do contrato de salão de festas?",
-   "A cláusula contratual que prevê a retenção integral do valor da entrada em caso de cancelamento é abusiva?",
-   "O fornecedor pode reter o sinal se conseguir alugar o espaço para outra pessoa na mesma data?"
-  ],
-  "buscas": [
-   "direito de arrependimento restituição da quantia paga cláusula abusiva",
-   "cláusula abusiva retenção de valores perdas e danos",
-   "enriquecimento sem causa abatimento proporcional restituição da quantia paga"
-  ],
-  "buscados": [
-   "cdc:51",
-   "cdc:53",
-   "cdc:20",
-   "cdc:49",
-   "cdc:19",
-   "comercio-eletronico:5",
-   "cdc:52",
-   "cdc:18",
-   "cdc:39",
-   "cdc:35"
-  ],
-  "afirmacoes": [
-   {
-    "tema": "Abusividade de cláusula de retenção integral",
-    "texto": "O cliente pode exigir a anulação da regra que impede o reembolso, porque são nulas as previsões contratuais que colocam o consumidor em desvantagem exagerada.",
+    "tema": "Nulidade de cláusula contratual",
+    "texto": "O cliente pode afastar a regra que vende o veículo no estado em que se encontra, porque são nulas as cláusulas que exoneram a responsabilidade do fornecedor por vícios. Depende de o problema comprometer a adequação do bem.",
     "citacoes": [
      {
       "artigo": "cdc:51",
-      "trecho": "estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada"
+      "trecho": "impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor por vícios de qualquer natureza dos produtos e serviços ou impliquem renúncia ou disposição de direitos."
      }
     ]
    },
    {
-    "tema": "Nulidade de perda total de valores",
-    "texto": "O consumidor tem direito a reaver os valores pagos, pois a lei considera nulas as cláusulas que estabelecem a perda total das prestações em benefício do credor.",
+    "tema": "Prazo para reclamar de vício",
+    "texto": "O cliente pode reclamar do problema em até noventa dias, por se tratar de produto durável. Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito.",
     "citacoes": [
      {
-      "artigo": "cdc:53",
-      "trecho": "consideram-se nulas de pleno direito as cláusulas que estabeleçam a perda total das prestações pagas em benefício do credor"
-     }
-    ]
-   }
-  ],
-  "perguntas_ao_cliente": [],
-  "sem_resposta": [
-   "O fornecedor pode reter o sinal caso consiga alugar o espaço para outra pessoa na mesma data?"
-  ],
-  "problemas": []
- },
- "casos:12": {
-  "versao_da_busca": "7abf5748dc300e3a",
-  "versao": "0648b56954abb972",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Comprei um medicamento numa farmácia no dia 8 de dezembro de 2026, por R$ 86,00.\nQuando cheguei em casa, percebi que o medicamento estava vencido desde novembro. Voltei imediatamente à farmácia, mas o atendente disse que poderia trocar por outro produto, desde que eu não tivesse aberto a embalagem.\nAlém disso, fiquei preocupado porque minha mãe chegou a tomar um comprimido antes de percebermos a validade.\nA farmácia não quis registrar minha reclamação e disse que isso nunca tinha acontecido antes.",
-  "questoes": [
-   "A farmácia vendeu um medicamento com prazo de validade vencido e causou risco à saúde do consumidor.",
-   "O atendente condicionou a troca do produto vencido à proibição de ter aberto a embalagem.",
-   "A farmácia se recusou a registrar a reclamação do consumidor sobre o atendimento do SAC."
-  ],
-  "buscas": [
-   "vício do produto produto impróprio para consumo responsabilidade pelo fato do produto",
-   "substituição do produto vício do produto direito de abatimento proporcional",
-   "serviço de atendimento ao consumidor recusa de atendimento falha na prestação do serviço"
-  ],
-  "buscados": [
-   "cdc:18",
-   "cdc:39",
-   "cdc:26",
-   "cdc:12",
-   "cdc:20",
-   "sac:7",
-   "cdc:27",
-   "cdc:19",
-   "cdc:35",
-   "cdc:13"
-  ],
-  "afirmacoes": [
-   {
-    "tema": "Medicamento com prazo de validade vencido",
-    "texto": "O consumidor pode exigir a restituição imediata da quantia paga ou a substituição do produto, porque os produtos com prazos de validade vencidos são considerados impróprios ao consumo.",
-    "citacoes": [
-     {
-      "artigo": "cdc:18",
-      "trecho": "Os fornecedores de produtos de consumo duráveis ou não duráveis respondem solidariamente pelos vícios de qualidade ou quantidade que os tornem impróprios ou inadequados ao consumo"
+      "artigo": "cdc:26",
+      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis."
      },
      {
-      "artigo": "cdc:18",
-      "trecho": "São impróprios ao uso e consumo: I - os produtos cujos prazos de validade estejam vencidos;"
-     },
-     {
-      "artigo": "cdc:18",
-      "trecho": "a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos;"
-     }
-    ]
-   },
-   {
-    "tema": "Condicionamento da troca a embalagem fechada",
-    "texto": "A farmácia não pode recusar a solução exigindo que a embalagem esteja fechada, visto que o item com validade vencida é impróprio para uso.",
-    "citacoes": [
-     {
-      "artigo": "cdc:18",
-      "trecho": "São impróprios ao uso e consumo: I - os produtos cujos prazos de validade estejam vencidos;"
-     },
-     {
-      "artigo": "cdc:18",
-      "trecho": "a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos;"
-     }
-    ]
-   },
-   {
-    "tema": "Registro de reclamação",
-    "texto": "A farmácia deve assegurar o atendimento contínuo da demanda, sendo vedado recusar o registro da reclamação do consumidor.",
-    "citacoes": [
-     {
-      "artigo": "sac:7",
-      "trecho": "O fornecedor deverá assegurar a continuidade e o acompanhamento da demanda do consumidor até a conclusão efetiva do atendimento"
+      "artigo": "cdc:26",
+      "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito."
      }
     ]
    }
   ],
   "perguntas_ao_cliente": [
-   "Sua mãe apresentou algum problema de saúde após tomar o comprimido do medicamento vencido?"
+   "Você possui laudo mecânico por escrito ou orçamento que detalhe a origem dos problemas no motor?",
+   "Você registrou por escrito a reclamação feita à revenda e a data em que ocorreu?"
   ],
   "sem_resposta": [],
   "problemas": []
  },
- "casos:13": {
-  "versao_da_busca": "0c5359005af81052",
-  "versao": "1e9afbf020fa6042",
+ "casos:7": {
+  "versao_da_busca": "5f9cc6db923cabbc",
+  "versao": "fbad2ec50bb64105",
   "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Meu filho tem 12 anos e pegou meu celular enquanto eu estava dormindo. Ele entrou em um jogo e comprou vários pacotes de moedas virtuais.\nQuando acordei, encontrei diversas cobranças no meu cartão, totalizando R$ 1.250,00, realizadas durante a madrugada do dia 15 de dezembro.\nEntrei em contato com a plataforma e expliquei o ocorrido. Eles responderam que todas as compras foram confirmadas pela conta e que não fariam o estorno.\nEu não autorizei essas compras e nem sabia que meu cartão estava cadastrado no jogo.",
+  "pergunta": "Contratei um plano de internet de 600 mega por R$ 119,90 mensais no dia 5 de agosto.\nDesde a instalação, a internet nunca passou de 100 mega nos testes que fiz. Já liguei para a empresa umas seis vezes e sempre dizem que vão mandar um técnico.\nNo dia 18 de setembro, um funcionário veio até minha casa, mexeu no roteador e disse que estava tudo normal.\nMesmo assim, continuo pagando o valor integral. Quando pedi o cancelamento, disseram que teria uma multa de R$ 480,00 porque ainda estou no período de fidelidade de 12 meses.\nNão estou recebendo o serviço que contratei e ainda querem cobrar multa para eu sair.",
   "questoes": [
-   "A empresa se recusou a estornar a compra de moedas virtuais realizada por um menor sem autorização do titular do cartão.",
-   "O consumidor alega não ter autorizado as compras feitas pelo filho menor durante a madrugada.",
-   "A plataforma de jogos justificou a recusa do estorno afirmando que a transação foi confirmada pela conta."
+   "A operadora pode cobrar multa de fidelidade quando o consumidor cancela o plano por não receber a velocidade de internet contratada?",
+   "O consumidor tem direito ao abatimento proporcional do preço ou ao cancelamento sem ônus quando o serviço de internet apresenta vício de qualidade?",
+   "Até quando o cliente pode reclamar do defeito?",
+   "O que foi anunciado ou prometido obriga a empresa?",
+   "A multa, a cláusula ou a regra que a empresa usa é abusiva?"
   ],
   "buscas": [
-   "restituição da quantia paga cobrança indevida",
-   "contrato celebrado por incapaz consentimento do consumidor",
-   "excludente de responsabilidade culpa exclusiva do consumidor"
+   "exceção do contrato não cumprido multa de fidelidade rescisão contratual",
+   "vício do serviço abatimento proporcional da quantia direito de arrependimento",
+   "prazo decadencial para reclamar de vício do produto ou do serviço",
+   "oferta e publicidade obrigam o fornecedor, recusa de cumprimento da oferta",
+   "cláusulas nulas que colocam o consumidor em desvantagem exagerada"
   ],
   "buscados": [
-   "comercio-eletronico:5",
-   "cdc:42",
-   "cdc:54-F",
-   "cdc:14",
-   "cdc:54-G",
-   "cdc:19",
-   "cdc:48",
-   "cdc:12",
+   "sac:20",
    "cdc:51",
-   "cdc:25"
-  ],
-  "afirmacoes": [
-   {
-    "tema": "Restituição de valor cobrado indevidamente",
-    "texto": "O cliente pode exigir a devolução em dobro do que pagou em excesso, com correção monetária e juros, salvo se o fornecedor comprovar a hipótese de engano justificável.",
-    "citacoes": [
-     {
-      "artigo": "cdc:42",
-      "trecho": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável."
-     }
-    ]
-   },
-   {
-    "tema": "Anulação e restituição por uso fraudulento",
-    "texto": "O cliente pode obter a restituição dos valores indevidamente recebidos, pois é vedado ao fornecedor impedir ou dificultar a anulação ou o bloqueio do pagamento em caso de utilização fraudulenta do cartão de crédito.",
-    "citacoes": [
-     {
-      "artigo": "cdc:54-G",
-      "trecho": "impedir ou dificultar, em caso de utilização fraudulenta do cartão de crédito ou similar, que o consumidor peça e obtenha, quando aplicável, a anulação ou o imediato bloqueio do pagamento, ou ainda a restituição dos valores indevidamente recebidos."
-     }
-    ]
-   }
-  ],
-  "perguntas_ao_cliente": [
-   "Você notificou a administradora do cartão de crédito sobre a contestação das cobranças com antecedência?"
-  ],
-  "sem_resposta": [
-   "A responsabilidade da plataforma de jogos por compras realizadas por menor de idade sem autorização do titular."
-  ],
-  "problemas": []
- },
- "casos:14": {
-  "versao_da_busca": "d6ca45795cb1458c",
-  "versao": "debe3b954a4b07a7",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Comprei um apartamento na planta em fevereiro de 2024, pelo valor de R$ 280.000,00. O contrato previa entrega em junho de 2026, com uma cláusula de tolerância de 180 dias.\nJá estamos em dezembro de 2026 e o apartamento ainda não foi entregue.\nA construtora manda mensagens dizendo que a obra está na fase final e que a entrega será realizada em breve.\nEnquanto isso, estou pagando aluguel de R$ 1.400,00 por mês e as parcelas do financiamento.\nQuando pedi uma previsão concreta, disseram que não poderiam garantir uma data e que atrasos fazem parte de qualquer construção.",
-  "questoes": [
-   "O apartamento comprado na planta não foi entregue no prazo contratual, estourando inclusive a tolerância de 180 dias.",
-   "A construtora se recusa a fornecer uma data concreta para a entrega e minimiza o atraso alegando que é comum.",
-   "O comprador está arcando com custos de aluguel e financiamento simultaneamente devido ao atraso na obra.",
-   "O contrato possui uma cláusula de tolerância de 180 dias para a entrega do imóvel comprado na planta."
-  ],
-  "buscas": [
-   "atraso na entrega do imóvel inadimplemento contratual construtora",
-   "direito de informação previsibilidade da prestação e cumprimento da oferta",
-   "perdas e danos indenização por danos materiais lucros cessantes aluguel",
-   "cláusula de tolerância prazo de entrega de imóvel abusividade"
-  ],
-  "buscados": [
-   "cdc:53",
-   "cdc:30",
-   "cdc:84",
-   "comercio-eletronico:2",
    "cdc:20",
-   "cdc:51",
-   "cdc:52",
-   "cdc:54-F",
-   "cdc:31",
-   "cdc:39"
+   "cdc:26",
+   "cdc:35",
+   "cdc:49",
+   "cdc:18",
+   "cdc:27",
+   "cdc:30",
+   "cdc:53",
+   "comercio-eletronico:5",
+   "cdc:54-F"
   ],
   "afirmacoes": [
    {
-    "tema": "Multa diária para cumprimento da entrega",
-    "texto": "O comprador pode exigir que a Justiça imponha uma multa diária à construtora para assegurar a entrega do apartamento, fixando um prazo razoável para o cumprimento dessa obrigação.",
+    "tema": "Vício de qualidade no serviço de internet",
+    "texto": "O cliente pode exigir o abatimento proporcional do preço ou a reexecução dos serviços porque a velocidade entregue é inferior à contratada, visto que o fornecedor responde pelos vícios de qualidade que diminuam o valor do serviço.",
     "citacoes": [
      {
-      "artigo": "cdc:84",
-      "trecho": "O juiz poderá, na hipótese do § 3º ou na sentença, impor multa diária ao réu, independentemente de pedido do autor, se for suficiente ou compatível com a obrigação, fixando prazo razoável para o cumprimento do preceito."
+      "artigo": "cdc:20",
+      "trecho": "O fornecedor de serviços responde pelos vícios de qualidade que os tornem impróprios ao consumo ou lhes diminuam o valor"
      }
     ]
    },
    {
-    "tema": "Vinculação da oferta e do contrato",
-    "texto": "A construtora é obrigada a cumprir a data de entrega informada na oferta ou publicidade suficientemente precisa, que integra o contrato celebrado pelas partes.",
+    "tema": "Prazo de decadência e reclamação",
+    "texto": "O consumidor tem o prazo de trinta dias para reclamar do vício aparente do serviço, sendo que as ligações e reclamações formuladas obstam a decadência até a resposta negativa correspondente da empresa.",
+    "citacoes": [
+     {
+      "artigo": "cdc:26",
+      "trecho": "trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis;"
+     },
+     {
+      "artigo": "cdc:26",
+      "trecho": "a reclamação comprovadamente formulada pelo consumidor perante o fornecedor de produtos e serviços até a resposta negativa correspondente, que deve ser transmitida de forma inequívoca;"
+     }
+    ]
+   },
+   {
+    "tema": "Vinculação da oferta e publicidade",
+    "texto": "A informação veiculada sobre a velocidade de 600 mega obriga o fornecedor e integra o contrato celebrado, devendo ser cumprida nos termos oferecidos.",
     "citacoes": [
      {
       "artigo": "cdc:30",
@@ -4213,109 +3816,226 @@
     ]
    },
    {
-    "tema": "Resolução de contrato de financiamento conexo",
-    "texto": "Caso ocorra a inexecução das obrigações pela construtora, o consumidor poderá requerer a rescisão do contrato não cumprido diretamente contra o fornecedor do crédito que financiou o imóvel.",
+    "tema": "Cláusulas abusivas no contrato",
+    "texto": "São nulas de pleno direito as regras contratuais que estabeleçam obrigações iníquas ou abusivas, colocando o consumidor em desvantagem exagerada diante do descumprimento da oferta.",
     "citacoes": [
      {
-      "artigo": "cdc:54-F",
-      "trecho": "se houver inexecução de qualquer das obrigações e deveres do fornecedor de produto ou serviço, o consumidor poderá requerer a rescisão do contrato não cumprido contra o fornecedor do crédito."
+      "artigo": "cdc:51",
+      "trecho": "estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada, ou sejam incompatíveis com a boa-fé ou a eqüidade;"
      }
     ]
    }
   ],
   "perguntas_ao_cliente": [
-   "Qual é o valor exato que já foi pago à construtora até o momento?",
-   "O contrato de financiamento foi celebrado com o mesmo grupo econômico da construtora ou com um agente financeiro independente?"
+   "Você possui os números de protocolo das seis ligações feitas para a empresa relatando a baixa velocidade?",
+   "A empresa transmitiu alguma resposta negativa formal e inequívoca após as suas reclamações?"
   ],
-  "sem_resposta": [
-   "A possibilidade de exigir indenização por danos morais e materiais pelos aluguéis pagos durante o atraso não está detalhada nos artigos enviados."
-  ],
-  "problemas": []
- },
- "casos:15": {
-  "versao_da_busca": "9bb9a55ec8c78ceb",
-  "versao": "1f2e2de8449ec6e7",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Fui ao cinema no dia 20 de dezembro com minha esposa e comprei dois ingressos por R$ 80,00.\nLevamos dois refrigerantes e alguns chocolates comprados em outro estabelecimento. Na entrada, o funcionário disse que não poderíamos entrar com alimentos de fora porque o cinema só permitia produtos vendidos na bomboniere.\nEle disse que, se quiséssemos consumir alguma coisa, teríamos que comprar lá dentro.\nAchei estranho, porque não era nada que pudesse causar risco ou sujeira. Acabei deixando os produtos no carro.",
-  "questoes": [
-   "A proibição do cinema de entrar com alimentos comprados em outro estabelecimento é abusiva?"
-  ],
-  "buscas": [
-   "venda casada prática abusiva alimentos cinema proibição"
-  ],
-  "buscados": [
-   "cdc:39",
-   "cdc:51",
-   "cdc:35",
-   "cdc:6",
-   "comercio-eletronico:7",
-   "cdc:54-C",
-   "cdc:42",
-   "cdc:37",
-   "cdc:41",
-   "comercio-eletronico:2"
-  ],
-  "afirmacoes": [
-   {
-    "tema": "Proibição de alimentos externos no cinema",
-    "texto": "O cliente pode frequentar o estabelecimento após comprar dois ingressos por R$ 80,00 no dia 20 de dezembro sem a obrigação de consumir apenas produtos da bomboniere, porque é vedada a prática de condicionar o fornecimento de serviço ao de outro produto. A regra se aplica desde que a restrição não possua justificativa legal válida.",
-    "citacoes": [
-     {
-      "artigo": "cdc:39",
-      "trecho": "condicionar o fornecimento de produto ou de serviço ao fornecimento de outro produto ou serviço"
-     }
-    ]
-   }
-  ],
-  "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [
+   "trecho que não está em cdc:20: 'podendo o consumidor exigir, alternativamente e à sua escolha: II - a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos; III - o abatimento proporcional do preço.'",
+   "trecho que não está em cdc:35: 'Se o fornecedor de produtos ou serviços recusar cumprimento à oferta, apresentação ou publicidade, o consumidor poderá, alternativamente e à sua livre escolha: III - rescindir o contrato, com direito à restituição de quantia eventualmente antecipada, monetariamente atualizada, e a perdas e danos.'"
+  ]
  },
- "casos:16": {
-  "versao_da_busca": "c0394d660e5ada58",
-  "versao": "29cb43bd857ce86e",
+ "casos:8": {
+  "versao_da_busca": "c71495914efab703",
+  "versao": "aaa8615aa642577f",
   "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Fui tentar financiar uma motocicleta no dia 10 de novembro de 2026 e descobri que meu nome estava negativado por uma dívida de R$ 389,90.\nA cobrança era de uma empresa de telefonia, referente a um contrato de internet residencial que teria sido feito em meu nome em outra cidade.\nNunca morei naquele endereço e nunca contratei esse serviço.\nLiguei para a empresa, mas disseram que a dívida era legítima e que só retirariam a negativação depois do pagamento.\nPreciso limpar meu nome porque estou tentando financiar a moto para trabalhar.",
+  "pergunta": "Fui ao supermercado no dia 12 de dezembro, por volta das 18h. Estava caminhando pelo corredor de bebidas quando escorreguei em um líquido que estava derramado no chão.\nCaí e machuquei o braço. Fui atendido no hospital e precisei ficar afastado do trabalho por cinco dias.\nUm funcionário disse que não tinha visto o líquido e que provavelmente algum cliente tinha derrubado uma garrafa.\nPedi para falar com o gerente e ele ofereceu apenas um vale-compras de R$ 100,00.\nTive gastos com medicamentos, transporte e consultas. Tenho fotos do local e testemunhas que presenciaram a queda.",
   "questoes": [
-   "A inscrição indevida do nome do consumidor nos órgãos de proteção ao crédito por dívida de serviço não contratado gera direito à indenização?",
-   "A cobrança de serviço de internet residencial não solicitado pelo consumidor é considerada prática abusiva?",
-   "O consumidor tem direito à repetição do indébito em dobro pelos valores cobrados indevidamente?"
+   "O supermercado é responsável pelos danos materiais e corporais causados por queda devido a líquido derramado no chão?",
+   "O consumidor tem direito ao reembolso dos gastos com medicamentos, transporte e dias parados decorrentes de queda no estabelecimento?",
+   "A empresa responde pelo prejuízo que causou?"
   ],
   "buscas": [
-   "negativação indevida cadastro de inadimplentes dano moral",
-   "fornecer serviço sem solicitação prévia prática abusiva",
-   "cobrança indevida repetição do indébito em dobro"
+   "responsabilidade civil acidente de consumo reparação de danos",
+   "indenização por danos materiais despesas médicas e lucros cessantes",
+   "responsabilidade do fornecedor pela reparação dos danos causados"
   ],
   "buscados": [
-   "cdc:54-G",
-   "cdc:73",
-   "cdc:39",
-   "cdc:42",
-   "sac:21",
-   "cdc:40",
-   "comercio-eletronico:5",
-   "cdc:54-D",
-   "cdc:43",
-   "cdc:41"
+   "cdc:101",
+   "cdc:12",
+   "cdc:27",
+   "cdc:14",
+   "cdc:25",
+   "cdc:19",
+   "cdc:17",
+   "cdc:18",
+   "cdc:13",
+   "cdc:20",
+   "cdc:99",
+   "cdc:6"
   ],
   "afirmacoes": [
    {
-    "tema": "Serviço não solicitado e suspensão de cobrança",
-    "texto": "O fornecedor não pode cobrar por serviço de internet residencial não solicitado, sendo tal conduta prática abusiva sem obrigação de pagamento. A empresa deve adotar providências imediatas para a suspensão da cobrança no prazo máximo de quarenta e oito horas contadas da demanda.",
+    "tema": "Responsabilidade por queda no estabelecimento",
+    "texto": "O supermercado tem que reparar os danos causados pela queda no líquido derramado, pois responde pelos defeitos na prestação do serviço independentemente de culpa. A empresa só se livra da responsabilidade se comprovar culpa exclusiva do consumidor ou de terceiro.",
     "citacoes": [
      {
-      "artigo": "cdc:39",
-      "trecho": "enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, ou fornecer qualquer serviço"
-     },
-     {
-      "artigo": "sac:21",
-      "trecho": "Diante de demanda relativa a serviço não solicitado ou cobrança indevida, o fornecedor deverá adotar providências imediatas para a suspensão do serviço ou da cobrança, de modo a assegurar a sua conclusão no prazo máximo de quarenta e oito horas."
+      "artigo": "cdc:14",
+      "trecho": "O fornecedor de serviços responde, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos relativos à prestação dos serviços"
      }
     ]
    },
    {
-    "tema": "Requisito para repetição do indébito",
-    "texto": "O consumidor tem direito à restituição em dobro do valor pago indevidamente, salvo se houver engano justificável por parte da empresa. Como o cliente ainda não pagou a cobrança, não há valor pago em excesso para ser devolvido em dobro.",
+    "tema": "Reparação de danos patrimoniais",
+    "texto": "O cliente pode exigir o ressarcimento dos gastos com medicamentos, transporte, consultas e dias parados, pois o consumidor tem direito básico à efetiva reparação de prejuízos. O resultado depende de comprovar os valores e os danos sofridos no local.",
+    "citacoes": [
+     {
+      "artigo": "cdc:6",
+      "trecho": "a efetiva prevenção e reparação de danos patrimoniais e morais, individuais, coletivos e difusos"
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [
+   "Você possui atestado médico que comprove a necessidade de afastamento do trabalho por cinco dias?",
+   "Você tem os comprovantes dos gastos com medicamentos, transporte e consultas?"
+  ],
+  "sem_resposta": [],
+  "problemas": []
+ },
+ "casos:9": {
+  "versao_da_busca": "f2101fa082b660e7",
+  "versao": "61a6c92db2943706",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Comprei um tênis anunciado como original numa loja de Instagram. O valor era R$ 699,00 e fiz o pagamento via Pix.\nQuando recebi o produto, percebi que a caixa era diferente e que o tênis apresentava características de falsificação.\nEntrei em contato com a loja e o vendedor disse que era um produto importado, mas não apresentou nota fiscal nem comprovante de autenticidade.\nDepois de reclamar, ele me bloqueou no Instagram e apagou os anúncios.\nTenho o comprovante do Pix, prints das conversas e o endereço que constava no perfil da loja.",
+  "questoes": [
+   "O consumidor comprou um tênis anunciado como original em loja online, mas recebeu um produto falsificado.",
+   "O vendedor se recusou a resolver o problema, bloqueou o consumidor e apagou os anúncios após a reclamação.",
+   "Até quando o cliente pode reclamar do defeito?",
+   "O que foi anunciado ou prometido obriga a empresa?"
+  ],
+  "buscas": [
+   "vício do produto comércio eletrônico restituição da quantia paga",
+   "direito de arrependimento falha na prestação do serviço responsabilidade do fornecedor",
+   "prazo decadencial para reclamar de vício do produto ou do serviço",
+   "oferta e publicidade obrigam o fornecedor, recusa de cumprimento da oferta"
+  ],
+  "buscados": [
+   "comercio-eletronico:5",
+   "cdc:19",
+   "cdc:26",
+   "cdc:35",
+   "cdc:66",
+   "cdc:20",
+   "cdc:27",
+   "cdc:30",
+   "cdc:49",
+   "comercio-eletronico:4",
+   "cdc:18",
+   "cdc:33"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Prazo para reclamar de produto viciado",
+    "texto": "O cliente pode reclamar do tênis com defeito em até noventa dias, contados a partir da entrega efetiva do produto. O prazo fica obstado caso haja reclamação comprovada perante o fornecedor até a resposta negativa.",
+    "citacoes": [
+     {
+      "artigo": "cdc:26",
+      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis"
+     },
+     {
+      "artigo": "cdc:26",
+      "trecho": "Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços."
+     }
+    ]
+   },
+   {
+    "tema": "Obrigação da oferta e da publicidade",
+    "texto": "A loja é obrigada a cumprir o anúncio de que o tênis era original, pois a publicidade veiculada integra o contrato celebrado. Caso o fornecedor recuse o cumprimento, o consumidor pode exigir o cumprimento forçado da obrigação.",
+    "citacoes": [
+     {
+      "artigo": "cdc:30",
+      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
+     },
+     {
+      "artigo": "cdc:35",
+      "trecho": "exigir o cumprimento forçado da obrigação, nos termos da oferta, apresentação ou publicidade"
+     }
+    ]
+   },
+   {
+    "tema": "Direito à restituição por vício",
+    "texto": "O consumidor pode exigir a restituição imediata da quantia paga de R$ 699,00 monetariamente atualizada, caso o vício do produto não seja sanado no prazo máximo de trinta dias.",
+    "citacoes": [
+     {
+      "artigo": "cdc:18",
+      "trecho": "Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha:"
+     },
+     {
+      "artigo": "cdc:18",
+      "trecho": "a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos;"
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [
+   "Qual foi a data exata em que o tênis foi entregue ao cliente?"
+  ],
+  "sem_resposta": [],
+  "problemas": [
+   "trecho que não está em cdc:18: 'São impróprios ao uso e consumo: II - os produtos deteriorados, alterados, adulterados, avariados, falsificados, corrompidos, fraudados, nocivos à vida ou à saúde, perigosos ou, ainda, aqueles em desacordo com as normas regulamentares de fabricação, distribuição ou apresentação;'"
+  ]
+ },
+ "casos:10": {
+  "versao_da_busca": "ae8d5c9db536feb9",
+  "versao": "d42c5caf9baa825f",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Eu tinha um serviço de televisão por assinatura e pedi o cancelamento no dia 1º de outubro de 2026.\nA atendente confirmou o cancelamento e me passou um número de protocolo. Mesmo assim, no mês seguinte apareceu uma cobrança de R$ 159,90 no meu cartão.\nLiguei novamente e disseram que o cancelamento não tinha sido concluído porque faltava devolver um equipamento.\nO problema é que ninguém me informou isso no primeiro atendimento. Além disso, a empresa não disponibilizou nenhuma orientação para fazer a devolução.\nAgora estão me cobrando duas mensalidades e ameaçando enviar meu nome para os órgãos de proteção ao crédito.",
+  "questoes": [
+   "A empresa de televisão por assinatura é responsável pela cobrança indevida após o pedido de cancelamento realizado com protocolo?",
+   "A empresa pode condicionar o cancelamento à devolução de equipamento sem prestar informações prévias e adequadas ao consumidor?",
+   "A ameaça de inscrição do nome do consumidor nos órgãos de proteção ao crédito por dívida inexigível gera direito a reparação?",
+   "A multa, a cláusula ou a regra que a empresa usa é abusiva?",
+   "O cliente recebe de volta o que foi cobrado a mais?",
+   "Como corrigir o nome no cadastro de inadimplentes?"
+  ],
+  "buscas": [
+   "cobrança indevida restituição da quantia paga cancelamento do contrato",
+   "direito à informação falha na prestação do serviço obrigações abusivas",
+   "cadastro de inadimplentes dano moral negativação indevida",
+   "cláusulas nulas que colocam o consumidor em desvantagem exagerada",
+   "cobrança de quantia indevida e repetição do indébito",
+   "correção de dados inexatos em cadastros de consumidores"
+  ],
+  "buscados": [
+   "sac:20",
+   "cdc:42",
+   "cdc:52",
+   "cdc:51",
+   "cdc:43",
+   "comercio-eletronico:5",
+   "cdc:73",
+   "cdc:53",
+   "cdc:54-G",
+   "cdc:14",
+   "cdc:39",
+   "cdc:71"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Efeitos imediatos do cancelamento",
+    "texto": "O consumidor pode exigir o fim das cobranças após o pedido de cancelamento realizado no dia 1º de outubro de 2026, pois os efeitos são imediatos. A regra muda se houver justificativa expressa da necessidade de processamento técnico da demanda.",
+    "citacoes": [
+     {
+      "artigo": "sac:20",
+      "trecho": "os efeitos do pedido de cancelamento serão imediatos, independentemente do adimplemento contratual, exceto quando for justificada expressamente a necessidade de processamento técnico da demanda"
+     }
+    ]
+   },
+   {
+    "tema": "Responsabilidade por falha no serviço",
+    "texto": "A empresa de televisão por assinatura responde pelos danos causados ao consumidor devido a informações insuficientes sobre a devolução de equipamentos. A reparação ocorre independentemente da existência de culpa por parte do fornecedor.",
+    "citacoes": [
+     {
+      "artigo": "cdc:14",
+      "trecho": "O fornecedor de serviços responde, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos relativos à prestação dos serviços, bem como por informações insuficientes ou inadequadas sobre sua fruição e riscos."
+     }
+    ]
+   },
+   {
+    "tema": "Repetição de indébito em dobro",
+    "texto": "O consumidor cobrado indevidamente tem direito à devolução em valor igual ao dobro do que pagou em excesso, com correção monetária e juros legais. O direito é afastado caso a empresa comprove hipótese de engano justificável.",
     "citacoes": [
      {
       "artigo": "cdc:42",
@@ -4324,117 +4044,544 @@
     ]
    },
    {
-    "tema": "Correção de dados em cadastros",
-    "texto": "O consumidor pode exigir a imediata correção de informações inexatas em cadastros e registros. O arquivista deve comunicar a alteração aos destinatários da informação incorreta em até cinco dias úteis.",
+    "tema": "Proteção contra ameaças na cobrança",
+    "texto": "O consumidor não pode ser submetido a nenhum tipo de constrangimento ou ameaça durante a cobrança de débitos pela empresa. A regra veda práticas abusivas como ameaçar o envio do nome a órgãos de proteção ao crédito por dívida indevida.",
+    "citacoes": [
+     {
+      "artigo": "cdc:42",
+      "trecho": "Na cobrança de débitos, o consumidor inadimplente não será exposto a ridículo, nem será submetido a qualquer tipo de constrangimento ou ameaça."
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [
+   "Você chegou a efetuar o pagamento da cobrança de R$ 159,90 cobrada no seu cartão?",
+   "A empresa apresentou alguma justificativa expressa sobre a necessidade de processamento técnico para o cancelamento?"
+  ],
+  "sem_resposta": [
+   "Como corrigir o nome no cadastro de inadimplentes caso ele já tenha sido enviado."
+  ],
+  "problemas": []
+ },
+ "casos:11": {
+  "versao_da_busca": "2573f3ea61c39203",
+  "versao": "dd021eca49d052cd",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Contratei um salão de festas para realizar meu casamento no dia 20 de março de 2027. O pacote custava R$ 12.000,00 e paguei R$ 3.000,00 de entrada.\nNo contrato estava previsto que, caso houvesse cancelamento, o valor da entrada não seria devolvido em nenhuma hipótese.\nInfelizmente, tivemos um problema familiar e precisamos cancelar o evento em novembro de 2026, quatro meses antes da data.\nO salão disse que não devolveria absolutamente nada, mesmo que conseguisse alugar o espaço para outra pessoa naquela data.\nEu entendo que eles tiveram algum prejuízo, mas acho injusto perder os R$ 3.000,00 inteiros.",
+  "questoes": [
+   "É abusiva a cláusula contratual que retém integralmente o valor da entrada em caso de cancelamento com antecedência?",
+   "O consumidor tem direito à restituição parcial da quantia paga após o cancelamento do contrato de prestação de serviços?",
+   "A multa, a cláusula ou a regra que a empresa usa é abusiva?",
+   "O cliente recebe de volta o que foi cobrado a mais?"
+  ],
+  "buscas": [
+   "cláusula abusiva retenção de valores direito de arrependimento",
+   "restituição da quantia paga rescisão contratual multa abusiva",
+   "cláusulas nulas que colocam o consumidor em desvantagem exagerada",
+   "cobrança de quantia indevida e repetição do indébito"
+  ],
+  "buscados": [
+   "cdc:51",
+   "cdc:42",
+   "cdc:53",
+   "comercio-eletronico:5",
+   "cdc:54-G",
+   "cdc:49",
+   "cdc:39",
+   "cdc:71",
+   "cdc:6",
+   "cdc:19",
+   "cdc:35",
+   "cdc:52"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Abusividade de cláusula de retenção",
+    "texto": "O cliente pode exigir a devolução de parte dos R$ 3.000,00 pagos, porque são nulas as cláusulas que estabeleçam obrigações consideradas abusivas e coloquem o consumidor em desvantagem exagerada. Depende de a retenção integral se mostrar excessivamente onerosa para o consumidor, considerando a natureza e o conteúdo do contrato.",
+    "citacoes": [
+     {
+      "artigo": "cdc:51",
+      "trecho": "IV - estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada, ou sejam incompatíveis com a boa-fé ou a eqüidade;"
+     },
+     {
+      "artigo": "cdc:51",
+      "trecho": "III - se mostra excessivamente onerosa para o consumidor, considerando-se a natureza e conteúdo do contrato, o interesse das partes e outras circunstâncias peculiares ao caso."
+     }
+    ]
+   },
+   {
+    "tema": "Devolução em dobro por cobrança indevida",
+    "texto": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais. Depende de a cobrança da retenção não se enquadrar em hipótese de engano justificável.",
+    "citacoes": [
+     {
+      "artigo": "cdc:42",
+      "trecho": "Parágrafo único. O consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável."
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [
+   "O salão de festas conseguiu alugar o espaço para outra pessoa na data do seu casamento?",
+   "Existe no contrato alguma previsão de taxa administrativa ou percentual de retenção em caso de rescisão?"
+  ],
+  "sem_resposta": [],
+  "problemas": []
+ },
+ "casos:12": {
+  "versao_da_busca": "432520e31722e6d4",
+  "versao": "7968ba67eb640d4f",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Comprei um medicamento numa farmácia no dia 8 de dezembro de 2026, por R$ 86,00.\nQuando cheguei em casa, percebi que o medicamento estava vencido desde novembro. Voltei imediatamente à farmácia, mas o atendente disse que poderia trocar por outro produto, desde que eu não tivesse aberto a embalagem.\nAlém disso, fiquei preocupado porque minha mãe chegou a tomar um comprimido antes de percebermos a validade.\nA farmácia não quis registrar minha reclamação e disse que isso nunca tinha acontecido antes.",
+  "questoes": [
+   "O consumidor tem direito à restituição da quantia paga por medicamento comprado com prazo de validade vencido?",
+   "A farmácia pode recusar o atendimento e o registro da reclamação do consumidor sobre produto vencido?",
+   "A farmácia responde pelos danos à saúde causados pela ingestão de medicamento vencido?",
+   "Até quando o cliente pode reclamar do defeito?",
+   "A empresa responde pelo prejuízo que causou?"
+  ],
+  "buscas": [
+   "vício do produto restituição da quantia paga produto impróprio para consumo",
+   "serviço de atendimento ao consumidor direito de reclamação falha na prestação do serviço",
+   "responsabilidade pelo fato do produto reparação de danos prejuízo ou acidente",
+   "prazo decadencial para reclamar de vício do produto ou do serviço",
+   "responsabilidade do fornecedor pela reparação dos danos causados"
+  ],
+  "buscados": [
+   "cdc:18",
+   "cdc:20",
+   "sac:21",
+   "cdc:12",
+   "cdc:26",
+   "cdc:14",
+   "sac:18",
+   "cdc:27",
+   "cdc:19",
+   "sac:7",
+   "cdc:17",
+   "cdc:35"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Restituição por medicamento vencido",
+    "texto": "O cliente pode exigir a restituição imediata de R$ 86,00 pagos pelo remédio, porque os produtos com prazos de validade vencidos são impróprios ao consumo e dão direito ao reembolso. A farmácia não pode recusar a troca exigindo que a embalagem esteja fechada.",
+    "citacoes": [
+     {
+      "artigo": "cdc:18",
+      "trecho": "os produtos cujos prazos de validade estejam vencidos"
+     },
+     {
+      "artigo": "cdc:18",
+      "trecho": "a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos"
+     }
+    ]
+   },
+   {
+    "tema": "Prazo para reclamar do vício",
+    "texto": "O cliente pode reclamar do medicamento impróprio em até trinta dias, contados a partir da entrega efetiva do produto na farmácia.",
+    "citacoes": [
+     {
+      "artigo": "cdc:26",
+      "trecho": "trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis"
+     },
+     {
+      "artigo": "cdc:26",
+      "trecho": "Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços"
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [
+   "A farmácia pode se recusar a registrar a reclamação do consumidor no estabelecimento físico?"
+  ],
+  "problemas": []
+ },
+ "casos:13": {
+  "versao_da_busca": "c33073acf37337ea",
+  "versao": "70ff4a6d22671c52",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Meu filho tem 12 anos e pegou meu celular enquanto eu estava dormindo. Ele entrou em um jogo e comprou vários pacotes de moedas virtuais.\nQuando acordei, encontrei diversas cobranças no meu cartão, totalizando R$ 1.250,00, realizadas durante a madrugada do dia 15 de dezembro.\nEntrei em contato com a plataforma e expliquei o ocorrido. Eles responderam que todas as compras foram confirmadas pela conta e que não fariam o estorno.\nEu não autorizei essas compras e nem sabia que meu cartão estava cadastrado no jogo.",
+  "questoes": [
+   "O consumidor tem direito ao reembolso de compras não autorizadas feitas por menor de idade no celular?",
+   "A recusa da plataforma em estornar cobranças indevidas geradas por incapaz configura abusividade?",
+   "O cliente recebe de volta o que foi cobrado a mais?",
+   "A empresa pode cobrar pelo que o cliente não pediu?"
+  ],
+  "buscas": [
+   "restituição da quantia paga fato do produto compras não autorizadas",
+   "cobrança indevida repetição em dobro falha na prestação do serviço",
+   "cobrança de quantia indevida e repetição do indébito",
+   "prática abusiva de fornecer serviço sem solicitação prévia"
+  ],
+  "buscados": [
+   "comercio-eletronico:5",
+   "cdc:19",
+   "cdc:42",
+   "cdc:39",
+   "cdc:54-G",
+   "cdc:20",
+   "cdc:14",
+   "cdc:40",
+   "cdc:71",
+   "sac:21",
+   "cdc:51",
+   "cdc:33"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Serviço não solicitado",
+    "texto": "O cliente não tem obrigação de pagamento por pacotes de moedas virtuais adquiridos sem solicitação prévia, equiparando-se a amostra grátis. O resultado depende de comprovar que a compra não foi autorizada pelo titular da conta.",
+    "citacoes": [
+     {
+      "artigo": "cdc:39",
+      "trecho": "Os serviços prestados e os produtos remetidos ou entregues ao consumidor, na hipótese prevista no inciso III, equiparam-se às amostras grátis, inexistindo obrigação de pagamento."
+     }
+    ]
+   },
+   {
+    "tema": "Cobrança indevida e restituição",
+    "texto": "O consumidor cobrado indevidamente em R$ 1.250,00 tem direito à repetição do indébito por valor igual ao dobro do que pagou em excesso, com correção monetária e juros legais. O dobro não será aplicado se a empresa provar a hipótese de engano justificável.",
+    "citacoes": [
+     {
+      "artigo": "cdc:42",
+      "trecho": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável."
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [
+   "A responsabilidade civil específica por compras realizadas por menor de idade sem capacidade civil."
+  ],
+  "problemas": []
+ },
+ "casos:14": {
+  "versao_da_busca": "94a57a1ef32b6fca",
+  "versao": "b4bed805769f8ca5",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Comprei um apartamento na planta em fevereiro de 2024, pelo valor de R$ 280.000,00. O contrato previa entrega em junho de 2026, com uma cláusula de tolerância de 180 dias.\nJá estamos em dezembro de 2026 e o apartamento ainda não foi entregue.\nA construtora manda mensagens dizendo que a obra está na fase final e que a entrega será realizada em breve.\nEnquanto isso, estou pagando aluguel de R$ 1.400,00 por mês e as parcelas do financiamento.\nQuando pedi uma previsão concreta, disseram que não poderiam garantir uma data e que atrasos fazem parte de qualquer construção.",
+  "questoes": [
+   "O atraso na entrega do apartamento comprado na planta além do prazo de tolerância gera direito a indenização?",
+   "O consumidor que paga aluguel devido ao atraso da construtora pode exigir o reembolso desses valores?",
+   "O que foi anunciado ou prometido obriga a empresa?",
+   "A multa, a cláusula ou a regra que a empresa usa é abusiva?",
+   "A empresa responde pelo prejuízo que causou?"
+  ],
+  "buscas": [
+   "atraso na entrega do imóvel construtora indenização por danos materiais",
+   "ressarcimento de despesas com aluguel por atraso de obra",
+   "oferta e publicidade obrigam o fornecedor, recusa de cumprimento da oferta",
+   "cláusulas nulas que colocam o consumidor em desvantagem exagerada",
+   "responsabilidade do fornecedor pela reparação dos danos causados"
+  ],
+  "buscados": [
+   "cdc:53",
+   "cdc:35",
+   "cdc:51",
+   "cdc:14",
+   "cdc:84",
+   "cdc:30",
+   "cdc:12",
+   "cdc:52",
+   "cdc:95",
+   "cdc:20",
+   "cdc:33",
+   "cdc:39"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Responsabilidade da construtora por defeitos e atrasos",
+    "texto": "A construtora deve responder pelos danos causados pelo atraso na entrega do imóvel independentemente de culpa, salvo se provar que o defeito inexiste ou culpa exclusiva de terceiro ou consumidor.",
+    "citacoes": [
+     {
+      "artigo": "cdc:12",
+      "trecho": "O fabricante, o produtor, o construtor, nacional ou estrangeiro, e o importador respondem, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos decorrentes de projeto, fabricação, construção, montagem, fórmulas, manipulação, apresentação ou acondicionamento de seus produtos"
+     }
+    ]
+   },
+   {
+    "tema": "Vinculação da oferta e cumprimento contratual",
+    "texto": "A promessa de entrega anunciada obriga a construtora e integra o contrato, permitindo ao consumidor exigir o cumprimento forçado ou rescindir o contrato com restituição e perdas e danos em caso de recusa.",
+    "citacoes": [
+     {
+      "artigo": "cdc:30",
+      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
+     }
+    ]
+   },
+   {
+    "tema": "Prática abusiva de omitir prazo de cumprimento",
+    "texto": "A construtora comete prática abusiva ao se recusar a dar uma previsão concreta e alegar que atrasos são normais, pois a lei proíbe deixar a fixação do termo inicial ao exclusivo critério do fornecedor.",
+    "citacoes": [
+     {
+      "artigo": "cdc:39",
+      "trecho": "deixar de estipular prazo para o cumprimento de sua obrigação ou deixar a fixação de seu termo inicial a seu exclusivo critério."
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [
+   "Existe previsão de nova data de entrega formalizada pela construtora?"
+  ],
+  "sem_resposta": [],
+  "problemas": []
+ },
+ "casos:15": {
+  "versao_da_busca": "06da01c52985fc12",
+  "versao": "72ee85ecd7434c44",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Fui ao cinema no dia 20 de dezembro com minha esposa e comprei dois ingressos por R$ 80,00.\nLevamos dois refrigerantes e alguns chocolates comprados em outro estabelecimento. Na entrada, o funcionário disse que não poderíamos entrar com alimentos de fora porque o cinema só permitia produtos vendidos na bomboniere.\nEle disse que, se quiséssemos consumir alguma coisa, teríamos que comprar lá dentro.\nAchei estranho, porque não era nada que pudesse causar risco ou sujeira. Acabei deixando os produtos no carro.",
+  "questoes": [
+   "O cinema pode proibir a entrada de alimentos comprados em outro estabelecimento?",
+   "O que foi anunciado ou prometido obriga a empresa?",
+   "A multa, a cláusula ou a regra que a empresa usa é abusiva?"
+  ],
+  "buscas": [
+   "venda casada, abusividade, produtos de outra origem, direito do consumidor",
+   "oferta e publicidade obrigam o fornecedor, recusa de cumprimento da oferta",
+   "cláusulas nulas que colocam o consumidor em desvantagem exagerada"
+  ],
+  "buscados": [
+   "cdc:39",
+   "cdc:35",
+   "cdc:51",
+   "cdc:30",
+   "cdc:53",
+   "cdc:33",
+   "comercio-eletronico:7",
+   "cdc:41",
+   "cdc:34",
+   "cdc:6",
+   "cdc:42",
+   "cdc:54-F"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Proibição abusiva de alimentos externos",
+    "texto": "O cinema não pode exigir a compra exclusiva em sua bomboniere condicionando o consumo ao serviço prestado, porque é vedado condicionar o fornecimento de produto ao de outro. Depende de a restrição configurar venda casada ou exigência de vantagem excessiva.",
+    "citacoes": [
+     {
+      "artigo": "cdc:39",
+      "trecho": "condicionar o fornecimento de produto ou de serviço ao fornecimento de outro produto ou serviço"
+     }
+    ]
+   },
+   {
+    "tema": "Regra contratual em desvantagem exagerada",
+    "texto": "A regra interna do estabelecimento que proíbe produtos de fora é nula se colocar o consumidor em desvantagem exagerada. Depende de a obrigação ser considerada iníqua ou incompatível com a boa-fé.",
+    "citacoes": [
+     {
+      "artigo": "cdc:51",
+      "trecho": "estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada, ou sejam incompatíveis com a boa-fé ou a eqüidade"
+     }
+    ]
+   },
+   {
+    "tema": "Obrigatoriedade da oferta veiculada",
+    "texto": "A empresa deve cumprir o que foi anunciado ou apresentado, porque toda informação suficientemente precisa integra o contrato celebrado. Depende da existência de publicidade ou informação anterior sobre as regras de consumo no local.",
+    "citacoes": [
+     {
+      "artigo": "cdc:30",
+      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [
+   "Houve alguma informação ou anúncio prévio do cinema sobre a proibição de entrada de alimentos?"
+  ],
+  "sem_resposta": [],
+  "problemas": []
+ },
+ "casos:16": {
+  "versao_da_busca": "6337f5b805bbfbf1",
+  "versao": "e3a23580c1b7c7aa",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Fui tentar financiar uma motocicleta no dia 10 de novembro de 2026 e descobri que meu nome estava negativado por uma dívida de R$ 389,90.\nA cobrança era de uma empresa de telefonia, referente a um contrato de internet residencial que teria sido feito em meu nome em outra cidade.\nNunca morei naquele endereço e nunca contratei esse serviço.\nLiguei para a empresa, mas disseram que a dívida era legítima e que só retirariam a negativação depois do pagamento.\nPreciso limpar meu nome porque estou tentando financiar a moto para trabalhar.",
+  "questoes": [
+   "O consumidor teve o nome negativado por uma dívida de contrato de internet residencial que nunca solicitou.",
+   "A empresa de telefonia se recusou a cancelar a cobrança indevida e retirar a restrição creditícia.",
+   "A negativação indevida impediu o consumidor de realizar o financiamento de uma motocicleta para trabalhar.",
+   "O cliente recebe de volta o que foi cobrado a mais?",
+   "A empresa pode cobrar pelo que o cliente não pediu?",
+   "Como corrigir o nome no cadastro de inadimplentes?",
+   "A empresa responde pelo prejuízo que causou?"
+  ],
+  "buscas": [
+   "inexistência de débito negativação indevida cadastro de inadimplentes",
+   "repetição de indébito reparação de danos morais",
+   "perdas e danos responsabilidade civil do fornecedor",
+   "cobrança de quantia indevida e repetição do indébito",
+   "prática abusiva de fornecer serviço sem solicitação prévia",
+   "correção de dados inexatos em cadastros de consumidores",
+   "responsabilidade do fornecedor pela reparação dos danos causados"
+  ],
+  "buscados": [
+   "cdc:54-G",
+   "cdc:42",
+   "cdc:14",
+   "cdc:39",
+   "cdc:43",
+   "sac:21",
+   "cdc:73",
+   "cdc:6",
+   "cdc:20",
+   "cdc:40",
+   "cdc:12",
+   "cdc:54-D"
+  ],
+  "afirmacoes": [
+   {
+    "tema": "Cobrança de serviço não solicitado",
+    "texto": "A empresa de telefonia deve suspender a cobrança e o débito indevido em até quarenta e oito horas, pois o serviço de internet nunca foi solicitado pelo consumidor e não gera obrigação de pagamento. A medida depende de o cliente ter formalizado a demanda junto ao fornecedor.",
+    "citacoes": [
+     {
+      "artigo": "cdc:39",
+      "trecho": "enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, ou fornecer qualquer serviço"
+     },
+     {
+      "artigo": "cdc:39",
+      "trecho": "inexistindo obrigação de pagamento"
+     },
+     {
+      "artigo": "sac:21",
+      "trecho": "Diante de demanda relativa a serviço não solicitado ou cobrança indevida, o fornecedor deverá adotar providências imediatas para a suspensão do serviço ou da cobrança, de modo a assegurar a sua conclusão no prazo máximo de quarenta e oito horas."
+     }
+    ]
+   },
+   {
+    "tema": "Correção de cadastro de inadimplentes",
+    "texto": "O consumidor pode exigir a imediata retificação dos dados incorretos no cadastro de inadimplentes, e o responsável pelo registro deve comunicar a alteração aos destinatários da informação no prazo de cinco dias úteis. A regra exige que o consumidor aponte a inexatidão da cobrança.",
     "citacoes": [
      {
       "artigo": "cdc:43",
       "trecho": "O consumidor, sempre que encontrar inexatidão nos seus dados e cadastros, poderá exigir sua imediata correção, devendo o arquivista, no prazo de cinco dias úteis, comunicar a alteração aos eventuais destinatários das informações incorretas."
      }
     ]
-   }
-  ],
-  "perguntas_ao_cliente": [
-   "Você já efetuou o pagamento do valor cobrado de R$ 389,90?",
-   "Em que data exata você entrou em contato com a empresa de telefonia para contestar a cobrança?"
-  ],
-  "sem_resposta": [
-   "A legislação enviada não detalha o direito à indenização por danos morais decorrente da inscrição indevida."
-  ],
-  "problemas": []
- },
- "casos:17": {
-  "versao_da_busca": "4f17e5adccfefa6d",
-  "versao": "829341f6ab953abf",
-  "modelo": "gemini-3.5-flash-lite",
-  "pergunta": "Contratei um fotógrafo para registrar minha formatura, no dia 15 de novembro de 2026. O pacote custava R$ 1.800,00 e paguei metade antecipadamente.\nNo contrato estava previsto que as fotos editadas seriam entregues em até 30 dias.\nJá passaram mais de 40 dias e não recebi nenhuma foto. Mandei mensagens diversas vezes e ele sempre responde que está finalizando a edição.\nNa última conversa, ele disse que teve problemas pessoais e que não devolveria o dinheiro porque já realizou o trabalho de fotografar o evento.\nTenho contrato, comprovante de pagamento e mensagens.",
-  "questoes": [
-   "O fotógrafo atrasou a entrega das fotos da formatura além do prazo de 30 dias previsto em contrato e se recusa a devolver o dinheiro.",
-   "O fornecedor alega problemas pessoais para justificar o descumprimento do prazo contratual de entrega das fotografias.",
-   "O fotógrafo se recusa a reembolsar o valor pago alegando que a etapa de cobertura fotográfica do evento já foi realizada."
-  ],
-  "buscas": [
-   "atraso na entrega do serviço rescisão contratual restituição da quantia paga",
-   "excludente de responsabilidade caso fortuito força maior cumprimento da oferta",
-   "rescisão do contrato inadimplemento parcial perdas e danos retenção de valores"
-  ],
-  "buscados": [
-   "cdc:35",
-   "cdc:14",
-   "cdc:53",
-   "comercio-eletronico:5",
-   "cdc:49",
-   "cdc:20",
-   "cdc:12",
-   "cdc:54-F",
-   "comercio-eletronico:2",
-   "sac:20"
-  ],
-  "afirmacoes": [
+   },
    {
-    "tema": "Atraso na entrega e direito a reembolso",
-    "texto": "O cliente pode exigir a restituição imediata da quantia paga, monetariamente atualizada, pois a falha na entrega das fotos no prazo torna o serviço inadequado. A alegação de problemas pessoais não afasta a responsabilidade do prestador, que responde independentemente de culpa.",
+    "tema": "Reparação de danos por falha",
+    "texto": "A empresa de telefonia responde de forma independente de culpa pelos prejuízos causados ao consumidor em decorrência da negativação indevida e do defeito na prestação dos serviços. Salvo se a empresa provar a culpa exclusiva do consumidor ou de terceiro, ou a inexistência do defeito.",
     "citacoes": [
-     {
-      "artigo": "cdc:20",
-      "trecho": "a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos"
-     },
      {
       "artigo": "cdc:14",
       "trecho": "O fornecedor de serviços responde, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos relativos à prestação dos serviços"
      }
     ]
-   },
+   }
+  ],
+  "perguntas_ao_cliente": [
+   "Você chegou a efetuar o pagamento da cobrança de R$ 389,90 exigida pela empresa?"
+  ],
+  "sem_resposta": [],
+  "problemas": []
+ },
+ "casos:17": {
+  "versao_da_busca": "c4bb5ac6cf5d0562",
+  "versao": "03412909ead6a59c",
+  "modelo": "gemini-3.5-flash-lite",
+  "pergunta": "Contratei um fotógrafo para registrar minha formatura, no dia 15 de novembro de 2026. O pacote custava R$ 1.800,00 e paguei metade antecipadamente.\nNo contrato estava previsto que as fotos editadas seriam entregues em até 30 dias.\nJá passaram mais de 40 dias e não recebi nenhuma foto. Mandei mensagens diversas vezes e ele sempre responde que está finalizando a edição.\nNa última conversa, ele disse que teve problemas pessoais e que não devolveria o dinheiro porque já realizou o trabalho de fotografar o evento.\nTenho contrato, comprovante de pagamento e mensagens.",
+  "questoes": [
+   "O fotógrafo ultrapassou o prazo de trinta dias previsto em contrato para entregar as fotos da formatura.",
+   "O prestador se recusa a devolver o valor pago antecipadamente sob alegação de já ter realizado a cobertura do evento.",
+   "O que foi anunciado ou prometido obriga a empresa?",
+   "A multa, a cláusula ou a regra que a empresa usa é abusiva?",
+   "O cliente recebe de volta o que foi cobrado a mais?"
+  ],
+  "buscas": [
+   "cumprimento da oferta atraso na entrega rescisão contratual",
+   "restituição da quantia paga perdas e danos retenção de valores",
+   "oferta e publicidade obrigam o fornecedor, recusa de cumprimento da oferta",
+   "cláusulas nulas que colocam o consumidor em desvantagem exagerada",
+   "cobrança de quantia indevida e repetição do indébito"
+  ],
+  "buscados": [
+   "cdc:35",
+   "cdc:19",
+   "cdc:51",
+   "cdc:42",
+   "comercio-eletronico:5",
+   "comercio-eletronico:6",
+   "cdc:53",
+   "cdc:30",
+   "cdc:54-G",
+   "cdc:49",
+   "cdc:20",
+   "cdc:33"
+  ],
+  "afirmacoes": [
    {
-    "tema": "Serviço incompleto e recusa de reembolso",
-    "texto": "O consumidor tem direito ao reembolso integral mesmo que a etapa de cobertura tenha ocorrido, pois o serviço falhou ao não entregar o resultado final esperado. O fornecedor só não é responsabilizado em casos específicos previstos em lei, como culpa exclusiva de terceiro ou do consumidor.",
+    "tema": "Prazo de entrega e reembolso do serviço",
+    "texto": "O cliente pode exigir a restituição imediata dos R$ 900,00 pagos, monetariamente atualizados, porque o fotógrafo ultrapassou o prazo de 30 dias e o serviço apresentou vício por descumprimento da oferta. A escolha cabe exclusivamente ao consumidor entre pedir o dinheiro de volta, a reexecução ou o abatimento do preço.",
     "citacoes": [
      {
       "artigo": "cdc:20",
-      "trecho": "São impróprios os serviços que se mostrem inadequados para os fins que razoavelmente deles se esperam"
-     },
+      "trecho": "II - a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos;"
+     }
+    ]
+   },
+   {
+    "tema": "Vinculação da oferta e do contrato",
+    "texto": "O fotógrafo é obrigado a cumprir o prazo de 30 dias prometido, pois toda informação suficientemente precisa veiculada integra o contrato celebrado. O atraso superior a 40 dias caracteriza descumprimento da oferta, independentemente das alegações de problemas pessoais do prestador.",
+    "citacoes": [
      {
-      "artigo": "cdc:14",
-      "trecho": "O fornecedor de serviços só não será responsabilizado quando provar:"
+      "artigo": "cdc:30",
+      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
+     }
+    ]
+   },
+   {
+    "tema": "Abusividade na retenção de valores",
+    "texto": "A recusa do fotógrafo em devolver o dinheiro sob a alegação de ter coberto o evento é nula de pleno direito, pois a lei proíbe cláusulas que subtraiam do consumidor a opção de reembolso. O consumidor tem direito de reaver o valor antecipado diante do vício e do atraso na prestação.",
+    "citacoes": [
+     {
+      "artigo": "cdc:51",
+      "trecho": "II - subtraiam ao consumidor a opção de reembolso da quantia já paga, nos casos previstos neste código;"
      }
     ]
    }
   ],
   "perguntas_ao_cliente": [],
-  "sem_resposta": [],
+  "sem_resposta": [
+   "A restituição em dobro de valores pagos que não decorrem de cobrança indevida de dívida."
+  ],
   "problemas": []
  },
  "casos:18": {
-  "versao_da_busca": "23c92be508982b2f",
-  "versao": "d5d950b878b5d086",
+  "versao_da_busca": "4d4a5e91afc1fdff",
+  "versao": "2bb9cd2c8b890dfe",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Fui comprar uma geladeira numa loja no dia 22 de dezembro de 2026. O preço anunciado era de R$ 2.300,00.\nEu queria pagar à vista em dinheiro, mas o vendedor disse que a loja não aceitava dinheiro físico, somente cartão ou Pix.\nPerguntei se poderia fazer um pagamento em espécie diretamente no caixa e ele respondeu que era uma política interna da empresa.\nFiquei indignado porque estava com o dinheiro na mão e não consegui comprar o produto.",
   "questoes": [
-   "A recusa da loja em aceitar pagamento em dinheiro vivo fere os direitos do consumidor?"
+   "A recusa de estabelecimento comercial em aceitar pagamento em espécie (dinheiro físico) fere o direito do consumidor?",
+   "A multa, a cláusula ou a regra que a empresa usa é abusiva?"
   ],
   "buscas": [
-   "recusa de moeda corrente obrigação de aceitar dinheiro vivo política interna abusiva"
+   "recusa de pagamento em espécie moeda corrente prática abusiva",
+   "cláusulas nulas que colocam o consumidor em desvantagem exagerada"
   ],
   "buscados": [
    "cdc:39",
+   "cdc:51",
    "cdc:35",
-   "cdc:41",
-   "comercio-eletronico:5",
-   "cdc:53",
    "cdc:42",
+   "cdc:53",
+   "comercio-eletronico:5",
+   "cdc:6",
    "comercio-eletronico:2",
+   "cdc:41",
    "cdc:52",
-   "comercio-eletronico:7",
-   "cdc:51"
+   "cdc:54",
+   "comercio-eletronico:7"
   ],
   "afirmacoes": [
    {
-    "tema": "Recusa de venda por pronto pagamento",
-    "texto": "O cliente pode exigir a venda da geladeira, porque é proibido recusar a venda de bens a quem se disponha a adquiri-los mediante pronto pagamento. A conduta da loja só é permitida nos casos de intermediação regulados em leis especiais.",
+    "tema": "Recusa de pagamento em dinheiro físico",
+    "texto": "A loja pode ter que aceitar o pagamento, porque é proibido recusar a venda de bens a quem se disponha a adquiri-los mediante pronto pagamento. Depende de o dinheiro em espécie ser enquadrado como pronto pagamento e de a loja não se enquadrar em exceções de leis especiais.",
     "citacoes": [
      {
       "artigo": "cdc:39",
-      "trecho": "recusar a venda de bens ou a prestação de serviços, diretamente a quem se disponha a adquiri-los mediante pronto pagamento, ressalvados os casos de intermediação regulados em leis especiais"
+      "trecho": "recusar a venda de bens ou a prestação de serviços, diretamente a quem se disponha a adquiri-los mediante pronto pagamento, ressalvados os casos de intermediação regulados em leis especiais;"
      }
     ]
    }
@@ -4444,104 +4591,140 @@
   "problemas": []
  },
  "casos:19": {
-  "versao_da_busca": "52abff278f1a570d",
-  "versao": "58204091e5a34916",
+  "versao_da_busca": "98a51423f0383293",
+  "versao": "f102ad4c42a8a257",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Comprei um pacote de viagem para duas pessoas no dia 15 de junho de 2026, no valor de R$ 6.800,00.\nO anúncio prometia hotel quatro estrelas, café da manhã incluso, traslado do aeroporto e passeios turísticos.\nQuando chegamos ao destino, descobrimos que o hotel era de categoria inferior, o café da manhã era cobrado separadamente e não havia traslado.\nA agência disse que os serviços poderiam sofrer alterações por questões operacionais e que isso estava previsto nas condições gerais do contrato.\nTivemos que gastar mais R$ 1.200,00 durante a viagem para conseguir organizar os deslocamentos e alimentação.",
   "questoes": [
-   "O pacote de viagem entregue foi diferente do anunciado quanto ao hotel, café da manhã e traslado?",
-   "A agência pode justificar a alteração dos serviços contratados alegando questões operacionais e previsão contratual?",
-   "O consumidor tem direito ao reembolso dos gastos extras de R$ 1.200,00 com deslocamento e alimentação?"
+   "O pacote de viagem entregue foi diferente do prometido no anúncio quanto ao hotel, café da manhã e traslado.",
+   "A agência de viagens alegou alteração contratual por questões operacionais previstas nas condições gerais.",
+   "O consumidor teve gastos extras para cobrir a falta de traslado e alimentação prometidos.",
+   "O que foi anunciado ou prometido obriga a empresa?",
+   "A multa, a cláusula ou a regra que a empresa usa é abusiva?",
+   "A empresa responde pelo prejuízo que causou?"
   ],
   "buscas": [
-   "publicidade enganosa divergência do serviço prestado vício do serviço",
-   "cláusula abusiva alteração unilateral do contrato fornecimento de serviço inferior",
-   "restituição da quantia paga perdas e danos ressarcimento de prejuízos"
+   "execução inadequada do serviço descumprimento de oferta restituição da quantia paga",
+   "cláusula abusiva alteração contratual unilateral fornecimento de serviços",
+   "reparação de danos materiais prejuízo comprovado perdas e danos",
+   "oferta e publicidade obrigam o fornecedor, recusa de cumprimento da oferta",
+   "cláusulas nulas que colocam o consumidor em desvantagem exagerada",
+   "responsabilidade do fornecedor pela reparação dos danos causados"
   ],
   "buscados": [
    "cdc:20",
    "cdc:51",
+   "cdc:27",
    "cdc:35",
-   "cdc:37",
+   "cdc:14",
    "cdc:39",
-   "cdc:19",
-   "cdc:18",
+   "cdc:30",
    "cdc:53",
-   "comercio-eletronico:5",
+   "cdc:12",
+   "cdc:18",
+   "cdc:19",
    "cdc:52"
   ],
   "afirmacoes": [
    {
-    "tema": "Vício e disparidade na oferta de serviços",
-    "texto": "O consumidor pode exigir a restituição imediata do valor pago ou o abatimento proporcional do preço, porque a prestação do serviço divergiu das indicações da oferta.",
+    "tema": "Vinculação da oferta e publicidade",
+    "texto": "A agência de viagens é obrigada a cumprir o que prometeu no anúncio sobre o hotel, o café da manhã e o traslado, pois toda informação ou publicidade suficientemente precisa integra o contrato celebrado.",
+    "citacoes": [
+     {
+      "artigo": "cdc:30",
+      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
+     }
+    ]
+   },
+   {
+    "tema": "Opções do consumidor na recusa da oferta",
+    "texto": "O cliente pode exigir o cumprimento forçado da obrigação nos termos da oferta ou rescindir o contrato com restituição da quantia e perdas e danos, porque o fornecedor recusou o cumprimento da oferta.",
+    "citacoes": [
+     {
+      "artigo": "cdc:35",
+      "trecho": "Se o fornecedor de produtos ou serviços recusar cumprimento à oferta, apresentação ou publicidade, o consumidor poderá, alternativamente e à sua livre escolha:"
+     }
+    ]
+   },
+   {
+    "tema": "Nulidade de cláusula contratual abusiva",
+    "texto": "A regra da empresa que prevê alterações contratuais por questões operacionais é nula, porque são nulas as cláusulas que impossibilitam, exonerem ou atenuem a responsabilidade do fornecedor por vícios.",
+    "citacoes": [
+     {
+      "artigo": "cdc:51",
+      "trecho": "I - impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor por vícios de qualquer natureza dos produtos e serviços ou impliquem renúncia ou disposição de direitos."
+     }
+    ]
+   },
+   {
+    "tema": "Responsabilidade por vícios de qualidade",
+    "texto": "O fornecedor responde pelos serviços em disparidade com a oferta, podendo o consumidor exigir a restituição imediata da quantia paga e perdas e danos, ou o abatimento proporcional do preço.",
     "citacoes": [
      {
       "artigo": "cdc:20",
       "trecho": "O fornecedor de serviços responde pelos vícios de qualidade que os tornem impróprios ao consumo ou lhes diminuam o valor, assim como por aqueles decorrentes da disparidade com as indicações constantes da oferta ou mensagem publicitária, podendo o consumidor exigir, alternativamente e à sua escolha:"
      }
     ]
-   },
-   {
-    "tema": "Nulidade de cláusula excludente de responsabilidade",
-    "texto": "A agência não pode justificar a alteração com base em previsão contratual, pois são nulas as cláusulas que atenuam ou exoneram a responsabilidade do fornecedor por vícios.",
-    "citacoes": [
-     {
-      "artigo": "cdc:51",
-      "trecho": "São nulas de pleno direito, entre outras, as cláusulas contratuais relativas ao fornecimento de produtos e serviços que: I - impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor por vícios de qualquer natureza dos produtos e serviços ou impliquem renúncia ou disposição de direitos."
-     }
-    ]
-   },
-   {
-    "tema": "Direito a perdas e danos por gastos extras",
-    "texto": "O consumidor pode exigir perdas e danos para cobrir os gastos extras realizados durante a viagem devido à falha na prestação do serviço.",
-    "citacoes": [
-     {
-      "artigo": "cdc:20",
-      "trecho": "sem prejuízo de eventuais perdas e danos;"
-     }
-    ]
    }
   ],
-  "perguntas_ao_cliente": [],
+  "perguntas_ao_cliente": [
+   "Você possui o anúncio da viagem e os comprovantes dos gastos extras de R$ 1.200,00?"
+  ],
   "sem_resposta": [],
   "problemas": []
  },
  "casos:20": {
-  "versao_da_busca": "17fdb25570969dc1",
-  "versao": "b5dddd20c61d88aa",
+  "versao_da_busca": "dbf88f30357d20b2",
+  "versao": "fec1947e487e21c2",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Comprei uma panela de pressão elétrica por R$ 450,00 no dia 2 de outubro de 2026.\nNo dia 18 de dezembro, enquanto estava preparando o almoço, a tampa apresentou uma falha e houve liberação de vapor e líquido quente. Acabei sofrendo queimaduras no braço e precisei procurar atendimento médico.\nO produto estava sendo utilizado conforme as instruções do fabricante.\nProcurei a loja e o fabricante. A loja disse que não tinha responsabilidade porque apenas vendeu o produto. O fabricante pediu que eu enviasse a panela para análise e informou que só poderia avaliar uma possível indenização depois do laudo.\nTenho fotos das queimaduras, nota fiscal, embalagem e o produto guardado.",
   "questoes": [
-   "O consumidor sofreu queimaduras devido a uma falha na panela de pressão elétrica e busca reparação por danos físicos e materiais.",
-   "O fabricante exigiu envio do produto para análise prévia antes de avaliar eventual indenização por acidente de consumo.",
-   "A loja alegou ilegitimidade passiva por ser apenas a comerciante do produto defeituoso."
+   "A panela de pressão elétrica apresentou defeito e causou queimaduras no braço do consumidor durante o uso correto.",
+   "A loja se recusa a assumir a responsabilidade pelo acidente alegando que apenas realizou a venda.",
+   "O fabricante condiciona a análise da reparação do dano ao envio prévio do produto para laudo técnico.",
+   "Até quando o cliente pode reclamar do defeito?",
+   "A empresa responde pelo prejuízo que causou?"
   ],
   "buscas": [
-   "responsabilidade pelo fato do produto dano material e moral",
-   "defeito do produto acidente de consumo responsabilidade do fabricante",
-   "responsabilidade solidária do comerciante fato do produto"
+   "responsabilidade pelo fato do produto dano material moral",
+   "responsabilidade solidária da cadeia de fornecimento",
+   "vício do produto reparação de danos ao consumidor",
+   "prazo decadencial para reclamar de vício do produto ou do serviço",
+   "responsabilidade do fornecedor pela reparação dos danos causados"
   ],
   "buscados": [
    "cdc:12",
-   "cdc:13",
-   "cdc:27",
-   "cdc:14",
    "cdc:18",
+   "cdc:26",
+   "cdc:14",
+   "cdc:27",
+   "cdc:19",
+   "cdc:20",
+   "cdc:13",
+   "cdc:25",
    "cdc:101",
    "cdc:17",
-   "cdc:34",
-   "cdc:19",
-   "cdc:25"
+   "cdc:34"
   ],
   "afirmacoes": [
    {
-    "tema": "Responsabilidade do fabricante por acidente",
-    "texto": "O consumidor pode exigir a reparação dos danos físicos e materiais independentemente de culpa, pois o fabricante responde pelos defeitos do produto, sendo o prazo de cinco anos para a ação a partir do conhecimento do dano e da autoria.",
+    "tema": "Responsabilidade do fabricante por defeito",
+    "texto": "O fabricante deve reparar os danos causados pelas queimaduras, pois responde independentemente de culpa por defeitos que afetam a segurança do produto. A responsabilidade é afastada apenas se provar que não colocou o produto no mercado, que o defeito não existe ou se houver culpa exclusiva do consumidor ou de terceiro.",
     "citacoes": [
      {
       "artigo": "cdc:12",
       "trecho": "O fabricante, o produtor, o construtor, nacional ou estrangeiro, e o importador respondem, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos"
      },
+     {
+      "artigo": "cdc:12",
+      "trecho": "O fabricante, o construtor, o produtor ou importador só não será responsabilizado quando provar:"
+     }
+    ]
+   },
+   {
+    "tema": "Prazo para reparação de danos",
+    "texto": "O cliente pode exigir a reparação dos danos causados pelas queimaduras no prazo de cinco anos, contados a partir do conhecimento do dano e de sua autoria.",
+    "citacoes": [
      {
       "artigo": "cdc:27",
       "trecho": "Prescreve em cinco anos a pretensão à reparação pelos danos causados por fato do produto ou do serviço prevista na Seção II deste Capítulo, iniciando-se a contagem do prazo a partir do conhecimento do dano e de sua autoria."
@@ -4549,30 +4732,36 @@
     ]
    },
    {
-    "tema": "Responsabilidade da loja vendedora",
-    "texto": "A loja pode alegar ilegitimidade se o fabricante puder ser identificado, pois o comerciante só responde nesses casos específicos.",
+    "tema": "Prazo para reclamar do defeito",
+    "texto": "O cliente pode reclamar do vício do produto em até noventa dias, contados a partir da entrega efetiva da panela.",
     "citacoes": [
      {
-      "artigo": "cdc:13",
-      "trecho": "O comerciante é igualmente responsável, nos termos do artigo anterior, quando: I - o fabricante, o construtor, o produtor ou o importador não puderem ser identificados;"
+      "artigo": "cdc:26",
+      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis."
+     },
+     {
+      "artigo": "cdc:26",
+      "trecho": "Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços."
      }
     ]
    },
    {
-    "tema": "Exclusão de responsabilidade do fabricante",
-    "texto": "O fabricante só não será responsabilizado se provar que o defeito inexiste ou que houve culpa exclusiva do consumidor ou de terceiro.",
+    "tema": "Responsabilidade do comerciante",
+    "texto": "A loja pode ser responsabilizada pelos danos se o fabricante não puder ser identificado, se o produto foi fornecido sem identificação clara ou se houve falta de conservação adequada.",
     "citacoes": [
      {
-      "artigo": "cdc:12",
-      "trecho": "O fabricante, o construtor, o produtor ou importador só não será responsabilizado quando provar:"
+      "artigo": "cdc:13",
+      "trecho": "O comerciante é igualmente responsável, nos termos do artigo anterior, quando:"
      }
     ]
    }
   ],
   "perguntas_ao_cliente": [
-   "O fabricante do produto pode ser claramente identificado na embalagem ou na nota fiscal?"
+   "O fabricante está claramente identificado no produto ou na embalagem?"
   ],
-  "sem_resposta": [],
+  "sem_resposta": [
+   "A exigência do fabricante de envio prévio do produto para análise antes de avaliar a indenização."
+  ],
   "problemas": []
  }
 }
