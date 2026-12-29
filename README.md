@@ -67,4 +67,4 @@ As decisões, as medidas completas, os limites e como rodar estão em **[detalhe
 
 A ideia e o projeto são de [Guilherme Santos](https://github.com/Guisantosss), que está estudando engenharia de IA. O código foi escrito com a ajuda do Claude, uma IA de programação.
 
-Licença MIT. As fontes em `public/fontes` têm licença própria (SIL OFL 1.1).
+© 2026 Guilherme Santos. Todos os direitos reservados. O código está público para consulta, e copiar, vender ou usar em outro produto depende de [autorização do autor](LICENSE). As fontes em `public/fontes` têm licença própria (SIL OFL 1.1).

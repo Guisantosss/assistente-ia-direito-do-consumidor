@@ -4,6 +4,8 @@ O assistente não é treinado com os documentos. Ele **consulta** os documentos 
 
 Exemplo usado aqui: o regimento interno de um condomínio.
 
+> O projeto é de [Guilherme Santos](https://github.com/Guisantosss), com todos os direitos reservados. Para usar em uma empresa, [peça autorização](../LICENSE) antes.
+
 ## Antes de começar: o documento serve?
 
 Hoje o código separa o texto por **artigo**, como em uma lei.
