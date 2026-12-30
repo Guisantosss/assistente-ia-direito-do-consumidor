@@ -56,7 +56,22 @@
    "Em qual data o produto foi entregue?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reflete fielmente o disposto no artigo 49 do CDC sobre o direito de arrependimento.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 30 do CDC, referente à vinculação da oferta e publicidade ao contrato.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa o prazo exato de 7 dias para a devolução do produto adquirido fora do estabelecimento comercial.",
+   "responde": true
+  }
  },
  "perguntas:2": {
   "versao_da_busca": "76fcd97cd0d3a3e1",
@@ -109,7 +124,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está respaldada pelo artigo 5º, § 3º, do Decreto do Comércio Eletrônico.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação encontra respaldo no artigo 30 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece expressamente a obrigação da loja em comunicar imediatamente a administradora do cartão.",
+   "responde": true
+  }
  },
  "perguntas:3": {
   "versao_da_busca": "05fbd0f2a7d22f4b",
@@ -172,7 +202,22 @@
    "Em que data ocorreu a entrega efetiva da geladeira?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação fundamenta-se no artigo 18, § 1º, inciso II, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelas regras de decadência previstas no artigo 26, inciso II e § 1º, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma diretamente o direito de solicitar a restituição da quantia paga após decorrido o prazo de 30 dias.",
+   "responde": true
+  }
  },
  "perguntas:4": {
   "versao_da_busca": "d3af22d96d94392f",
@@ -223,7 +268,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está em total consonância com as regras contidas no artigo 26 do CDC para produtos duráveis.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta indica com clareza o prazo de noventa dias e o momento de início de sua contagem.",
+   "responde": true
+  }
  },
  "perguntas:5": {
   "versao_da_busca": "37216bd2dfca33bf",
@@ -270,7 +326,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação traduz o disposto no artigo 26, § 3º, do CDC quanto ao vício oculto.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta indica expressamente que o prazo começa a contar a partir do momento em que o defeito fica evidenciado.",
+   "responde": true
+  }
  },
  "perguntas:6": {
   "versao_da_busca": "e0e13b6061b1c22c",
@@ -325,7 +392,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reflete a regra de responsabilidade objetiva prevista no artigo 12 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está em conformidade com o prazo prescricional de cinco anos estabelecido pelo artigo 27 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta responde afirmativamente ao esclarecer que o fabricante responde independentemente da existência de culpa.",
+   "responde": true
+  }
  },
  "perguntas:7": {
   "versao_da_busca": "46c6de1d51c27644",
@@ -378,7 +460,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está embasada no artigo 27 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação encontra fundamento no artigo 12 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa precisamente o prazo de cinco anos para buscar a indenização por acidente de consumo.",
+   "responde": true
+  }
  },
  "perguntas:8": {
   "versao_da_busca": "a892ddbca4a0139e",
@@ -431,7 +528,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação guarda consonância com os incisos II e IV do artigo 19 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está respaldada no artigo 30 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta detalha as opções legais que o consumidor pode exigir diante do vício de quantidade.",
+   "responde": true
+  }
  },
  "perguntas:9": {
   "versao_da_busca": "2222c6a82c8b0330",
@@ -498,7 +610,22 @@
    "Quando terminou a execução dos serviços de pintura?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação baseia-se no artigo 20, inciso I, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está em conformidade com o artigo 26 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta afirma claramente a possibilidade de exigir a reexecução do serviço sem custos adicionais.",
+   "responde": true
+  }
  },
  "perguntas:10": {
   "versao_da_busca": "08b31f82b9b6ef16",
@@ -579,7 +706,26 @@
   "sem_resposta": [],
   "problemas": [
    "trecho curto demais de cdc:39: 'fornecer qualquer serviço'"
-  ]
+  ],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação expressa em linguagem acessível o dever de utilizar peças novas previsto no artigo 21 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 26 do CDC no que tange à reclamação por vícios em serviços.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação fundamenta-se nas vedações descritas no artigo 39, incisos III e VI, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta responde ao questionamento ao esclarecer a necessidade de autorização prévia para o emprego de componentes não novos.",
+   "responde": true
+  }
  },
  "perguntas:11": {
   "versao_da_busca": "79cddb48644e727e",
@@ -620,7 +766,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reflete precisamente o contido no § 1º do art. 40 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa com precisão o prazo de validade do orçamento previsto no CDC.",
+   "responde": true
+  }
  },
  "perguntas:12": {
   "versao_da_busca": "cb2b084b2ae65490",
@@ -677,7 +834,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está inteiramente amparada pelo inciso VI do art. 39 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo inciso III e pelo parágrafo único do art. 39 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece categoricamente que a oficina não pode prestar o serviço sem prévio orçamento e autorização.",
+   "responde": true
+  }
  },
  "perguntas:13": {
   "versao_da_busca": "c3d72a3ec6fbebf0",
@@ -734,7 +906,22 @@
    "Você chegou a contratar ou pagar pelo seguro exigido pelo banco para a liberação do empréstimo?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é totalmente fundamentada no inciso I do art. 39 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está diretamente amparada no inciso III e parágrafo único do art. 39 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta deixa claro que a venda casada praticada pelo banco é vedada pela legislação de consumo.",
+   "responde": true
+  }
  },
  "perguntas:14": {
   "versao_da_busca": "4c373e1cf30c02dd",
@@ -781,7 +968,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação encontra amparo direto no inciso III e no parágrafo único do art. 39 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta responde diretamente ao consumidor que ele não deve pagar nada pelo produto enviado sem solicitação.",
+   "responde": true
+  }
  },
  "perguntas:15": {
   "versao_da_busca": "af066973202798c3",
@@ -836,7 +1034,22 @@
    "Você possui alguma comprovação do anúncio ou da oferta feita pela loja?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelos artigos 30 e 35, inciso I, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reflete o direito de escolha previsto no caput do art. 35 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta explica adequadamente as opções e direitos do consumidor diante da recusa da oferta pela loja.",
+   "responde": true
+  }
  },
  "perguntas:16": {
   "versao_da_busca": "6eb5f6382f47285a",
@@ -879,7 +1092,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está inteiramente fundamentada no artigo 30 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma expressamente que as promessas publicitárias integram o contrato.",
+   "responde": true
+  }
  },
  "perguntas:17": {
   "versao_da_busca": "76b45ef0e9d48920",
@@ -932,7 +1156,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo § 3º do art. 37 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação encontra-se fiel ao disposto no art. 30 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma diretamente que a ocultação de dado essencial caracteriza publicidade enganosa por omissão.",
+   "responde": true
+  }
  },
  "perguntas:18": {
   "versao_da_busca": "af45ac652ad5c6e5",
@@ -985,7 +1224,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reflete integralmente a regra do art. 38 do CDC sobre o ônus da prova na publicidade.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação baseia-se no texto do art. 30 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece que cabe à empresa patrocinadora da publicidade provar sua veracidade.",
+   "responde": true
+  }
  },
  "perguntas:19": {
   "versao_da_busca": "de038665bcdd9f55",
@@ -1030,7 +1284,18 @@
    "A empresa apresentou alguma justificativa para o erro na cobranção?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz corretamente as condições da repetição do indébito previstas no parágrafo único do art. 42 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta detalha o direito ao recebimento em dobro e a ressalva do engano justificável.",
+   "responde": true
+  }
  },
  "perguntas:20": {
   "versao_da_busca": "b402852a9ab4bcaa",
@@ -1089,7 +1354,22 @@
    "Você chegou a pagar o valor cobrado indevidamente?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é fundamentada pelo art. 42, caput, e pelo art. 71 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação encontra apoio no parágrafo único do art. 42 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta atende plenamente ao questionamento indicando a proibição das condutas de ameaça e interferência no trabalho.",
+   "responde": true
+  }
  },
  "perguntas:21": {
   "versao_da_busca": "f991905918fa37eb",
@@ -1142,7 +1422,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação encontra respaldo no § 1º do art. 43 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está fielmente fundamentada no § 3º do art. 43 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa expressamente o prazo máximo de cinco anos previsto na legislação.",
+   "responde": true
+  }
  },
  "perguntas:22": {
   "versao_da_busca": "579b76219fa9e47b",
@@ -1195,7 +1490,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está fundamentada no § 2º do art. 43 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está de acordo com o § 3º do art. 43 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta responde diretamente à pergunta ao confirmar a obrigação de comunicação prévia por escrito.",
+   "responde": true
+  }
  },
  "perguntas:23": {
   "versao_da_busca": "ffa5bb80df2c481c",
@@ -1260,7 +1570,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação decorre da combinação dos arts. 24 e 50 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reflete o contido no art. 26 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece diretamente que a garantia da loja não substitui a legal, sendo complementar a ela.",
+   "responde": true
+  }
  },
  "perguntas:24": {
   "versao_da_busca": "9854ff741e1142c8",
@@ -1321,7 +1646,22 @@
    "trecho que não está em cdc:26: 'O direito de reclamar pelos vicios aparentes ou de facil constatacao caduca em: I - trinta dias, tratando-se de fornecimento de servico e de produtos nao duraveis; II - noventa dias, tratando-se de fornecimento de servico e de produtos duraveis.'",
    "trecho que não está em cdc:26: 'Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do termino da execucao dos servicos.'",
    "trecho que não está em cdc:26: 'Tratando-se de vicio oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito.'"
-  ]
+  ],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está em conformidade com o art. 24 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo art. 51, I, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece que a cláusula de exoneração é vedada e nula de pleno direito.",
+   "responde": true
+  }
  },
  "perguntas:25": {
   "versao_da_busca": "788ee88634195723",
@@ -1380,7 +1720,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação baseia-se nos arts. 39, X, e 51, X, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é respaldada pelo parágrafo único do art. 42 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta atende à pergunta ao explicar que o aumento unilateral de preço é vedado por lei.",
+   "responde": true
+  }
  },
  "perguntas:26": {
   "versao_da_busca": "7cf0e1427da9fff3",
@@ -1423,7 +1778,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é totalmente sustentada pelo § 1º do art. 52 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta traz o percentual exato do limite máximo para a multa de mora.",
+   "responde": true
+  }
  },
  "perguntas:27": {
   "versao_da_busca": "591c916a24553196",
@@ -1476,7 +1842,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação fundamenta-se no caput do art. 53 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação encontra amparo no art. 51, IV, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma que o consumidor não perde a totalidade das prestações pagas.",
+   "responde": true
+  }
  },
  "perguntas:28": {
   "versao_da_busca": "b747033c48ae5cd7",
@@ -1517,7 +1898,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está em estrita consonância com o § 3º do art. 54 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta indica expressamente que a fonte não pode ter tamanho inferior ao corpo doze.",
+   "responde": true
+  }
  },
  "perguntas:29": {
   "versao_da_busca": "c8fa1f6302a6f3ce",
@@ -1570,7 +1962,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz a regra contida no art. 47 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está de acordo com o art. 51, IV, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta soluciona a dúvida apontando a prevalência da interpretação mais favorável ao consumidor.",
+   "responde": true
+  }
  },
  "perguntas:30": {
   "versao_da_busca": "97ddc770f310541d",
@@ -1615,7 +2022,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é respaldada pelos arts. 104-A e 104-C do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta detalha a possibilidade de reunir credores e elaborar plano de pagamento via repactuação de dívidas.",
+   "responde": true
+  }
  },
  "perguntas:31": {
   "versao_da_busca": "efa588796f58d207",
