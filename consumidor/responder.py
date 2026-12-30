@@ -3,7 +3,7 @@
 O modelo só recebe os artigos que a busca achou e precisa copiar, para cada afirmação, o
 trecho da lei que a sustenta. O código confere se o trecho está mesmo no artigo e calcula o
 dispositivo exato. Se alguma citação não bater, o modelo tenta mais uma vez; se errar de novo,
-o assistente recusa.
+só saem as afirmações que passaram na conferência. Se nenhuma passar, o assistente recusa.
 """
 
 from __future__ import annotations
@@ -59,11 +59,12 @@ alcançam aquilo, e em que condição.
 não o repita: aplique a lei aos fatos contados (datas, valores, o que cada lado disse) e comece \
 pela conclusão, dizendo quem pode ou deve fazer o quê, como "A loja tem que..." ou "O cliente \
 pode exigir..., porque já passaram 40 dias". \
-Depois, a condição, o prazo ou a exceção que pode mudar o resultado, inclusive a defesa que a \
-própria lei dá ao fornecedor. Copiar a regra sem dizer o que ela muda neste caso não serve. \
+Depois, se um trecho citado traz condição, prazo ou exceção que muda o resultado neste caso, \
+inclusive a defesa que a própria lei dá ao fornecedor, diga qual é. Se não traz, pare na \
+conclusão. Copiar a regra sem dizer o que ela muda neste caso não serve. \
 Errado: "São nulas as cláusulas que colocam o consumidor em desvantagem exagerada." Certo: "A \
 escola de natação pode ter que devolver a taxa de R$ 150,00 para trocar de turma, porque cobrança \
-que deixa o aluno em desvantagem exagerada é nula. Depende de a troca não ter custo para a escola."
+que deixa o aluno em desvantagem exagerada é nula."
 - Não comece com "sim" ou "não". A frase precisa fazer sentido para quem não leu a pergunta.
 - "citacoes": o que sustenta o texto. "artigo" é o código do artigo, como "cdc:49". "trecho" é \
 uma cópia exata de um pedaço contínuo do texto dele, com pelo menos 4 palavras. Não resuma, \
@@ -72,14 +73,17 @@ lista e um item dela, faça duas citações.
 - Traga o dado concreto que a lei dá: quantos dias, qual porcentagem, o que pode ser exigido. \
 Nunca diga só que existe um prazo ou limite. Em prazo, diga quanto dura e quando começa a contar, mesmo que cada parte esteja em um ponto \
 diferente do artigo.
-- Só afirme o que os trechos citados sustentam. Se a aplicação ao caso depende de um fato que \
-o relato não conta, diga de qual. Regra sobre cláusula de contrato só serve se o relato fala \
+- Só afirme o que os trechos citados sustentam. Cada direito, opção ou prazo do texto precisa da \
+citação do artigo que o dá. Se a aplicação ao caso depende de um fato que o relato não conta, \
+faça a pergunta em "perguntas_ao_cliente", sem criar uma condição no texto. Regra sobre cláusula de contrato só serve se o relato fala \
 de uma regra, multa ou condição da empresa.
 - Leia até o fim cada artigo que citar. Se ele traz "salvo", "exceto", "desde que" ou um \
 parágrafo que muda a regra neste caso, diga isso no texto. Quem pede devolução em dobro, por \
 exemplo, precisa saber que o engano justificável afasta o dobro. O prazo de um defeito que só \
 apareceu com o uso começa quando ele aparece, e não na entrega.
-- Não invente condição nem exceção que o artigo não traz.
+- Não invente condição nem exceção que o artigo não traz. Só escreva "depende de" quando a \
+condição está no trecho citado. Comprovar os gastos, não ter havido mau uso ou a regra ser mesmo \
+abusiva não são condições da lei: não as acrescente.
 - Não escreva número de artigo no texto: ele aparece ao lado. Não cite súmula nem decisão de \
 tribunal.
 - Não repita a mesma questão e não inclua artigo que não ajuda no caso.
@@ -91,7 +95,7 @@ ele já conta, nem com outras palavras. Lista vazia em dúvida geral, que não c
 "sem_resposta": até 3 questões jurídicas do relato que os artigos enviados não resolvem, em uma \
 frase curta cada, sem dar a resposta. Fato que falta no relato não entra aqui: vira pergunta ao \
 cliente. Questão que uma regra geral da lei alcança também não: responda com a regra geral em \
-"afirmacoes" e diga de que fato o resultado depende. Lista vazia se não houver.
+"afirmacoes". Lista vazia se não houver.
 
 A lei fala em termos gerais. Aplicar uma regra geral a uma situação do dia a dia que cabe nela é \
 o seu trabalho, mesmo que a pergunta use outras palavras.
@@ -180,6 +184,17 @@ def conferir(saida: dict, registros: dict[str, dict]) -> list[str]:
     return problemas
 
 
+def _so_as_conferidas(saida: dict, registros: dict[str, dict]) -> dict:
+    """Tira as afirmações com citação errada. O assunto delas sai como questão sem resposta."""
+    boas, fora = [], []
+    for a in saida["afirmacoes"]:
+        (fora if conferir({"afirmacoes": [a]}, registros) else boas).append(a)
+    return saida | {
+        "afirmacoes": boas,
+        "sem_resposta": saida["sem_resposta"] + [a["tema"] for a in fora],
+    }
+
+
 def _limpar(texto: str) -> str:
     """Tira o "Sim" ou "Não" do começo, que às vezes contradiz a frase que vem depois."""
     corpo = re.sub(r"^(sim|não)[,.:;] *", "", texto.strip(), flags=re.I)
@@ -245,7 +260,7 @@ class Assistente:
             mensagem += "\n\nQUESTÕES DO RELATO\n\n- " + "\n- ".join(achados.questoes)
 
         problemas: list[str] = []
-        for _ in range(2):
+        for ultima in (False, True):
             aviso = ""
             if problemas:
                 aviso = "\n\nSUA TENTATIVA ANTERIOR FOI RECUSADA\n\n- " + "\n- ".join(problemas)
@@ -254,7 +269,10 @@ class Assistente:
                 break
             saida = _sem_codigos(saida)
             novos = conferir(saida, enviados)
-            if not novos:
+            problemas = problemas + novos
+            if ultima:
+                saida = _so_as_conferidas(saida, enviados)
+            if saida["afirmacoes"] and (ultima or not novos):
                 return Resposta(
                     [a | {"texto": _limpar(a["texto"])} for a in saida["afirmacoes"]],
                     achados.artigos,
@@ -263,7 +281,6 @@ class Assistente:
                     [t for t in saida["sem_resposta"] if not FORA_DOS_DOCUMENTOS.search(t)],
                     problemas,
                 )
-            problemas = problemas + novos
         return Resposta([], achados.artigos, achados.buscas, problemas=problemas)
 
 

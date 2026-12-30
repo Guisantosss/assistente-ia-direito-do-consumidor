@@ -76,6 +76,15 @@ def test_duas_citacoes_inventadas_viram_recusa():
     assert len(resposta.problemas) == 2
 
 
+def test_na_segunda_vez_sai_so_a_afirmacao_com_citacao_certa():
+    errada = INVENTADA["afirmacoes"][0] | {"tema": "Prazo de 30 dias"}
+    mista = CERTA | {"afirmacoes": CERTA["afirmacoes"] + [errada]}
+    resposta, _ = responder(mista, mista)
+    assert [a["tema"] for a in resposta.afirmacoes] == ["Desistência"]
+    assert resposta.sem_resposta == ["Prazo de 30 dias"]
+    assert len(resposta.problemas) == 2
+
+
 def test_modelo_que_nao_encontrou_vira_recusa():
     resposta, _ = responder(CERTA | {"encontrou": False})
     assert resposta.recusou
