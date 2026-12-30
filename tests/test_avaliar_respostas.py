@@ -78,7 +78,13 @@ def test_respostas_gravadas_cobrem_as_perguntas_e_citam_a_lei():
 
 def test_avaliacao_para_antes_de_gastar_a_cota_do_site(tmp_path):
     uso = tmp_path / "uso.json"
-    contar = ContaPedidos(lambda *_: {"ok": True}, uso, maximo=2)
-    assert contar("m") == contar("m") == {"ok": True}
+
+    def gerar_na_segunda_tentativa(_modelo, ao_pedir):
+        ao_pedir()
+        ao_pedir()
+        return {"ok": True}
+
+    # As tentativas que falham também gastam cota, então cada uma conta.
+    assert ContaPedidos(gerar_na_segunda_tentativa, uso, maximo=3)("m") == {"ok": True}
     with pytest.raises(CotaDoDiaAcabou):
-        ContaPedidos(lambda *_: {}, uso, maximo=2)("m")
+        ContaPedidos(gerar_na_segunda_tentativa, uso, maximo=3)("m")

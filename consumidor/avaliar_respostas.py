@@ -174,6 +174,9 @@ class ContaPedidos:
         self._trava = threading.Lock()
 
     def __call__(self, *args, **opcoes) -> dict:
+        return self._gerar(*args, **opcoes, ao_pedir=self._contar)
+
+    def _contar(self) -> None:
         # A cota renova à meia-noite do horário do Pacífico.
         hoje = datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
         with self._trava:
@@ -184,7 +187,6 @@ class ContaPedidos:
                     f"a avaliação já fez {feitos} pedidos hoje, e o resto da cota é do site"
                 )
             self._caminho.write_text(json.dumps({hoje: feitos + 1}), "utf-8")
-        return self._gerar(*args, **opcoes)
 
 
 def gerar_respostas(perguntas: list[dict]) -> None:

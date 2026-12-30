@@ -7,6 +7,7 @@ import os
 import time
 import urllib.error
 import urllib.request
+from collections.abc import Callable
 
 import numpy as np
 
@@ -65,10 +66,12 @@ def gerar_json(
     esquema: dict,
     pensar: str | None = None,
     esperas: tuple[int, ...] = ESPERAS,
+    ao_pedir: Callable[[], None] | None = None,
 ) -> dict:
     """Pede uma resposta no formato do esquema. A instrução vai separada da mensagem.
 
     "pensar" é quanto o modelo raciocina antes de responder: low, medium ou high.
+    "ao_pedir" é chamada antes de cada tentativa, porque as que falham também gastam cota.
     """
     resposta = _enviar(
         modelo,
@@ -83,6 +86,7 @@ def gerar_json(
             },
         },
         esperas,
+        ao_pedir,
     )
     candidato = (resposta.get("candidates") or [{}])[0]
     if candidato.get("finishReason") != "STOP":
@@ -94,7 +98,13 @@ def gerar_json(
         raise ErroDoGemini("a resposta não veio em JSON") from erro
 
 
-def _enviar(modelo: str, metodo: str, corpo: dict, esperas: tuple[int, ...] = ESPERAS) -> dict:
+def _enviar(
+    modelo: str,
+    metodo: str,
+    corpo: dict,
+    esperas: tuple[int, ...] = ESPERAS,
+    ao_pedir: Callable[[], None] | None = None,
+) -> dict:
     chave = os.environ.get("GEMINI_API_KEY")
     if not chave:
         raise ErroDoGemini("defina a variável GEMINI_API_KEY")
@@ -104,6 +114,8 @@ def _enviar(modelo: str, metodo: str, corpo: dict, esperas: tuple[int, ...] = ES
         headers={"content-type": "application/json", "x-goog-api-key": chave},
     )
     for espera in (*esperas, None):
+        if ao_pedir:
+            ao_pedir()
         try:
             with urllib.request.urlopen(pedido, timeout=300) as resposta:
                 return json.load(resposta)
