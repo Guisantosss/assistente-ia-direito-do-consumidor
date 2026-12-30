@@ -1,7 +1,7 @@
 {
  "perguntas:1": {
   "versao_da_busca": "f9d9414439f5120c",
-  "versao": "e0962393e533f23d",
+  "versao": "4b331da4df0ed869",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Comprei um tênis pela internet e me arrependi. Quantos dias eu tenho pra devolver?",
   "questoes": [
@@ -28,8 +28,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Prazo para desistência de compra online",
-    "texto": "O consumidor pode desistir da compra do tênis no prazo de 7 dias a contar da assinatura ou do recebimento do produto, pois a contratação ocorreu pela internet. Os valores eventualmente pagos serão devolvidos de imediato e monetariamente atualizados.",
+    "tema": "Prazo de arrependimento",
+    "texto": "O cliente pode desistir da compra feita pela internet no prazo de 7 dias, contados a partir da data de recebimento do produto.",
     "citacoes": [
      {
       "artigo": "cdc:49",
@@ -39,14 +39,14 @@
    }
   ],
   "perguntas_ao_cliente": [
-   "Em qual data exata você recebeu o tênis em sua casa?"
+   "Qual foi a data de recebimento do produto?"
   ],
   "sem_resposta": [],
   "problemas": []
  },
  "perguntas:2": {
   "versao_da_busca": "76fcd97cd0d3a3e1",
-  "versao": "523cdff5aa49a1b8",
+  "versao": "2de926d3388f3cfe",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Se eu desistir de uma compra online, a loja tem que avisar o cartão pra não vir na fatura?",
   "questoes": [
@@ -73,18 +73,18 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Aviso ao cartão de crédito",
-    "texto": "A loja deve comunicar imediatamente a administradora do cartão sobre a desistência para que a transação não seja lançada na fatura ou ocorra o estorno caso já tenha sido cobrado.",
+    "tema": "Aviso à administradora de cartão",
+    "texto": "A loja tem que comunicar imediatamente o cartão de crédito após o arrependimento para que a transação não seja lançada na fatura ou ocorra o estorno do valor.",
     "citacoes": [
      {
       "artigo": "comercio-eletronico:5",
-      "trecho": "O exercício do direito de arrependimento será comunicado imediatamente pelo fornecedor à instituição financeira ou à administradora do cartão de crédito ou similar"
+      "trecho": "O exercício do direito de arrependimento será comunicado imediatamente pelo fornecedor à instituição financeira ou à administradora do cartão de crédito ou similar, para que: I - a transação não seja lançada na fatura do consumidor; ou II - seja efetivado o estorno do valor, caso o lançamento na fatura já tenha sido realizado."
      }
     ]
    },
    {
-    "tema": "Obrigatoriedade da oferta",
-    "texto": "A empresa fica obrigada a cumprir toda informação ou publicidade suficientemente precisa que veicular, integrando o contrato que vier a ser celebrado.",
+    "tema": "Obrigatoriedade da oferta e publicidade",
+    "texto": "A empresa é obrigada a cumprir toda informação ou publicidade suficientemente precisa que tenha veiculado, integrando o contrato que será celebrado.",
     "citacoes": [
      {
       "artigo": "cdc:30",
@@ -99,7 +99,7 @@
  },
  "perguntas:3": {
   "versao_da_busca": "05fbd0f2a7d22f4b",
-  "versao": "35232d04efb95fc8",
+  "versao": "675fb8792b0dbad6",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Minha geladeira nova está há mais de 30 dias na assistência. Posso pedir o dinheiro de volta?",
   "questoes": [
@@ -126,8 +126,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Restituição por vício não sanado",
-    "texto": "O consumidor pode exigir a restituição imediata da quantia paga e atualizada monetariamente, porque o produto permaneceu na assistência técnica por mais de trinta dias sem reparo. A escolha é opcional entre as alternativas legais disponíveis.",
+    "tema": "Restituição de valor por atraso na assistência",
+    "texto": "O cliente pode exigir a restituição imediata da quantia paga e atualizada, porque o produto ficou na assistência por mais de trinta dias sem que o vício fosse sanado.",
     "citacoes": [
      {
       "artigo": "cdc:18",
@@ -140,8 +140,8 @@
     ]
    },
    {
-    "tema": "Prazo para reclamar de vício",
-    "texto": "O cliente pode reclamar do defeito do produto durável em até noventa dias, contados a partir da entrega efetiva do bem. Esse prazo é o limite para que o direito de reclamar não caduque.",
+    "tema": "Prazo para reclamar de produto durável",
+    "texto": "O cliente pode reclamar do vício em até noventa dias contados a partir da entrega efetiva do produto, tratando-se de produto durável.",
     "citacoes": [
      {
       "artigo": "cdc:26",
@@ -154,15 +154,13 @@
     ]
    }
   ],
-  "perguntas_ao_cliente": [
-   "Em qual data exata o produto foi entregue ao senhor?"
-  ],
+  "perguntas_ao_cliente": [],
   "sem_resposta": [],
   "problemas": []
  },
  "perguntas:4": {
   "versao_da_busca": "d3af22d96d94392f",
-  "versao": "b61117ca3098e5ff",
+  "versao": "2d004aab947280ba",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Quanto tempo eu tenho pra reclamar de defeito numa televisão?",
   "questoes": [
@@ -190,7 +188,7 @@
   "afirmacoes": [
    {
     "tema": "Prazo para reclamar de defeito",
-    "texto": "O cliente pode reclamar de defeito em televisão no prazo de noventa dias, porque se trata de produto durável. O prazo começa a contar a partir da entrega efetiva do produto ou, no caso de vício oculto, no momento em que o defeito ficar evidenciado.",
+    "texto": "O cliente pode reclamar do defeito na televisão em até noventa dias, contados da entrega efetiva do produto se o vício for aparente, ou a partir do momento em que ficar evidenciado se o vício for oculto.",
     "citacoes": [
      {
       "artigo": "cdc:26",
@@ -213,7 +211,7 @@
  },
  "perguntas:5": {
   "versao_da_busca": "37216bd2dfca33bf",
-  "versao": "77a4e2bcc0605c8c",
+  "versao": "28871435a6106598",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O defeito só apareceu meses depois da compra. O prazo pra reclamar conta a partir de quando?",
   "questoes": [
@@ -240,22 +238,16 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Início do prazo para vício oculto",
-    "texto": "O prazo para o cliente reclamar começa a ser contado a partir do momento em que o defeito fica evidenciado.",
-    "citacoes": [
-     {
-      "artigo": "cdc:26",
-      "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito."
-     }
-    ]
-   },
-   {
-    "tema": "Prazo de reclamação para produto durável",
-    "texto": "O consumidor pode apresentar sua reclamação no prazo de noventa dias se o produto for durável.",
+    "tema": "Prazo para vício oculto",
+    "texto": "O consumidor pode reclamar do defeito em até noventa dias, contados a partir do momento em que o vício oculto ficar evidenciado.",
     "citacoes": [
      {
       "artigo": "cdc:26",
       "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis."
+     },
+     {
+      "artigo": "cdc:26",
+      "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito."
      }
     ]
    }
@@ -266,7 +258,7 @@
  },
  "perguntas:6": {
   "versao_da_busca": "e0e13b6061b1c22c",
-  "versao": "086f8c65aefbfccf",
+  "versao": "77cda7198256ac91",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O celular explodiu e me queimou. O fabricante tem que pagar mesmo se não teve culpa?",
   "questoes": [
@@ -295,8 +287,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Responsabilidade do fabricante por explosão de celular",
-    "texto": "O fabricante deve reparar os danos causados pelas queimaduras independentemente da existência de culpa, desde que comprove o defeito do produto. O fabricante só não será responsabilizado se provar que não colocou o produto no mercado, que o defeito inexiste ou a culpa exclusiva do consumidor ou de terceiro.",
+    "tema": "Responsabilidade objetiva do fabricante por danos",
+    "texto": "O fabricante tem que pagar a reparação dos danos causados pelas queimaduras, independentemente da existência de culpa, por responder pelos defeitos do produto.",
     "citacoes": [
      {
       "artigo": "cdc:12",
@@ -305,8 +297,8 @@
     ]
    },
    {
-    "tema": "Prazo para reparação de danos",
-    "texto": "O cliente pode exigir a reparação dos danos no prazo de cinco anos, contados a partir do momento em que teve conhecimento do dano e de sua autoria.",
+    "tema": "Prazo para exigir reparação de danos",
+    "texto": "O consumidor pode ajuizar o pedido de reparação dos danos no prazo de cinco anos, contados a partir do conhecimento do dano e de sua autoria.",
     "citacoes": [
      {
       "artigo": "cdc:27",
@@ -316,14 +308,14 @@
    }
   ],
   "perguntas_ao_cliente": [
-   "Em qual data exata ocorreu a explosão e você teve conhecimento do dano e do fabricante?"
+   "Em que data você tomou conhecimento do dano e de sua autoria?"
   ],
   "sem_resposta": [],
   "problemas": []
  },
  "perguntas:7": {
   "versao_da_busca": "46c6de1d51c27644",
-  "versao": "cf9fbab0bd28f7dc",
+  "versao": "dd821375baf8e3b2",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Quantos anos eu tenho pra pedir indenização por um acidente causado por um produto?",
   "questoes": [
@@ -351,7 +343,7 @@
   "afirmacoes": [
    {
     "tema": "Prazo para indenização por acidente",
-    "texto": "O consumidor pode pedir a reparação pelos danos causados por acidente com produto no prazo de cinco anos, contados a partir do momento em que conheceu o dano e sua autoria.",
+    "texto": "O consumidor pode exigir a reparação por danos causados por produto em até cinco anos, contados a partir do conhecimento do dano e de sua autoria.",
     "citacoes": [
      {
       "artigo": "cdc:27",
@@ -360,12 +352,12 @@
     ]
    },
    {
-    "tema": "Responsabilidade do fornecedor por defeito",
-    "texto": "O fabricante responde independentemente da existência de culpa pelos danos causados aos consumidores por defeitos de fabricação ou projeto do produto.",
+    "tema": "Responsabilidade do fabricante pelo produto",
+    "texto": "O fabricante, produtor, construtor e importador respondem independentemente de culpa pela reparação dos danos causados aos consumidores por defeitos do produto.",
     "citacoes": [
      {
       "artigo": "cdc:12",
-      "trecho": "O fabricante, o produtor, o construtor, nacional ou estrangeiro, e o importador respondem, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos decorrentes de projeto, fabricação, construção, montagem, fórmulas, manipulação, apresentação ou acondicionamento de seus produtos"
+      "trecho": "O fabricante, o produtor, o construtor, nacional ou estrangeiro, e o importador respondem, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos"
      }
     ]
    }
@@ -376,7 +368,7 @@
  },
  "perguntas:8": {
   "versao_da_busca": "a892ddbca4a0139e",
-  "versao": "3e4a0dc695c4c5e5",
+  "versao": "72c204007a3a8ab0",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O pacote de arroz diz 5 quilos, mas veio com menos. O que eu posso exigir?",
   "questoes": [
@@ -404,21 +396,17 @@
   "afirmacoes": [
    {
     "tema": "Vício de quantidade no arroz",
-    "texto": "O consumidor pode exigir a complementação do peso, a restituição imediata da quantia paga, o abatimento proporcional do preço ou a substituição do produto, porque o conteúdo líquido veio inferior ao indicado na embalagem. A escolha de uma das alternativas deve respeitar as variações decorrentes da natureza do produto.",
+    "texto": "O consumidor pode escolher entre exigir o abatimento proporcional do preço, a complementação do peso, a troca por outro produto sem o vício ou a restituição imediata da quantia paga e atualizada, porque a embalagem veio com quantidade inferior à indicada.",
     "citacoes": [
      {
       "artigo": "cdc:19",
-      "trecho": "respeitadas as variações decorrentes de sua natureza, seu conteúdo líquido for inferior às indicações constantes do recipiente, da embalagem, rotulagem ou de mensagem publicitária, podendo o consumidor exigir, alternativamente e à sua escolha:"
-     },
-     {
-      "artigo": "cdc:19",
-      "trecho": "I - o abatimento proporcional do preço;"
+      "trecho": "podendo o consumidor exigir, alternativamente e à sua escolha: I - o abatimento proporcional do preço; II - complementação do peso ou medida; III - a substituição do produto por outro da mesma espécie, marca ou modelo, sem os aludidos vícios; IV - a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos."
      }
     ]
    },
    {
-    "tema": "Vinculação da oferta",
-    "texto": "A empresa é obrigada a cumprir o que foi anunciado na embalagem, pois a informação divulgada integra diretamente o contrato celebrado. A oferta suficientemente precisa vincula o fornecedor que dela se utilizar.",
+    "tema": "Obrigatoriedade da oferta na embalagem",
+    "texto": "A empresa fica obrigada a cumprir o que foi anunciado, pois qualquer informação veiculada sobre o produto integra o contrato que for celebrado.",
     "citacoes": [
      {
       "artigo": "cdc:30",
@@ -433,7 +421,7 @@
  },
  "perguntas:9": {
   "versao_da_busca": "2222c6a82c8b0330",
-  "versao": "be0165326258eeeb",
+  "versao": "2c487cd268bc569d",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "A pintura que contratei ficou péssima. Posso exigir que refaçam sem pagar de novo?",
   "questoes": [
@@ -460,47 +448,44 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Reexecução de serviço com defeito",
-    "texto": "O cliente pode exigir a reexecução do serviço de pintura sem custo adicional, porque o fornecedor responde por vícios de qualidade que diminuem o valor, desde que a medida seja cabível.",
+    "tema": "Reexecução do serviço de pintura",
+    "texto": "O cliente pode exigir que a pintura seja refeita sem custo adicional, porque o fornecedor responde por vícios de qualidade que diminuam o valor do serviço.",
     "citacoes": [
      {
       "artigo": "cdc:20",
-      "trecho": "podendo o consumidor exigir, alternativamente e à sua escolha:"
+      "trecho": "O fornecedor de serviços responde pelos vícios de qualidade que os tornem impróprios ao consumo ou lhes diminuam o valor"
      },
      {
       "artigo": "cdc:20",
-      "trecho": "a reexecução dos serviços, sem custo adicional e quando cabível;"
+      "trecho": "I - a reexecução dos serviços, sem custo adicional e quando cabível;"
      }
     ]
    },
    {
-    "tema": "Prazo para reclamar de defeito",
-    "texto": "O cliente pode reclamar do vício aparente do serviço em até trinta dias, contados a partir do término da execução dos serviços.",
+    "tema": "Prazo para reclamar do defeito",
+    "texto": "O direito de reclamar do serviço mal feito caduca em trinta dias para serviços não duráveis, contados a partir do término da execução dos serviços.",
     "citacoes": [
      {
       "artigo": "cdc:26",
-      "trecho": "O direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em:"
+      "trecho": "I - trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis;"
      },
      {
       "artigo": "cdc:26",
-      "trecho": "trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis;"
-     },
-     {
-      "artigo": "cdc:26",
-      "trecho": "Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços."
+      "trecho": "§ 1º Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços."
      }
     ]
    }
   ],
   "perguntas_ao_cliente": [
-   "Em que data terminou a execução do serviço de pintura?"
+   "Em que data terminou a execução dos serviços de pintura?",
+   "Você já apresentou alguma reclamação ao fornecedor sobre o defeito?"
   ],
   "sem_resposta": [],
   "problemas": []
  },
  "perguntas:10": {
   "versao_da_busca": "08b31f82b9b6ef16",
-  "versao": "76bdcfaa234032a4",
+  "versao": "5d834095a92a58fb",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "A oficina pode colocar peça usada no meu carro sem me avisar?",
   "questoes": [
@@ -529,26 +514,22 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Peça usada sem autorização",
-    "texto": "A oficina mecânica não pode instalar peça usada ou reformada no veículo sem o consentimento prévio do consumidor, pois o serviço exige o uso de componentes novos e originais. Depende de haver autorização expressa em contrário.",
+    "tema": "Uso de peças usadas",
+    "texto": "A oficina não pode colocar peça usada no veículo sem o consentimento prévio, pois o emprego de componentes de reposição usados exige autorização do consumidor sob pena de infração.",
     "citacoes": [
      {
-      "artigo": "cdc:21",
-      "trecho": "obrigação do fornecedor de empregar componentes de reposição originais adequados e novos, ou que mantenham as especificações técnicas do fabricante, salvo, quanto a estes últimos, autorização em contrário do consumidor."
+      "artigo": "cdc:70",
+      "trecho": "Empregar na reparação de produtos, peça ou componentes de reposição usados, sem autorização do consumidor"
      }
     ]
    },
    {
     "tema": "Prazo para reclamar de defeitos",
-    "texto": "O cliente pode reclamar de vícios aparentes ou de fácil constatação em até trinta dias para serviços e produtos não duráveis, ou noventa dias para produtos e serviços duráveis. O prazo começa a contar a partir da entrega efetiva do produto ou do término da execução dos serviços.",
+    "texto": "O cliente pode reclamar de vícios aparentes ou de fácil constatação em até noventa dias, tratando-se de produtos duráveis ou serviços, prazo contado a partir da entrega efetiva do produto ou do término da execução dos serviços.",
     "citacoes": [
      {
       "artigo": "cdc:26",
-      "trecho": "trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis"
-     },
-     {
-      "artigo": "cdc:26",
-      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis"
+      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis."
      },
      {
       "artigo": "cdc:26",
@@ -558,11 +539,11 @@
    },
    {
     "tema": "Cobrança por serviço não solicitado",
-    "texto": "A empresa não pode cobrar por serviços prestados ou produtos entregues sem solicitação prévia, pois eles se equiparam a amostras grátis e não geram obrigação de pagamento.",
+    "texto": "A empresa não pode cobrar por serviços que o cliente não pediu, pois serviços fornecidos sem solicitação prévia equiparam-se às amostras grátis, inexistindo obrigação de pagamento.",
     "citacoes": [
      {
       "artigo": "cdc:39",
-      "trecho": "enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, ou fornecer qualquer serviço"
+      "trecho": "enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, ou fornecer qualquer serviço;"
      },
      {
       "artigo": "cdc:39",
@@ -571,13 +552,15 @@
     ]
    }
   ],
-  "perguntas_ao_cliente": [],
+  "perguntas_ao_cliente": [
+   "Quando o veículo foi entregue após a prestação do serviço ou quando o defeito se evidenciou?"
+  ],
   "sem_resposta": [],
   "problemas": []
  },
  "perguntas:11": {
   "versao_da_busca": "79cddb48644e727e",
-  "versao": "e39b07c43bb0c114",
+  "versao": "8eadcd2a5ed1796a",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Por quanto tempo vale o orçamento de um conserto?",
   "questoes": [
@@ -603,7 +586,7 @@
   "afirmacoes": [
    {
     "tema": "Validade do orçamento de serviço",
-    "texto": "O orçamento de um serviço de conserto vale por dez dias contados do seu recebimento pelo consumidor, a menos que haja estipulação em contrário entre as partes.",
+    "texto": "O orçamento de um conserto vale por dez dias, contados a partir de seu recebimento pelo consumidor, a menos que exista estipulação em contrário.",
     "citacoes": [
      {
       "artigo": "cdc:40",
@@ -618,7 +601,7 @@
  },
  "perguntas:12": {
   "versao_da_busca": "cb2b084b2ae65490",
-  "versao": "0e2d4fef9d6ab754",
+  "versao": "7157ee3db5bc2770",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "A oficina pode fazer o serviço sem me passar orçamento e sem eu autorizar?",
   "questoes": [
@@ -646,28 +629,32 @@
   "afirmacoes": [
    {
     "tema": "Orçamento e autorização prévia",
-    "texto": "A oficina não pode executar o serviço sem entregar orçamento prévio e obter autorização expressa do cliente. Depende de existirem práticas anteriores entre as partes que justifiquem a exceção.",
+    "texto": "A oficina não pode executar serviços sem a prévia elaboração de orçamento e autorização expressa do consumidor, ressalvadas as decorrentes de práticas anteriores entre as partes.",
     "citacoes": [
      {
       "artigo": "cdc:39",
       "trecho": "executar serviços sem a prévia elaboração de orçamento e autorização expressa do consumidor, ressalvadas as decorrentes de práticas anteriores entre as partes"
-     },
+     }
+    ]
+   },
+   {
+    "tema": "Cobrança por serviço não solicitado",
+    "texto": "O cliente não tem obrigação de pagar por serviços fornecidos sem solicitação prévia, pois eles se equiparam a amostras grátis.",
+    "citacoes": [
      {
-      "artigo": "cdc:40",
-      "trecho": "O fornecedor de serviço será obrigado a entregar ao consumidor orçamento prévio"
+      "artigo": "cdc:39",
+      "trecho": "Os serviços prestados e os produtos remetidos ou entregues ao consumidor, na hipótese prevista no inciso III, equiparam-se às amostras grátis, inexistindo obrigação de pagamento."
      }
     ]
    }
   ],
-  "perguntas_ao_cliente": [
-   "Houve alguma prática anterior de prestação de serviços entre você e esta oficina sem orçamento prévio?"
-  ],
+  "perguntas_ao_cliente": [],
   "sem_resposta": [],
   "problemas": []
  },
  "perguntas:13": {
   "versao_da_busca": "c3d72a3ec6fbebf0",
-  "versao": "4648ca8197eb2cd4",
+  "versao": "ddbbba8df55ad8e6",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O banco só libera o empréstimo se eu contratar um seguro junto. Isso pode?",
   "questoes": [
@@ -696,8 +683,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Venda casada de seguro em empréstimo",
-    "texto": "O cliente pode recusar o seguro, porque o banco é proibido de condicionar a liberação de empréstimo à contratação de outro serviço. A prática é vedada, salvo se houver justa causa.",
+    "tema": "Proibição de venda casada de seguro",
+    "texto": "O banco não pode condicionar a concessão de um empréstimo à contratação de um seguro, pois é proibido atrelar a prestação de um serviço à de outro.",
     "citacoes": [
      {
       "artigo": "cdc:39",
@@ -706,8 +693,8 @@
     ]
    },
    {
-    "tema": "Cobrança por serviço não solicitado",
-    "texto": "O consumidor não tem obrigação de pagar por serviços fornecidos sem solicitação prévia, pois eles se equiparam a amostras grátis. A regra veda o envio ou fornecimento sem pedido do cliente.",
+    "tema": "Cobrança por serviço ou produto não solicitado",
+    "texto": "A empresa não pode cobrar por serviços não solicitados pelo cliente, sendo esses casos equivalentes a amostras grátis sem obrigação de pagamento.",
     "citacoes": [
      {
       "artigo": "cdc:39",
@@ -715,20 +702,28 @@
      },
      {
       "artigo": "cdc:39",
-      "trecho": "Os serviços prestados e os produtos remetidos ou entregues ao consumidor, na hipótese prevista no inciso III, equiparam-se às amostras grátis, inexistindo obrigação de pagamento."
+      "trecho": "equiparam-se às amostras grátis, inexistindo obrigação de pagamento"
+     }
+    ]
+   },
+   {
+    "tema": "Cláusulas contratuais abusivas",
+    "texto": "As regras contratuais que colocam o consumidor em desvantagem exagerada são consideradas nulas de pleno direito.",
+    "citacoes": [
+     {
+      "artigo": "cdc:51",
+      "trecho": "estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada"
      }
     ]
    }
   ],
-  "perguntas_ao_cliente": [
-   "O banco apresentou alguma justificativa ou justa causa para exigir a contratação do seguro junto com o empréstimo?"
-  ],
+  "perguntas_ao_cliente": [],
   "sem_resposta": [],
   "problemas": []
  },
  "perguntas:14": {
   "versao_da_busca": "4c373e1cf30c02dd",
-  "versao": "3231a088e583c5f4",
+  "versao": "86a567cae8eba1c3",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Chegou em casa um cartão de crédito que eu não pedi. Sou obrigado a pagar alguma coisa?",
   "questoes": [
@@ -755,8 +750,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Cartão de crédito não solicitado",
-    "texto": "O consumidor não é obrigado a pagar nada pelo cartão de crédito recebido em casa, porque produtos entregues sem pedido prévio equiparam-se a amostras grátis e não geram obrigação de pagamento.",
+    "tema": "Cobrança por cartão não solicitado",
+    "texto": "O consumidor não tem obrigação de pagar nada pelo cartão de crédito recebido, porque os produtos entregues sem pedido prévio se equiparam a amostras grátis sem qualquer dever de pagamento.",
     "citacoes": [
      {
       "artigo": "cdc:39",
@@ -771,7 +766,7 @@
  },
  "perguntas:15": {
   "versao_da_busca": "af066973202798c3",
-  "versao": "b3dbe0394b91a7c8",
+  "versao": "50f399fab5dfdcfc",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "A loja anunciou um preço e na hora não quis vender por aquele valor. O que eu posso fazer?",
   "questoes": [
@@ -798,22 +793,18 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Cumprimento da oferta e opções do consumidor",
-    "texto": "O consumidor pode exigir o cumprimento forçado da obrigação pelo preço anunciado, aceitar produto equivalente ou rescindir o contrato com direito à restituição e perdas e danos, porque a recusa da loja em vender pelo valor divulgado descumpre a oferta. A escolha entre estas alternativas cabe exclusivamente ao cliente.",
+    "tema": "Cumprimento de oferta",
+    "texto": "O cliente pode exigir o cumprimento forçado da obrigação, aceitar produto equivalente ou rescindir o contrato com restituição e perdas e danos, porque a loja recusou cumprir a oferta anunciada.",
     "citacoes": [
      {
       "artigo": "cdc:35",
-      "trecho": "exigir o cumprimento forçado da obrigação, nos termos da oferta, apresentação ou publicidade;"
-     },
-     {
-      "artigo": "cdc:35",
-      "trecho": "rescindir o contrato, com direito à restituição de quantia eventualmente antecipada, monetariamente atualizada, e a perdas e danos."
+      "trecho": "Se o fornecedor de produtos ou serviços recusar cumprimento à oferta, apresentação ou publicidade, o consumidor poderá, alternativamente e à sua livre escolha: I - exigir o cumprimento forçado da obrigação, nos termos da oferta, apresentação ou publicidade; II - aceitar outro produto ou prestação de serviço equivalente; III - rescindir o contrato, com direito à restituição de quantia eventualmente antecipada, monetariamente atualizada, e a perdas e danos."
      }
     ]
    },
    {
-    "tema": "Obrigatoriedade da publicidade anunciada",
-    "texto": "A empresa fica vinculada e é obrigada a cumprir a informação ou publicidade veiculada por qualquer meio de comunicação, que passa a integrar o contrato que vier a ser celebrado. Depende de a publicidade ser suficientemente precisa.",
+    "tema": "Obrigatoriedade da oferta",
+    "texto": "A empresa fica obrigada pelo que anunciou e a publicidade passa a integrar o contrato, porque toda informação suficientemente precisa veiculada por qualquer meio obriga o fornecedor.",
     "citacoes": [
      {
       "artigo": "cdc:30",
@@ -822,15 +813,13 @@
     ]
    }
   ],
-  "perguntas_ao_cliente": [
-   "Você possui algum comprovante, print, foto ou registro do anúncio com o preço que foi divulgado pela loja?"
-  ],
+  "perguntas_ao_cliente": [],
   "sem_resposta": [],
   "problemas": []
  },
  "perguntas:16": {
   "versao_da_busca": "6eb5f6382f47285a",
-  "versao": "7a2210ad88cec15f",
+  "versao": "c032e45bae4254fb",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O que a empresa promete na propaganda vale como parte do contrato?",
   "questoes": [
@@ -857,22 +846,12 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Obrigação da oferta e publicidade",
-    "texto": "O fornecedor fica obrigado a cumprir o que foi anunciado e a promessa integra o contrato, desde que a informação ou publicidade seja suficientemente precisa e veiculada por qualquer meio de comunicação.",
+    "tema": "Obrigatoriedade da propaganda",
+    "texto": "O consumidor tem a garantia de que a propaganda e a oferta anunciadas devem ser cumpridas, porque toda informação ou publicidade suficientemente precisa obriga o fornecedor e integra o contrato.",
     "citacoes": [
      {
       "artigo": "cdc:30",
-      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação"
-     }
-    ]
-   },
-   {
-    "tema": "Direitos em caso de recusa da oferta",
-    "texto": "O consumidor pode exigir o cumprimento forçado da obrigação, aceitar produto equivalente ou rescindir o contrato com restituição se o fornecedor recusar cumprimento à oferta.",
-    "citacoes": [
-     {
-      "artigo": "cdc:35",
-      "trecho": "exigir o cumprimento forçado da obrigação, nos termos da oferta, apresentação ou publicidade"
+      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
      }
     ]
    }
@@ -883,7 +862,7 @@
  },
  "perguntas:17": {
   "versao_da_busca": "76b45ef0e9d48920",
-  "versao": "2ef6e82816c7c829",
+  "versao": "3f91a9386b4dce93",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Propaganda que esconde uma informação importante é enganosa?",
   "questoes": [
@@ -911,17 +890,17 @@
   "afirmacoes": [
    {
     "tema": "Publicidade enganosa por omissão",
-    "texto": "A publicidade é considerada enganosa por omissão quando a empresa deixa de informar um dado essencial sobre o produto ou serviço, sendo capaz de induzir o consumidor ao erro. Depende de a informação omitida ser essencial para a decisão de compra.",
+    "texto": "A propaganda é considerada enganosa por omissão quando a empresa deixa de informar sobre dado essencial do produto ou serviço.",
     "citacoes": [
      {
       "artigo": "cdc:37",
-      "trecho": "Para os efeitos deste código, a publicidade é enganosa por omissão quando deixar de informar sobre dado essencial do produto ou serviço."
+      "trecho": "a publicidade é enganosa por omissão quando deixar de informar sobre dado essencial do produto ou serviço."
      }
     ]
    },
    {
-    "tema": "Obrigatoriedade da oferta",
-    "texto": "O fornecedor fica obrigado a cumprir toda informação ou publicidade suficientemente precisa que veicular, integrando o contrato que for celebrado. Caso ocorra recusa, o consumidor pode exigir o cumprimento forçado, aceitar outro produto equivalente ou rescindir o contrato.",
+    "tema": "Vinculação da oferta e publicidade",
+    "texto": "O fornecedor fica obrigado a cumprir o que foi anunciado ou prometido, pois toda publicidade suficientemente precisa integra o contrato que vier a ser celebrado.",
     "citacoes": [
      {
       "artigo": "cdc:30",
@@ -936,7 +915,7 @@
  },
  "perguntas:18": {
   "versao_da_busca": "af45ac652ad5c6e5",
-  "versao": "1cd91cd7d3bfd1e9",
+  "versao": "36c216dbb6d5886c",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Quem tem que provar que a propaganda é verdadeira, eu ou a empresa?",
   "questoes": [
@@ -964,7 +943,7 @@
   "afirmacoes": [
    {
     "tema": "Ônus da prova da publicidade",
-    "texto": "A empresa patrocinadora tem que comprovar que a propaganda é verdadeira e correta, pois o encargo de provar isso é dela.",
+    "texto": "A empresa tem que provar que a publicidade é verdadeira e correta, porque o ônus da prova cabe a quem as patrocina.",
     "citacoes": [
      {
       "artigo": "cdc:38",
@@ -974,7 +953,7 @@
    },
    {
     "tema": "Obrigatoriedade da oferta e publicidade",
-    "texto": "O fornecedor fica obrigado a cumprir tudo o que foi anunciado ou prometido de forma suficientemente precisa, integrando o contrato que for celebrado.",
+    "texto": "A empresa fica obrigada pelo que anunciou ou prometeu e o conteúdo integra o contrato que for celebrado, desde que a informação seja suficientemente precisa.",
     "citacoes": [
      {
       "artigo": "cdc:30",
@@ -989,7 +968,7 @@
  },
  "perguntas:19": {
   "versao_da_busca": "de038665bcdd9f55",
-  "versao": "dc3c69f98edf526a",
+  "versao": "e485ab3d82a61379",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Paguei uma cobrança que não devia. Tenho direito de receber em dobro?",
   "questoes": [
@@ -1016,8 +995,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Restituição em dobro de cobrança indevida",
-    "texto": "O consumidor pode exigir a devolução do valor pago indevidamente em dobro, acrescido de correção monetária e juros legais. A restituição em dobro só não será aplicada caso o fornecedor comprove que houve engano justificável.",
+    "tema": "Devolução em dobro de cobrança indevida",
+    "texto": "O consumidor que pagou uma quantia indevida tem direito de receber o valor em dobro, com correção monetária e juros legais, a menos que ocorra a hipótese de engano justificável.",
     "citacoes": [
      {
       "artigo": "cdc:42",
@@ -1026,15 +1005,13 @@
     ]
    }
   ],
-  "perguntas_ao_cliente": [
-   "O fornecedor apresentou alguma justificativa ou alegação de erro aceitável para a cobrança?"
-  ],
+  "perguntas_ao_cliente": [],
   "sem_resposta": [],
   "problemas": []
  },
  "perguntas:20": {
   "versao_da_busca": "b402852a9ab4bcaa",
-  "versao": "c3d3708ba2d939ac",
+  "versao": "48ba758a11554d55",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "A empresa de cobrança fica me ameaçando e ligando no meu trabalho. Isso é permitido?",
   "questoes": [
@@ -1061,35 +1038,37 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Cobrança com ameaça e interferência no trabalho",
-    "texto": "A empresa de cobrança não pode fazer ameaças ou ligar interferindo no trabalho do consumidor, porque a lei proíbe o uso de ameaça ou procedimentos que interfiram no trabalho, descanso ou lazer.",
+    "tema": "Proibição de ameaças e ligações no trabalho",
+    "texto": "A empresa de cobrança não pode fazer ameaças ou ligações que interfiram no seu trabalho, pois a lei proíbe procedimentos que exponham o consumidor a constrangimento ou interfiram em suas atividades.",
     "citacoes": [
      {
       "artigo": "cdc:71",
       "trecho": "Utilizar, na cobrança de dívidas, de ameaça, coação, constrangimento físico ou moral, afirmações falsas incorretas ou enganosas ou de qualquer outro procedimento que exponha o consumidor, injustificadamente, a ridículo ou interfira com seu trabalho, descanso ou lazer"
+     },
+     {
+      "artigo": "cdc:42",
+      "trecho": "o consumidor inadimplente não será exposto a ridículo, nem será submetido a qualquer tipo de constrangimento ou ameaça"
      }
     ]
    },
    {
-    "tema": "Devolução em dobro de quantia indevida",
-    "texto": "O cliente pode exigir a devolução em dobro do que pagou em excesso, com correção monetária e juros legais, porque a cobrança indevida dá direito à repetição do indébito. Depende de a cobrança não ser resultado de um engano justificável.",
+    "tema": "Devolução em dobro de cobrança indevida",
+    "texto": "O cliente pode exigir a restituição em dobro do valor pago em excesso, com correção monetária e juros legais, salvo se houver hipótese de engano justificável.",
     "citacoes": [
      {
       "artigo": "cdc:42",
-      "trecho": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável."
+      "trecho": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável"
      }
     ]
    }
   ],
-  "perguntas_ao_cliente": [
-   "Você chegou a efetuar o pagamento da quantia que considera indevida?"
-  ],
+  "perguntas_ao_cliente": [],
   "sem_resposta": [],
   "problemas": []
  },
  "perguntas:21": {
   "versao_da_busca": "f991905918fa37eb",
-  "versao": "ef9c7897f9ad3c57",
+  "versao": "a14b01c5afd10b3e",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Depois de quantos anos uma dívida tem que sair do cadastro de inadimplentes?",
   "questoes": [
@@ -1116,8 +1095,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Prazo máximo de negativação",
-    "texto": "O consumidor pode ter seu nome retirado dos cadastros de inadimplentes após o prazo máximo de cinco anos, pois a empresa não pode manter registros negativos por período superior.",
+    "tema": "Prazo em cadastro de inadimplentes",
+    "texto": "As informações negativas em cadastros de inadimplentes não podem ultrapassar o período máximo de cinco anos.",
     "citacoes": [
      {
       "artigo": "cdc:43",
@@ -1127,7 +1106,7 @@
    },
    {
     "tema": "Correção de dados no cadastro",
-    "texto": "O consumidor pode exigir a correção imediata de dados incorretos, e o arquivista deve comunicar a alteração aos destinatários em cinco dias úteis.",
+    "texto": "O consumidor pode exigir a imediata correção ao encontrar inexatidão, e o arquivista deve comunicar a alteração aos destinatários no prazo de cinco dias úteis.",
     "citacoes": [
      {
       "artigo": "cdc:43",
@@ -1142,7 +1121,7 @@
  },
  "perguntas:22": {
   "versao_da_busca": "579b76219fa9e47b",
-  "versao": "14540a27b6442311",
+  "versao": "1d590d416c125219",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Colocaram meu nome no SPC sem me avisar. Eles tinham que me comunicar?",
   "questoes": [
@@ -1169,8 +1148,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Comunicação prévia para negativação",
-    "texto": "A empresa tem que comunicar por escrito a inclusão do nome no cadastro, porque a abertura de registro deve ser informada. Depende de o cadastro não ter sido solicitado pelo consumidor.",
+    "tema": "Comunicação prévia de cadastro",
+    "texto": "A empresa tem que comunicar por escrito ao consumidor a abertura de cadastro, porque a inclusão não solicitada exige essa formalidade prévia.",
     "citacoes": [
      {
       "artigo": "cdc:43",
@@ -1179,8 +1158,8 @@
     ]
    },
    {
-    "tema": "Correção de dados inexatos",
-    "texto": "O cliente pode exigir a correção imediata de dados incorretos, devendo o arquivista avisar os destinatários da falha em até cinco dias úteis. Depende de ser encontrada inexatidão nos cadastros.",
+    "tema": "Correção de dados cadastrais",
+    "texto": "O consumidor pode exigir a imediata correção sempre que encontrar inexatidão em seus cadastros, e o arquivista deve comunicar a alteração no prazo de cinco dias úteis aos destinatários das informações incorretas.",
     "citacoes": [
      {
       "artigo": "cdc:43",
@@ -1195,7 +1174,7 @@
  },
  "perguntas:23": {
   "versao_da_busca": "ffa5bb80df2c481c",
-  "versao": "dcc48b990a7b5525",
+  "versao": "20ea80c74f1f9f45",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "A garantia que a loja dá substitui a garantia da lei?",
   "questoes": [
@@ -1222,23 +1201,35 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Garantia contratual e garantia legal",
-    "texto": "A garantia dada pela loja não substitui a garantia da lei, pois a garantia contratual é apenas complementar e a lei veda que o fornecedor se exonere dela. A garantia legal independe de termo expresso.",
+    "tema": "Garantia contratual e legal",
+    "texto": "A garantia contratual não substitui a garantia legal, pois a garantia legal de adequação independe de termo expresso e a garantia contratual atua apenas como complemento a ela.",
     "citacoes": [
-     {
-      "artigo": "cdc:50",
-      "trecho": "A garantia contratual é complementar à legal"
-     },
      {
       "artigo": "cdc:24",
       "trecho": "A garantia legal de adequação do produto ou serviço independe de termo expresso, vedada a exoneração contratual do fornecedor."
+     },
+     {
+      "artigo": "cdc:50",
+      "trecho": "A garantia contratual é complementar à legal e será conferida mediante termo escrito."
      }
     ]
    },
    {
-    "tema": "Prazo para reclamar de defeito",
-    "texto": "O cliente pode reclamar de vícios aparentes em trinta dias para produtos não duráveis ou noventa dias para duráveis, contados a partir da entrega efetiva. Se o vício for oculto, o prazo começa no momento em que o defeito ficar evidenciado.",
+    "tema": "Prazo para reclamar de vícios",
+    "texto": "O cliente pode reclamar de vícios aparentes em trinta dias para produtos não duráveis e em noventa dias para produtos duráveis, contados a partir da entrega efetiva do produto ou do término da execução dos serviços, sendo que no vício oculto o prazo começa no momento em que o defeito fica evidenciado.",
     "citacoes": [
+     {
+      "artigo": "cdc:26",
+      "trecho": "O direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em:"
+     },
+     {
+      "artigo": "cdc:26",
+      "trecho": "trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis;"
+     },
+     {
+      "artigo": "cdc:26",
+      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis."
+     },
      {
       "artigo": "cdc:26",
       "trecho": "Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços."
@@ -1252,11 +1243,13 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [
+   "trecho que não está em cdc:26: 'O direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em: trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis; noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis.'"
+  ]
  },
  "perguntas:24": {
   "versao_da_busca": "9854ff741e1142c8",
-  "versao": "c172e98b9cef0c99",
+  "versao": "5e2fb757880f742e",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O contrato pode dizer que a loja não se responsabiliza por defeito?",
   "questoes": [
@@ -1285,13 +1278,9 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Exclusão contratual de responsabilidade",
-    "texto": "A loja não pode se eximir da responsabilidade por defeitos em contrato, pois a exoneração do fornecedor é proibida por lei. A cláusula que tenta afastar essa obrigação é considerada nula de pleno direito.",
+    "tema": "Cláusula de exoneração de responsabilidade",
+    "texto": "O contrato não pode dizer que a loja não se responsabiliza por vício, porque são nulas as cláusulas contratuais que impossibilitam ou exoneram a responsabilidade do fornecedor.",
     "citacoes": [
-     {
-      "artigo": "cdc:24",
-      "trecho": "vedada a exoneração contratual do fornecedor"
-     },
      {
       "artigo": "cdc:51",
       "trecho": "São nulas de pleno direito, entre outras, as cláusulas contratuais relativas ao fornecimento de produtos e serviços que: I - impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor por vícios de qualquer natureza dos produtos e serviços"
@@ -1299,34 +1288,26 @@
     ]
    },
    {
-    "tema": "Prazo para reclamar de defeito",
-    "texto": "O cliente pode reclamar de vícios aparentes em trinta dias para produtos não duráveis ou noventa dias para produtos duráveis, contados da entrega efetiva. Se o vício for oculto, o prazo decadencial inicia-se no momento em que o defeito fica evidenciado.",
+    "tema": "Garantia legal de adequação",
+    "texto": "A loja responde pelo produto porque a garantia legal de adequação independe de termo expresso, sendo expressamente vedada a exoneração contratual do fornecedor.",
     "citacoes": [
      {
-      "artigo": "cdc:26",
-      "trecho": "trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis"
-     },
-     {
-      "artigo": "cdc:26",
-      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis"
-     },
-     {
-      "artigo": "cdc:26",
-      "trecho": "Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços."
-     },
-     {
-      "artigo": "cdc:26",
-      "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito."
+      "artigo": "cdc:24",
+      "trecho": "A garantia legal de adequação do produto ou serviço independe de termo expresso, vedada a exoneração contratual do fornecedor."
      }
     ]
    },
    {
-    "tema": "Abusividade de cláusula excludente",
-    "texto": "A regra que a empresa usa no contrato para afastar a indenização por defeitos é totalmente proibida pela lei.",
+    "tema": "Prazo para reclamar de vício",
+    "texto": "O cliente pode reclamar de vícios aparentes em trinta dias para produtos não duráveis ou noventa dias para duráveis, sendo que no vício oculto o prazo começa quando o defeito é evidenciado.",
     "citacoes": [
      {
-      "artigo": "cdc:25",
-      "trecho": "É vedada a estipulação contratual de cláusula que impossibilite, exonere ou atenue a obrigação de indenizar prevista nesta e nas seções anteriores."
+      "artigo": "cdc:26",
+      "trecho": "O direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em: I - trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis; II - noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis."
+     },
+     {
+      "artigo": "cdc:26",
+      "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito."
      }
     ]
    }
@@ -1337,7 +1318,7 @@
  },
  "perguntas:25": {
   "versao_da_busca": "788ee88634195723",
-  "versao": "9d0601946dd4ebca",
+  "versao": "7873851d0000c05e",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "A empresa pode aumentar o preço do contrato por conta própria?",
   "questoes": [
@@ -1366,28 +1347,28 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Aumento unilateral de preço contratual",
-    "texto": "A empresa não pode aumentar o preço do contrato por conta própria, pois são nulas as cláusulas que permitem essa variação unilateral. A regra vale a menos que exista previsão específica e justa para o reajuste.",
+    "tema": "Variação unilateral do preço",
+    "texto": "A empresa não pode prever em contrato a alteração de valores por vontade própria, porque são nulas as cláusulas que permitam ao fornecedor, direta ou indiretamente, variação do preço de maneira unilateral.",
     "citacoes": [
      {
       "artigo": "cdc:51",
-      "trecho": "permitam ao fornecedor, direta ou indiretamente, variação do preço de maneira unilateral"
+      "trecho": "permitam ao fornecedor, direta ou indiretamente, variação do preço de maneira unilateral;"
      }
     ]
    },
    {
-    "tema": "Elevação sem justa causa de preço",
-    "texto": "A elevação do valor cobrado pela empresa é proibida quando feita sem justificativa. Isso vale para o fornecimento de produtos ou serviços.",
+    "tema": "Elevação de preço abusiva",
+    "texto": "A empresa não pode aumentar o valor cobrado sem motivo legítimo, pois é vedado ao fornecedor elevar sem justa causa o preço de produtos ou serviços.",
     "citacoes": [
      {
       "artigo": "cdc:39",
-      "trecho": "elevar sem justa causa o preço de produtos ou serviços"
+      "trecho": "elevar sem justa causa o preço de produtos ou serviços."
      }
     ]
    },
    {
-    "tema": "Restituição em dobro de valor pago",
-    "texto": "O consumidor pode exigir a devolução em dobro do valor pago a mais, com correção monetária e juros. O direito é garantido, desde que a cobrança indevida não tenha ocorrido por engano justificável.",
+    "tema": "Devolução em dobro do valor pago",
+    "texto": "O cliente que pagou a mais tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável.",
     "citacoes": [
      {
       "artigo": "cdc:42",
@@ -1402,7 +1383,7 @@
  },
  "perguntas:26": {
   "versao_da_busca": "7cf0e1427da9fff3",
-  "versao": "f3f81fbe2f1d1db4",
+  "versao": "77ac2b68a209f287",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Qual é a multa máxima por atrasar uma parcela?",
   "questoes": [
@@ -1429,8 +1410,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Limite da multa moratória",
-    "texto": "A cobrança de multa por atraso no pagamento de prestações não pode passar de dois por cento do valor da parcela. O limite se aplica aos contratos de fornecimento com outorga de crédito ou financiamento.",
+    "tema": "Limite de multa por atraso",
+    "texto": "A multa por atraso no pagamento de parcela não pode ser superior a dois por cento do valor da prestação.",
     "citacoes": [
      {
       "artigo": "cdc:52",
@@ -1445,7 +1426,7 @@
  },
  "perguntas:27": {
   "versao_da_busca": "591c916a24553196",
-  "versao": "a16d9b5c5355f085",
+  "versao": "87b4eb43b0ecf97c",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Parei de pagar o carro financiado e ele foi tomado. Perco tudo que já paguei?",
   "questoes": [
@@ -1472,35 +1453,36 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Perda de parcelas no financiamento",
-    "texto": "O consumidor não perde tudo o que já pagou pelo financiamento após a apreensão do veículo, porque são nulas as cláusulas que estabelecem a perda total das prestações pagas em benefício do credor. A regra aplica-se aos contratos de compra e venda em prestações e de alienação fiduciária em garantia.",
+    "tema": "Perda das parcelas pagas no financiamento",
+    "texto": "O consumidor não perde todos os valores já pagos pelo veículo financiado após a apreensão, porque são consideradas nulas as cláusulas que estabelecem a perda total das prestações pagas em caso de inadimplemento e retomada do bem.",
     "citacoes": [
      {
       "artigo": "cdc:53",
-      "trecho": "consideram-se nulas de pleno direito as cláusulas que estabeleçam a perda total das prestações pagas em benefício do credor que, em razão do inadimplemento, pleitear a resolução do contrato e a retomada do produto alienado."
+      "trecho": "consideram-se nulas de pleno direito as cláusulas que estabeleçam a perda total das prestações pagas em benefício do credor que, em razão do inadimplemento, pleitear a resolução do contrato e a retomada do produto alienado"
      }
     ]
    },
    {
-    "tema": "Cláusulas abusivas em contratos",
-    "texto": "A regra contratual usada pela empresa é considerada nula de pleno direito caso estabeleça obrigações iníquas ou abusivas que coloquem o consumidor em desvantagem exagerada. A nulidade protege o equilíbrio contratual nas relações de consumo.",
+    "tema": "Limite da multa por atraso",
+    "texto": "A multa cobrada pelo atraso no pagamento das prestações do financiamento não pode ultrapassar dois por cento do valor da prestação.",
     "citacoes": [
      {
-      "artigo": "cdc:51",
-      "trecho": "IV - estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada, ou sejam incompatíveis com a boa-fé ou a eqüidade;"
+      "artigo": "cdc:52",
+      "trecho": "As multas de mora decorrentes do inadimplemento de obrigações no seu termo não poderão ser superiores a dois por cento do valor da prestação."
      }
     ]
    }
   ],
-  "perguntas_ao_cliente": [],
-  "sem_resposta": [
-   "Qual é o valor ou percentual exato que a empresa pode reter ou descontar após a retomada do veículo?"
+  "perguntas_ao_cliente": [
+   "Qual é o percentual da multa cobrada pelo atraso no financiamento?",
+   "A instituição financeira reteve integralmente os valores já pagos?"
   ],
+  "sem_resposta": [],
   "problemas": []
  },
  "perguntas:28": {
   "versao_da_busca": "b747033c48ae5cd7",
-  "versao": "9f958b5358656e5b",
+  "versao": "cee1e3dbf422c324",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Existe tamanho mínimo de letra pra contrato de adesão?",
   "questoes": [
@@ -1525,8 +1507,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Tamanho mínimo da letra em contrato de adesão",
-    "texto": "O contrato de adesão deve ser redigido com tamanho de fonte não inferior ao corpo doze, para garantir caracteres ostensivos e legíveis.",
+    "tema": "Tamanho mínimo de fonte em contrato",
+    "texto": "O contrato de adesão deve ser redigido com caracteres claros, cujo tamanho da fonte não pode ser inferior ao corpo doze para facilitar a compreensão.",
     "citacoes": [
      {
       "artigo": "cdc:54",
@@ -1541,7 +1523,7 @@
  },
  "perguntas:29": {
   "versao_da_busca": "c8fa1f6302a6f3ce",
-  "versao": "dc51f5005553c67a",
+  "versao": "4fe963b8d3c71e46",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Uma cláusula do contrato dá pra entender de dois jeitos. Qual interpretação vale?",
   "questoes": [
@@ -1568,8 +1550,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Interpretação favorável de cláusula contratual",
-    "texto": "O consumidor pode exigir que a cláusula ambígua seja interpretada da maneira mais benéfica para ele, pois as regras de proteção determinam que o sentido dúbio favoreça o cliente.",
+    "tema": "Interpretação de cláusulas contratuais",
+    "texto": "O consumidor deve ter as cláusulas contratuais ambíguas interpretadas da maneira mais favorável a ele.",
     "citacoes": [
      {
       "artigo": "cdc:47",
@@ -1584,7 +1566,7 @@
  },
  "perguntas:30": {
   "versao_da_busca": "97ddc770f310541d",
-  "versao": "5a1c319f3b6166f1",
+  "versao": "548a1320b33dfbf3",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Estou devendo mais do que consigo pagar. Dá pra reunir todos os credores e fazer um plano de pagamento?",
   "questoes": [
@@ -1609,20 +1591,12 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Repactuação de dívidas e plano de pagamento",
-    "texto": "O consumidor superendividado pode pedir ao juiz a instauração de um processo de repactuação de dívidas para realizar uma audiência com todos os credores e apresentar uma proposta de plano de pagamento. O procedimento também pode ocorrer de forma administrativa nos órgãos públicos de defesa do consumidor. O prazo máximo para o plano de pagamento é de 5 anos.",
+    "tema": "Repactuação de dívidas",
+    "texto": "O consumidor pode requerer ao juiz a instauração de processo de repactuação de dívidas para a realização de audiência de conciliação com todos os credores, apresentando proposta de plano de pagamento com prazo máximo de 5 anos e preservação do mínimo existencial.",
     "citacoes": [
      {
       "artigo": "cdc:104-A",
-      "trecho": "A requerimento do consumidor superendividado pessoa natural, o juiz poderá instaurar processo de repactuação de dívidas"
-     },
-     {
-      "artigo": "cdc:104-A",
-      "trecho": "apresentará proposta de plano de pagamento com prazo máximo de 5 (cinco) anos"
-     },
-     {
-      "artigo": "cdc:104-C",
-      "trecho": "Compete concorrente e facultativamente aos órgãos públicos integrantes do Sistema Nacional de Defesa do Consumidor a fase conciliatória"
+      "trecho": "A requerimento do consumidor superendividado pessoa natural, o juiz poderá instaurar processo de repactuação de dívidas, com vistas à realização de audiência conciliatória, presidida por ele ou por conciliador credenciado no juízo, com a presença de todos os credores de dívidas previstas no art. 54-A deste Código, na qual o consumidor apresentará proposta de plano de pagamento com prazo máximo de 5 (cinco) anos, preservados o mínimo existencial"
      }
     ]
    }
@@ -1633,7 +1607,7 @@
  },
  "perguntas:31": {
   "versao_da_busca": "efa588796f58d207",
-  "versao": "5d209b02086236f0",
+  "versao": "eea793f821d592fb",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O banco pode anunciar empréstimo dizendo que não consulta o SPC?",
   "questoes": [
@@ -1660,22 +1634,22 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Proibição de anúncio sem consulta ao SPC",
-    "texto": "O banco não pode anunciar empréstimo dizendo que a operação será concluída sem consulta a serviços de proteção ao crédito, porque é vedado indicar tal condição na oferta de crédito.",
+    "tema": "Anúncio de crédito sem consulta",
+    "texto": "O banco não pode anunciar empréstimo dizendo que não consulta órgãos de proteção ao crédito, porque é vedado indicar essa possibilidade na oferta publicitária.",
     "citacoes": [
      {
       "artigo": "cdc:54-C",
-      "trecho": "indicar que a operação de crédito poderá ser concluída sem consulta a serviços de proteção ao crédito ou sem avaliação da situação financeira do consumidor;"
+      "trecho": "indicar que a operação de crédito poderá ser concluída sem consulta a serviços de proteção ao crédito"
      }
     ]
    },
    {
     "tema": "Correção de cadastro de inadimplentes",
-    "texto": "O consumidor pode exigir a correção imediata de inexatidões em seus dados, e o arquivista deve comunicar a alteração aos destinatários no prazo de cinco dias úteis.",
+    "texto": "O consumidor pode exigir a correção imediata de inexatidões em seus dados e cadastros, e o arquivista deve comunicar a alteração aos destinatários em até cinco dias úteis.",
     "citacoes": [
      {
       "artigo": "cdc:43",
-      "trecho": "O consumidor, sempre que encontrar inexatidão nos seus dados e cadastros, poderá exigir sua imediata correção, devendo o arquivista, no prazo de cinco dias úteis, comunicar a alteração aos eventuais destinatários das informações incorretas."
+      "trecho": "exigir sua imediata correção, devendo o arquivista, no prazo de cinco dias úteis, comunicar a alteração aos eventuais destinatários das informações incorretas."
      }
     ]
    }
@@ -1686,7 +1660,7 @@
  },
  "perguntas:32": {
   "versao_da_busca": "f0650c2c0fda2005",
-  "versao": "ff88d97e94a85495",
+  "versao": "2ce125ef8939b08c",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Contestei uma compra que não fiz no cartão. Posso pagar a fatura sem esse valor?",
   "questoes": [
@@ -1715,8 +1689,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Pagamento de fatura com valor contestado",
-    "texto": "O consumidor pode deduzir do total da fatura o valor em disputa e pagar apenas a parte não contestada, porque é vedada a cobrança de quantia contestada em compra com cartão. Para isso, é necessário que o consumidor tenha notificado a administradora do cartão com antecedência de pelo menos 10 dias da data de vencimento da fatura.",
+    "tema": "Pagamento de fatura com compra contestada",
+    "texto": "O consumidor pode deduzir do total da fatura o valor em disputa e efetuar o pagamento da parte não contestada, desde que o consumidor haja notificado a administradora do cartão com antecedência de pelo menos 10 (dez) dias contados da data de vencimento da fatura.",
     "citacoes": [
      {
       "artigo": "cdc:54-G",
@@ -1729,42 +1703,29 @@
     ]
    },
    {
-    "tema": "Restituição de cobrança indevida em dobro",
-    "texto": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito por valor igual ao dobro do que pagou em excesso, com correção monetária e juros legais. Essa devolução em dobro não se aplica caso ocorra a hipótese de engano justificável.",
-    "citacoes": [
-     {
-      "artigo": "cdc:42",
-      "trecho": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável."
-     }
-    ]
-   },
-   {
-    "tema": "Cobrança de produto ou serviço não solicitado",
-    "texto": "A empresa não pode enviar produto ou fornecer serviço sem solicitação prévia, sendo proibida a cobrança por eles. Os itens enviados sem pedido equiparam-se a amostras grátis, inexistindo obrigação de pagamento.",
+    "tema": "Cobrança por produto ou serviço não solicitado",
+    "texto": "O fornecedor não pode realizar cobranças por produtos ou serviços enviados sem solicitação prévia, pois eles se equiparam a amostras grátis, inexistindo obrigação de pagamento.",
     "citacoes": [
      {
       "artigo": "cdc:39",
-      "trecho": "enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, ou fornecer qualquer serviço;"
+      "trecho": "enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, ou fornecer qualquer serviço"
      },
      {
       "artigo": "cdc:39",
-      "trecho": "Os serviços prestados e os produtos remetidos ou entregues ao consumidor, na hipótese prevista no inciso III, equiparam-se às amostras grátis, inexistindo obrigação de pagamento."
+      "trecho": "equiparam-se às amostras grátis, inexistindo obrigação de pagamento"
      }
     ]
    }
   ],
   "perguntas_ao_cliente": [
-   "O consumidor notificou a administradora do cartão com antecedência de pelo menos 10 dias da data de vencimento da fatura?",
-   "O consumidor já efetuou o pagamento do valor cobrado indevidamente?"
+   "Você notificou a administradora do cartão com antecedência de pelo menos 10 dias contados da data de vencimento da fatura?"
   ],
   "sem_resposta": [],
-  "problemas": [
-   "trecho que não está em cdc:39: 'enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, or fornecer qualquer serviço'"
-  ]
+  "problemas": []
  },
  "perguntas:33": {
   "versao_da_busca": "a58fa8dab8a5dfe3",
-  "versao": "4c7f0bae45b9ea14",
+  "versao": "860d72ca206c291e",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Posso processar a empresa na cidade onde eu moro?",
   "questoes": [
@@ -1789,8 +1750,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Competência no domicílio do consumidor",
-    "texto": "O cliente pode propor a ação de responsabilidade civil contra o fornecedor no foro de seu próprio domicílio. A regra aplica-se aos casos de reparação de danos por produtos e serviços.",
+    "tema": "Competência territorial no domicílio",
+    "texto": "O cliente pode ajuizar a ação de responsabilidade civil contra o fornecedor no domicílio do autor.",
     "citacoes": [
      {
       "artigo": "cdc:101",
@@ -1805,7 +1766,7 @@
  },
  "perguntas:34": {
   "versao_da_busca": "aa582f2eec8d2976",
-  "versao": "7d3c98dfce7a557b",
+  "versao": "becdfaa8849f87fa",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Não dá pra saber quem fabricou o produto que me machucou. A loja responde?",
   "questoes": [
@@ -1835,11 +1796,15 @@
   "afirmacoes": [
    {
     "tema": "Responsabilidade da loja por produto sem fabricante",
-    "texto": "A loja tem que responder pelos danos do produto, porque o comerciante é igualmente responsável quando o fabricante não puder ser identificado.",
+    "texto": "A loja pode ter que responder pelos danos causados pelo produto, porque o comerciante é igualmente responsável quando o fabricante não puder ser identificado.",
     "citacoes": [
      {
       "artigo": "cdc:13",
-      "trecho": "o fabricante, o construtor, o produtor ou o importador não puderem ser identificados"
+      "trecho": "O comerciante é igualmente responsável, nos termos do artigo anterior, quando:"
+     },
+     {
+      "artigo": "cdc:13",
+      "trecho": "I - o fabricante, o construtor, o produtor ou o importador não puderem ser identificados;"
      }
     ]
    },
@@ -1852,27 +1817,17 @@
       "trecho": "Prescreve em cinco anos a pretensão à reparação pelos danos causados por fato do produto ou do serviço prevista na Seção II deste Capítulo, iniciando-se a contagem do prazo a partir do conhecimento do dano e de sua autoria."
      }
     ]
-   },
-   {
-    "tema": "Responsabilidade do fabricante por defeito",
-    "texto": "O fabricante tem que reparar os danos causados por defeitos de fabricação independentemente de culpa, a menos que prove que não colocou o produto no mercado, que o defeito inexiste ou culpa exclusiva do consumidor ou de terceiro.",
-    "citacoes": [
-     {
-      "artigo": "cdc:12",
-      "trecho": "O fabricante, o produtor, o construtor, nacional ou estrangeiro, e o importador respondem, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos decorrentes de projeto, fabricação, construção, montagem, fórmulas, manipulação, apresentação ou acondicionamento de seus produtos"
-     }
-    ]
    }
   ],
   "perguntas_ao_cliente": [
-   "Quando o cliente teve conhecimento do dano e de sua autoria?"
+   "Em qual data você teve conhecimento do dano e de sua autoria?"
   ],
   "sem_resposta": [],
   "problemas": []
  },
  "perguntas:35": {
   "versao_da_busca": "27da14b37c998538",
-  "versao": "e216599b20da9b7c",
+  "versao": "b6fe0f7dc611ff8c",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Pararam de fabricar meu fogão. Ainda são obrigados a ter peça de reposição?",
   "questoes": [
@@ -1899,39 +1854,44 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Peças após o fim da fabricação",
-    "texto": "Os fabricantes e importadores têm que manter a oferta de componentes de reposição após o encerramento da produção, devendo a disponibilidade durar por um período razoável de tempo.",
+    "tema": "Peças de reposição após fabricação",
+    "texto": "O fabricante ou importador deve manter a oferta de componentes e peças de reposição para o fogão por um período razoável de tempo após cessar a produção.",
     "citacoes": [
      {
       "artigo": "cdc:32",
-      "trecho": "Cessadas a produção ou importação, a oferta deverá ser mantida por período razoável de tempo"
+      "trecho": "Cessadas a produção ou importação, a oferta deverá ser mantida por período razoável de tempo, na forma da lei."
      }
     ]
    },
    {
     "tema": "Prazo para reclamar de defeito",
-    "texto": "O cliente pode reclamar de defeitos aparentes em até noventa dias para produtos duráveis, contados a partir da entrega efetiva do fogão.",
+    "texto": "O cliente pode reclamar de vícios no fogão em até noventa dias, contados a partir da entrega efetiva do produto. Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito.",
     "citacoes": [
      {
       "artigo": "cdc:26",
-      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis"
+      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis."
      },
      {
       "artigo": "cdc:26",
       "trecho": "Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto"
+     },
+     {
+      "artigo": "cdc:26",
+      "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito."
      }
     ]
    }
   ],
   "perguntas_ao_cliente": [
-   "Qual foi a data da entrega efetiva do fogão?"
+   "Qual foi a data da entrega efetiva do fogão?",
+   "O defeito apresentado é aparente ou oculto?"
   ],
   "sem_resposta": [],
   "problemas": []
  },
  "perguntas:36": {
   "versao_da_busca": "9e96edfd74098c21",
-  "versao": "93dad026b5e3cd71",
+  "versao": "401deb96b95300df",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "A companhia de água vive interrompendo o fornecimento. Ela é obrigada a manter o serviço?",
   "questoes": [
@@ -1956,12 +1916,12 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Fornecimento contínuo de água",
-    "texto": "A companhia de água tem que fornecer o serviço de forma contínua, pois os serviços públicos essenciais devem ser mantidos sem interrupção. Caso ocorra descumprimento, a empresa será compelida a cumprir a obrigação e a reparar os danos causados.",
+    "tema": "Fornecimento contínuo de serviço essencial",
+    "texto": "A companhia de água tem que fornecer o serviço de forma contínua, porque os serviços essenciais devem ser contínuos. Em caso de descumprimento, a empresa será compelida a cumprir a obrigação e a reparar os danos causados.",
     "citacoes": [
      {
       "artigo": "cdc:22",
-      "trecho": "quanto aos essenciais, contínuos."
+      "trecho": "quanto aos essenciais, contínuos"
      },
      {
       "artigo": "cdc:22",
@@ -1976,7 +1936,7 @@
  },
  "perguntas:37": {
   "versao_da_busca": "ef1ca2f5d200ec50",
-  "versao": "d1c9846ea9ca39cf",
+  "versao": "a82b1538d6498995",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O site da loja é obrigado a mostrar CNPJ e endereço?",
   "questoes": [
@@ -2001,12 +1961,12 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Obrigação de mostrar CNPJ e endereço",
-    "texto": "A loja virtual deve mostrar em local de destaque o seu nome, CNPJ e endereço físico ou eletrônico, porque os meios eletrônicos de oferta de consumo exigem essas informações. Depende de a empresa utilizar sítios eletrônicos para oferta ou conclusão de contratos.",
+    "tema": "CNPJ e endereço no site",
+    "texto": "A loja virtual tem que mostrar o número de inscrição no Cadastro Nacional de Pessoas Jurídicas e o endereço físico em local de destaque e de fácil visualização no site.",
     "citacoes": [
      {
       "artigo": "comercio-eletronico:2",
-      "trecho": "Os sítios eletrônicos ou demais meios eletrônicos utilizados para oferta ou conclusão de contrato de consumo devem disponibilizar, em local de destaque e de fácil visualização, as seguintes informações:"
+      "trecho": "número de inscrição do fornecedor, quando houver, no Cadastro Nacional de Pessoas Físicas ou no Cadastro Nacional de Pessoas Jurídicas do Ministério da Fazenda"
      },
      {
       "artigo": "comercio-eletronico:2",
@@ -2021,7 +1981,7 @@
  },
  "perguntas:38": {
   "versao_da_busca": "ca977425f7291fc4",
-  "versao": "83cfa1c4724d9258",
+  "versao": "94efef293c958d86",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Em que horário eu consigo falar com uma pessoa no telefone do SAC?",
   "questoes": [
@@ -2046,8 +2006,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Horário de atendimento humano no telefone",
-    "texto": "O atendimento humano por telefone deve ser prestado das oito às vinte horas, de forma ininterrupta, sete dias por semana. Esse atendimento pode ser precedido de menu eletrônico.",
+    "tema": "Horário de atendimento humano no SAC",
+    "texto": "O consumidor pode falar com um atendente humano no telefone do SAC no período das oito às vinte horas, de forma ininterrupta, sete dias por semana.",
     "citacoes": [
      {
       "artigo": "sac:14",
@@ -2062,7 +2022,7 @@
  },
  "perguntas:39": {
   "versao_da_busca": "a058f57c6c9a9402",
-  "versao": "829267dce6188654",
+  "versao": "137626a320232a0a",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "A ligação com o SAC caiu no meio. A empresa tem que me ligar de volta?",
   "questoes": [
@@ -2087,25 +2047,25 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Retorno de chamada após interrupção no SAC",
-    "texto": "O fornecedor deve retornar a chamada no prazo de até trezentos segundos quando ocorrer interrupção acidental do atendimento telefônico antes de sua conclusão. A empresa tem que considerar as informações já prestadas pelo consumidor e informar o protocolo anterior, se houver.",
+    "tema": "Retorno de ligação interrompida no SAC",
+    "texto": "A empresa tem que retornar a chamada em até trezentos segundos quando a ligação cai antes de terminar, aproveitando as informações já dadas e informando o protocolo anterior.",
     "citacoes": [
      {
       "artigo": "sac:14",
-      "trecho": "Na hipótese de interrupção acidental do atendimento telefônico realizado por pessoa humana antes de sua conclusão, o fornecedor deverá retornar a chamada no prazo de até trezentos segundos, considerar as informações já prestadas pelo consumidor e informar o número de protocolo anteriormente atribuído, quando houver."
+      "trecho": "o fornecedor deverá retornar a chamada no prazo de até trezentos segundos, considerar as informações já prestadas pelo consumidor e informar o número de protocolo anteriormente atribuído, quando houver"
      }
     ]
    }
   ],
   "perguntas_ao_cliente": [
-   "O atendimento telefônico que caiu estava sendo realizado por uma pessoa humana?"
+   "A ligação que caiu era com um atendente humano?"
   ],
   "sem_resposta": [],
   "problemas": []
  },
  "perguntas:40": {
   "versao_da_busca": "70371c8642c46283",
-  "versao": "dee58568ea4c094f",
+  "versao": "607f968c17ac6893",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Qual é o prazo pro SAC responder minha reclamação?",
   "questoes": [
@@ -2131,12 +2091,18 @@
   "afirmacoes": [
    {
     "tema": "Prazo de resposta do SAC",
-    "texto": "As demandas do consumidor que não sejam urgentes devem ser respondidas no prazo de até sete dias corridos, contado da data de seu registro. No caso de demanda relativa a serviço não solicitado ou cobrança indevida, a conclusão das providências deve ocorrer no prazo máximo de quarenta e oito horas.",
+    "texto": "O SAC tem o prazo de até sete dias corridos, contados da data de registro, para responder às demandas do consumidor que não sejam urgentes.",
     "citacoes": [
      {
       "artigo": "sac:21",
       "trecho": "As demandas do consumidor que não sejam urgentes serão respondidas no prazo de até sete dias corridos, contado da data de seu registro."
-     },
+     }
+    ]
+   },
+   {
+    "tema": "Prazo para cobrança indevida",
+    "texto": "O fornecedor deve concluir as demandas relativas a serviço não solicitado ou cobrança indevida no prazo máximo de quarenta e oito horas.",
+    "citacoes": [
      {
       "artigo": "sac:21",
       "trecho": "Diante de demanda relativa a serviço não solicitado ou cobrança indevida, o fornecedor deverá adotar providências imediatas para a suspensão do serviço ou da cobrança, de modo a assegurar a sua conclusão no prazo máximo de quarenta e oito horas."
@@ -2150,7 +2116,7 @@
  },
  "perguntas:41": {
   "versao_da_busca": "d6f5d078a62f1358",
-  "versao": "0db2666eedf91a23",
+  "versao": "62dd4810f63c6a30",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Por quanto tempo a empresa guarda a gravação da minha ligação pro SAC?",
   "questoes": [
@@ -2175,8 +2141,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Prazo de guarda de gravações",
-    "texto": "A empresa deve manter as gravações das chamadas telefônicas pelo período mínimo de noventa dias, contado da data do atendimento. O consumidor poderá requerer acesso a esse conteúdo durante este prazo.",
+    "tema": "Prazo de guarda de gravações do SAC",
+    "texto": "A empresa tem a obrigação de manter as gravações das chamadas telefônicas pelo período mínimo de noventa dias, contado da data do atendimento.",
     "citacoes": [
      {
       "artigo": "sac:19",
@@ -2191,7 +2157,7 @@
  },
  "perguntas:42": {
   "versao_da_busca": "e8c396cfc8c50fde",
-  "versao": "af45733b3354aca3",
+  "versao": "f43f5b9dbcfeb6a0",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O SAC pode cobrar pela ligação?",
   "questoes": [
@@ -2216,8 +2182,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Gratuidade do SAC",
-    "texto": "O SAC não pode cobrar pela ligação ou pelo atendimento, porque o acesso a todos os canais é gratuito e não acarreta qualquer ônus para o consumidor.",
+    "tema": "Gratuidade do atendimento pelo SAC",
+    "texto": "O SAC não pode cobrar pelo acesso ou pelas ligações, porque o serviço é gratuito e sem nenhum custo para o consumidor.",
     "citacoes": [
      {
       "artigo": "sac:8",
@@ -2232,7 +2198,7 @@
  },
  "perguntas:43": {
   "versao_da_busca": "f9d2cd10021564d4",
-  "versao": "1f9ffc58fb518eaf",
+  "versao": "8f90b437ade26ea4",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Contratei pelo aplicativo. A empresa pode me obrigar a cancelar só por telefone?",
   "questoes": [
@@ -2259,8 +2225,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Cancelamento por canal de contratação",
-    "texto": "O consumidor pode exigir o cancelamento pelo aplicativo, porque a empresa é obrigada a processar o pedido pelo mesmo meio utilizado na contratação, sendo vedada a exigência de outro canal.",
+    "tema": "Cancelamento pelo aplicativo",
+    "texto": "O cliente pode exigir o cancelamento do serviço pelo mesmo aplicativo usado na contratação, porque a empresa deve aceitar o pedido pelos mesmos meios disponibilizados para contratar, sendo vedada a exigência de outro canal.",
     "citacoes": [
      {
       "artigo": "sac:20",
@@ -2275,7 +2241,7 @@
  },
  "perguntas:44": {
   "versao_da_busca": "a63214d72283f763",
-  "versao": "d5e7449c264969ab",
+  "versao": "a86c799eb9f0f712",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O SAC pode ficar tocando propaganda enquanto eu espero?",
   "questoes": [
@@ -2300,12 +2266,12 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Propaganda no atendimento do SAC",
-    "texto": "O SAC deve abster-se de veicular qualquer tipo de propaganda, inclusive durante o tempo de espera na linha. A proibição de mensagens publicitárias vale para todas as etapas do atendimento.",
+    "tema": "Proibição de propaganda no SAC",
+    "texto": "O serviço de atendimento ao consumidor não pode veicular mensagens publicitárias em nenhuma etapa do atendimento, inclusive durante o tempo de espera.",
     "citacoes": [
      {
       "artigo": "sac:6",
-      "trecho": "a veiculação, em qualquer etapa do atendimento, inclusive durante o tempo de espera, de mensagens publicitárias nos canais do SAC"
+      "trecho": "a veiculação, em qualquer etapa do atendimento, inclusive durante o tempo de espera, de mensagens publicitárias nos canais do SAC;"
      }
     ]
    }
@@ -2316,7 +2282,7 @@
  },
  "perguntas:45": {
   "versao_da_busca": "8f586476c9f1a67d",
-  "versao": "c1257dc6fb43e16f",
+  "versao": "eb92f57634ec24a7",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Qual é o tempo máximo de espera pra falar com um atendente no telefone?",
   "questoes": [
@@ -2341,8 +2307,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Tempo máximo de espera no atendimento telefônico",
-    "texto": "O consumidor pode contar com o tempo máximo de espera de até vinte segundos para pelo menos oitenta por cento das demandas atendidas por pessoa humana, e até trezentos segundos para as demais. A regra não se aplica se houver norma específica de órgão regulador competente.",
+    "tema": "Tempo máximo de espera no telefone",
+    "texto": "O tempo máximo de espera para o contato direto com o atendente é de até vinte segundos para, no mínimo, oitenta por cento das demandas atendidas e de até trezentos segundos para as demais demandas.",
     "citacoes": [
      {
       "artigo": "sac:15",
@@ -2357,7 +2323,7 @@
  },
  "perguntas:46": {
   "versao_da_busca": "e318ada4ee8ff9db",
-  "versao": "602d0aab4bc955a3",
+  "versao": "6a12d055b4e4dd95",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Quantos dias a operadora tem pra concluir a portabilidade do meu número?",
   "questoes": [
@@ -2387,7 +2353,7 @@
  },
  "perguntas:47": {
   "versao_da_busca": "57435d49d1a4965e",
-  "versao": "6ac1cb168b88be41",
+  "versao": "ba8009d0afe34284",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Meu voo atrasou quatro horas. A companhia aérea tem que me dar hotel?",
   "questoes": [
@@ -2414,14 +2380,37 @@
    "cdc:18",
    "sac:20"
   ],
-  "afirmacoes": [],
+  "afirmacoes": [
+   {
+    "tema": "Obrigatoriedade da oferta veiculada",
+    "texto": "A companhia aérea deve cumprir o que foi anunciado, porque toda informação ou publicidade suficientemente precisa veiculada integra o contrato celebrado.",
+    "citacoes": [
+     {
+      "artigo": "cdc:30",
+      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
+     }
+    ]
+   },
+   {
+    "tema": "Responsabilidade por defeito no serviço",
+    "texto": "A empresa de serviços pode ter que reparar os prejuízos causados ao consumidor, pois responde independentemente da existência de culpa por defeitos relativos à prestação.",
+    "citacoes": [
+     {
+      "artigo": "cdc:14",
+      "trecho": "O fornecedor de serviços responde, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos relativos à prestação dos serviços, bem como por informações insuficientes ou inadequadas sobre sua fruição e riscos."
+     }
+    ]
+   }
+  ],
   "perguntas_ao_cliente": [],
-  "sem_resposta": [],
+  "sem_resposta": [
+   "A obrigatoriedade de fornecimento de hospedagem após atraso de voo."
+  ],
   "problemas": []
  },
  "perguntas:48": {
   "versao_da_busca": "8aaaa32f506399e8",
-  "versao": "fe53296974afd866",
+  "versao": "a3b8ad40b86a38dc",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Quantos quilos posso levar na bagagem de mão do avião?",
   "questoes": [
@@ -2451,7 +2440,7 @@
  },
  "perguntas:49": {
   "versao_da_busca": "793482cc9f0127d7",
-  "versao": "5f6207e326a7c145",
+  "versao": "1934f999582ce022",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Qual é a carência máxima do plano de saúde pra parto?",
   "questoes": [
@@ -2481,7 +2470,7 @@
  },
  "perguntas:50": {
   "versao_da_busca": "2dfe87d1f2b935e6",
-  "versao": "28fa552fec21f582",
+  "versao": "eda1e05a06e6678a",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Até que valor eu posso entrar no juizado especial sem advogado?",
   "questoes": [
@@ -2511,7 +2500,7 @@
  },
  "perguntas:51": {
   "versao_da_busca": "5e47fce02008cdd4",
-  "versao": "9b1eb04bcd140961",
+  "versao": "9d32c5484e4533d5",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Caí no golpe do Pix. Em quantos dias o banco analisa o pedido de devolução?",
   "questoes": [
@@ -2543,7 +2532,7 @@
  },
  "perguntas:52": {
   "versao_da_busca": "d08aafd7fe02c49c",
-  "versao": "6357438c2f17ee57",
+  "versao": "8e134cbe2776948a",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Qual é o teto de juros do rotativo do cartão de crédito?",
   "questoes": [
@@ -2573,7 +2562,7 @@
  },
  "perguntas:53": {
   "versao_da_busca": "a3db726ae3f00009",
-  "versao": "b566b9828866864d",
+  "versao": "443451f53f8ab4e5",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Quanto eu pago de imposto numa compra de site do exterior?",
   "questoes": [
@@ -2603,7 +2592,7 @@
  },
  "perguntas:54": {
   "versao_da_busca": "6e180cadffec353d",
-  "versao": "99ccfd85f69d290b",
+  "versao": "86f5dff6fdcc11d2",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Estudante paga meia-entrada no cinema?",
   "questoes": [
@@ -2633,7 +2622,7 @@
  },
  "perguntas:55": {
   "versao_da_busca": "431fdb105d5ae4af",
-  "versao": "f2a2acf5d40c7f4c",
+  "versao": "81be3aad5ae50914",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Qual é o telefone do Procon da minha cidade?",
   "questoes": [
@@ -2663,7 +2652,7 @@
  },
  "perguntas:56": {
   "versao_da_busca": "aa5f2c88657fb242",
-  "versao": "6d773b48d6f60d3d",
+  "versao": "d1d790e286f8ac2b",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Qual é o passo a passo pra registrar queixa no consumidor.gov.br?",
   "questoes": [
@@ -2693,7 +2682,7 @@
  },
  "perguntas:57": {
   "versao_da_busca": "f28371c606b4bea2",
-  "versao": "7f154d9ae6e87f8f",
+  "versao": "6ff48d4ec383b65b",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Por quantos anos preciso guardar conta de luz paga?",
   "questoes": [
@@ -2723,7 +2712,7 @@
  },
  "perguntas:58": {
   "versao_da_busca": "107151b42d61d0be",
-  "versao": "0c6ea181b9b378f5",
+  "versao": "c24326997e4dd194",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Com quantos dias de antecedência tenho que avisar o dono pra sair do apartamento alugado?",
   "questoes": [
@@ -2753,7 +2742,7 @@
  },
  "perguntas:59": {
   "versao_da_busca": "252248a5cb618e71",
-  "versao": "99ac32d38901cd24",
+  "versao": "42edbf6e3da9c11b",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Fui demitido sem justa causa. Qual é a multa sobre o FGTS?",
   "questoes": [
@@ -2783,7 +2772,7 @@
  },
  "perguntas:60": {
   "versao_da_busca": "72353d6f5bfceffc",
-  "versao": "31f26a3647fdb4be",
+  "versao": "3dc180cd1db95cfb",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Quantos pontos na carteira dá avançar o sinal vermelho?",
   "questoes": [
@@ -2813,7 +2802,7 @@
  },
  "perguntas-extras:1": {
   "versao_da_busca": "90c3d19b6c4918fd",
-  "versao": "9f7c2e5a8950c48a",
+  "versao": "173a4f64c74e66cf",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O que é o Código de Defesa do Consumidor (CDC)?",
   "questoes": [
@@ -2838,26 +2827,12 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Definição e natureza do código",
-    "texto": "O Código de Defesa do Consumidor estabelece normas de proteção e defesa que possuem caráter de ordem pública e de interesse social. A aplicação dessas regras fundamenta-se nos preceitos estabelecidos pela Constituição Federal.",
+    "tema": "Normas de proteção do consumidor",
+    "texto": "O Código de Defesa do Consumidor estabelece normas de proteção e defesa que possuem caráter de ordem pública e interesse social.",
     "citacoes": [
      {
       "artigo": "cdc:1",
       "trecho": "O presente código estabelece normas de proteção e defesa do consumidor, de ordem pública e interesse social"
-     }
-    ]
-   },
-   {
-    "tema": "Direitos básicos fundamentais do consumidor",
-    "texto": "O consumidor conta com direitos básicos garantidos pela lei, como a proteção da vida, da saúde e da segurança contra riscos de produtos e serviços. São asseguradas também a informação clara e a defesa contra práticas abusivas.",
-    "citacoes": [
-     {
-      "artigo": "cdc:6",
-      "trecho": "São direitos básicos do consumidor:"
-     },
-     {
-      "artigo": "cdc:6",
-      "trecho": "I - a proteção da vida, saúde e segurança contra os riscos provocados por práticas no fornecimento de produtos e serviços considerados perigosos ou nocivos;"
      }
     ]
    }
@@ -2868,7 +2843,7 @@
  },
  "perguntas-extras:2": {
   "versao_da_busca": "1931dcc0e7bd4936",
-  "versao": "dd2788f81dc7bc48",
+  "versao": "9e4e640b87ed56a5",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Quem é considerado consumidor segundo o CDC?",
   "questoes": [
@@ -2893,8 +2868,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Definição de consumidor",
-    "texto": "O cliente pode ser considerado consumidor se for pessoa física ou jurídica que adquire ou utiliza produto ou serviço como destinatário final.",
+    "tema": "Definição legal de consumidor",
+    "texto": "Toda pessoa física ou jurídica que adquire ou utiliza produto ou serviço como destinatário final é considerada consumidor.",
     "citacoes": [
      {
       "artigo": "cdc:2",
@@ -2903,8 +2878,8 @@
     ]
    },
    {
-    "tema": "Coletividade equiparada a consumidor",
-    "texto": "A coletividade de pessoas também pode se equiparar a consumidor, ainda que indetermináveis, caso haja intervindo nas relações de consumo.",
+    "tema": "Equiparação a consumidor",
+    "texto": "A coletividade de pessoas, ainda que indetermináveis, que haja intervindo nas relações de consumo também é equiparada a consumidor.",
     "citacoes": [
      {
       "artigo": "cdc:2",
@@ -2919,7 +2894,7 @@
  },
  "perguntas-extras:3": {
   "versao_da_busca": "87d5e321f6a2d612",
-  "versao": "c447ff128bc908de",
+  "versao": "5524862fd9a1b03c",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Quem é considerado fornecedor?",
   "questoes": [
@@ -2944,8 +2919,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Definição de fornecedor",
-    "texto": "Qualquer pessoa física ou jurídica, pública ou privada, nacional ou estrangeira, além de entes despersonalizados, é considerada fornecedor quando desenvolve atividades ligadas a produtos ou serviços. Depende de a atuação envolver a produção, comercialização ou prestação de serviços no mercado de consumo.",
+    "tema": "Conceito de fornecedor",
+    "texto": "É considerado fornecedor toda pessoa física ou jurídica, pública ou privada, nacional ou estrangeira, bem como os entes despersonalizados, que desenvolvem atividade de produção, montagem, criação, construção, transformação, importação, exportação, distribuição ou comercialização de produtos ou prestação de serviços.",
     "citacoes": [
      {
       "artigo": "cdc:3",
@@ -2960,7 +2935,7 @@
  },
  "perguntas-extras:4": {
   "versao_da_busca": "b77cf3a8814ee511",
-  "versao": "81c6ecea70830187",
+  "versao": "a9e48bc7c4ecaa49",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Qual é o principal objetivo do Código de Defesa do Consumidor?",
   "questoes": [
@@ -2986,15 +2961,11 @@
   "afirmacoes": [
    {
     "tema": "Objetivo do Código de Defesa do Consumidor",
-    "texto": "O código estabelece normas de proteção e defesa do consumidor, visando atender as necessidades dos consumidores e garantir harmonia nas relações de consumo.",
+    "texto": "O código estabelece normas de proteção e defesa do consumidor, com caráter de ordem pública e interesse social.",
     "citacoes": [
      {
       "artigo": "cdc:1",
-      "trecho": "O presente código estabelece normas de proteção e defesa do consumidor"
-     },
-     {
-      "artigo": "cdc:4",
-      "trecho": "A Política Nacional das Relações de Consumo tem por objetivo o atendimento das necessidades dos consumidores"
+      "trecho": "estabelece normas de proteção e defesa do consumidor, de ordem pública e interesse social"
      }
     ]
    }
@@ -3005,7 +2976,7 @@
  },
  "perguntas-extras:5": {
   "versao_da_busca": "da327466dffc7669",
-  "versao": "49bc1c084e2c9a80",
+  "versao": "d7321cc47069b134",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O consumidor tem direito de trocar um produto sem defeito simplesmente porque não gostou?",
   "questoes": [
@@ -3028,14 +2999,25 @@
    "sac:20",
    "comercio-eletronico:4"
   ],
-  "afirmacoes": [],
+  "afirmacoes": [
+   {
+    "tema": "Arrependimento em compra em loja física",
+    "texto": "O consumidor não tem direito de desistir de compra feita em loja física apenas por arrependimento, porque o prazo de reflexão vale apenas para compras fora do estabelecimento comercial.",
+    "citacoes": [
+     {
+      "artigo": "cdc:49",
+      "trecho": "sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial"
+     }
+    ]
+   }
+  ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
   "problemas": []
  },
  "perguntas-extras:6": {
   "versao_da_busca": "453e8d6b64ea6fbb",
-  "versao": "82859865ece07fc3",
+  "versao": "87e10ded0a42e423",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Qual é o prazo para reclamar de um produto com defeito não aparente (vício oculto)?",
   "questoes": [
@@ -3062,20 +3044,22 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Prazo para reclamar de vício oculto",
-    "texto": "O consumidor pode reclamar de vício oculto em trinta dias para produtos não duráveis ou noventa dias para produtos duráveis, porque o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito. Depende de o produto ser durável ou não durável.",
+    "tema": "Início do prazo para vício oculto",
+    "texto": "O cliente pode reclamar do vício oculto a partir do momento em que o defeito ficar evidenciado.",
     "citacoes": [
      {
       "artigo": "cdc:26",
-      "trecho": "trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis"
-     },
-     {
-      "artigo": "cdc:26",
-      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis"
-     },
-     {
-      "artigo": "cdc:26",
       "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito."
+     }
+    ]
+   },
+   {
+    "tema": "Prazos de decadência",
+    "texto": "O cliente tem o prazo de noventa dias tratando-se de fornecimento de serviço e de produtos duráveis.",
+    "citacoes": [
+     {
+      "artigo": "cdc:26",
+      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis."
      }
     ]
    }
@@ -3086,7 +3070,7 @@
  },
  "perguntas-extras:7": {
   "versao_da_busca": "ca79dc8a340c528f",
-  "versao": "b72653c89ad624f7",
+  "versao": "ae63bc7e9bc24a12",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Em compras realizadas pela internet, quantos dias o consumidor tem para desistir da compra?",
   "questoes": [
@@ -3111,16 +3095,12 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Prazo de desistência",
-    "texto": "O consumidor pode desistir de uma compra feita pela internet no prazo de 7 dias contados da assinatura ou do recebimento do produto ou serviço. Os valores pagos devem ser devolvidos de imediato e atualizados monetariamente.",
+    "tema": "Prazo de arrependimento",
+    "texto": "O consumidor pode desistir da compra feita pela internet no prazo de 7 dias contados a partir da assinatura ou do recebimento do produto ou serviço.",
     "citacoes": [
      {
       "artigo": "cdc:49",
       "trecho": "no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço"
-     },
-     {
-      "artigo": "cdc:49",
-      "trecho": "os valores eventualmente pagos, a qualquer título, durante o prazo de reflexão, serão devolvidos, de imediato, monetariamente atualizados."
      }
     ]
    }
@@ -3131,7 +3111,7 @@
  },
  "perguntas-extras:8": {
   "versao_da_busca": "54ae0b46326f3add",
-  "versao": "92139d97742a7ccd",
+  "versao": "144d3c2322435657",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O que é venda casada? Ela é permitida?",
   "questoes": [
@@ -3157,8 +3137,12 @@
   "afirmacoes": [
    {
     "tema": "Proibição da venda casada",
-    "texto": "A venda casada é proibida e considerada uma prática abusiva quando o fornecedor obriga a compra de um item para conseguir outro. Dessa forma, a empresa não pode condicionar o fornecimento de um produto ou serviço à aquisição de outro.",
+    "texto": "O fornecedor deve abster-se de condicionar a compra de um item à de outro, pois essa exigência é proibida por ser classificada como uma conduta abusiva.",
     "citacoes": [
+     {
+      "artigo": "cdc:39",
+      "trecho": "É vedado ao fornecedor de produtos ou serviços, dentre outras práticas abusivas:"
+     },
      {
       "artigo": "cdc:39",
       "trecho": "condicionar o fornecimento de produto ou de serviço ao fornecimento de outro produto ou serviço"
@@ -3172,7 +3156,7 @@
  },
  "perguntas-extras:9": {
   "versao_da_busca": "b7ae306024220f24",
-  "versao": "611ba052daf8d260",
+  "versao": "d2e4d802477f799d",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Uma loja pode se recusar a trocar um produto que apresentou defeito?",
   "questoes": [
@@ -3199,27 +3183,23 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Substituição por defeito",
-    "texto": "O cliente pode exigir a substituição do produto se o fornecedor não sanar o defeito no prazo máximo de trinta dias. A responsabilidade é solidária entre os fornecedores por vícios que tornem o produto impróprio.",
+    "tema": "Troca de produto com defeito",
+    "texto": "A loja não pode se recusar a resolver o problema se o vício não for sanado no prazo máximo de trinta dias, podendo o consumidor exigir a substituição do produto por outro da mesma espécie, a restituição imediata da quantia paga ou o abatimento proporcional do preço.",
     "citacoes": [
      {
       "artigo": "cdc:18",
-      "trecho": "Os fornecedores de produtos de consumo duráveis ou não duráveis respondem solidariamente pelos vícios de qualidade ou quantidade que os tornem impróprios ou inadequados ao consumo"
+      "trecho": "Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha:"
      },
      {
       "artigo": "cdc:18",
-      "trecho": "Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha: I - a substituição do produto por outro da mesma espécie, em perfeitas condições de uso;"
+      "trecho": "I - a substituição do produto por outro da mesma espécie, em perfeitas condições de uso;"
      }
     ]
    },
    {
-    "tema": "Prazo para reclamar",
-    "texto": "O direito de reclamar de vícios aparentes caduca em trinta dias para produtos não duráveis e noventa dias para produtos duráveis, contados a partir da entrega efetiva. Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito.",
+    "tema": "Prazo para reclamar de vício",
+    "texto": "O cliente pode reclamar de vícios aparentes em trinta dias para produtos não duráveis e noventa dias para produtos duráveis, contados a partir da entrega efetiva, e no caso de vício oculto o prazo inicia-se quando o defeito ficar evidenciado.",
     "citacoes": [
-     {
-      "artigo": "cdc:26",
-      "trecho": "O direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em:"
-     },
      {
       "artigo": "cdc:26",
       "trecho": "I - trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis;"
@@ -3230,11 +3210,11 @@
      },
      {
       "artigo": "cdc:26",
-      "trecho": "§ 1º Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços."
+      "trecho": "Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços."
      },
      {
       "artigo": "cdc:26",
-      "trecho": "§ 3º Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito."
+      "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito."
      }
     ]
    }
@@ -3245,7 +3225,7 @@
  },
  "perguntas-extras:10": {
   "versao_da_busca": "ab443780e967c3f2",
-  "versao": "9f700e98507cc1bd",
+  "versao": "85674cc9fc750ba1",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O que acontece quando um produto apresenta defeito e não é consertado no prazo legal?",
   "questoes": [
@@ -3272,38 +3252,22 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Direitos pelo defeito não consertado",
-    "texto": "O consumidor pode exigir a substituição do produto, a restituição imediata do dinheiro atualizado ou o abatimento proporcional do preço, porque o fornecedor tem o prazo máximo de trinta dias para sanar o vício. Depende de o defeito não ser resolvido nesse período.",
+    "tema": "Direitos por vício não sanado no prazo",
+    "texto": "O consumidor pode exigir a substituição do produto por outro da mesma espécie em perfeitas condições, a restituição imediata da quantia paga atualizada ou o abatimento proporcional do preço, porque o vício não foi sanado no prazo máximo de trinta dias.",
     "citacoes": [
      {
       "artigo": "cdc:18",
       "trecho": "Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha:"
-     },
-     {
-      "artigo": "cdc:18",
-      "trecho": "a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos;"
      }
     ]
    },
    {
-    "tema": "Prazo para reclamar do defeito",
-    "texto": "O cliente pode reclamar de vícios aparentes em até trinta dias para produtos não duráveis e noventa dias para duráveis, contados a partir da entrega efetiva. Se o vício for oculto, o prazo começa no momento em que o defeito ficar evidenciado.",
+    "tema": "Prazo decadencial para reclamação",
+    "texto": "O direito de reclamar caduca em trinta dias para produtos não duráveis e em noventa dias para produtos duráveis, contados a partir da entrega efetiva ou no momento em que o vício oculto ficar evidenciado.",
     "citacoes": [
      {
       "artigo": "cdc:26",
-      "trecho": "trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis;"
-     },
-     {
-      "artigo": "cdc:26",
-      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis."
-     },
-     {
-      "artigo": "cdc:26",
-      "trecho": "Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços."
-     },
-     {
-      "artigo": "cdc:26",
-      "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito."
+      "trecho": "O direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em:"
      }
     ]
    }
@@ -3314,7 +3278,7 @@
  },
  "perguntas-extras:11": {
   "versao_da_busca": "58767d69eb05d56e",
-  "versao": "dbd129e0b4c8858d",
+  "versao": "7d4729f53b99abb0",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O consumidor pode exigir nota fiscal ao realizar uma compra?",
   "questoes": [
@@ -3344,7 +3308,7 @@
  },
  "perguntas-extras:12": {
   "versao_da_busca": "1a2fff10c757a711",
-  "versao": "4da4a6d74537fc20",
+  "versao": "4d006c74395e4f14",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Uma empresa pode divulgar o preço de um produto e cobrar outro no caixa?",
   "questoes": [
@@ -3371,8 +3335,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Obrigatoriedade da oferta e preço anunciado",
-    "texto": "O consumidor pode exigir o cumprimento forçado da oferta caso a empresa cobre um valor diferente no caixa, porque a publicidade suficientemente precisa obriga o fornecedor. Como alternativa, o cliente pode aceitar outro produto equivalente ou rescindir o contrato com direito à restituição da quantia e perdas e danos.",
+    "tema": "Preço anunciado e vinculação da oferta",
+    "texto": "O consumidor pode exigir o cumprimento forçado da obrigação, aceitar produto equivalente ou rescindir o contrato com direito à restituição, porque a informação ou publicidade veiculada obriga o fornecedor e integra o contrato.",
     "citacoes": [
      {
       "artigo": "cdc:30",
@@ -3381,6 +3345,10 @@
      {
       "artigo": "cdc:35",
       "trecho": "Se o fornecedor de produtos ou serviços recusar cumprimento à oferta, apresentação ou publicidade, o consumidor poderá, alternativamente e à sua livre escolha:"
+     },
+     {
+      "artigo": "cdc:35",
+      "trecho": "I - exigir o cumprimento forçado da obrigação, nos termos da oferta, apresentação ou publicidade;"
      }
     ]
    }
@@ -3391,7 +3359,7 @@
  },
  "perguntas-extras:13": {
   "versao_da_busca": "a5cc5b3a44bd06c3",
-  "versao": "5e6edd3d3cda11f1",
+  "versao": "a62f03d333449f29",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O que é propaganda enganosa?",
   "questoes": [
@@ -3418,18 +3386,22 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Configuração da publicidade enganosa",
-    "texto": "A publicidade enganosa é qualquer comunicação publicitária inteira ou parcialmente falsa, ou mesmo por omissão, que seja capaz de induzir o consumidor em erro sobre preço, qualidade ou outras características do produto ou serviço.",
+    "tema": "Definição de publicidade enganosa",
+    "texto": "É considerada enganosa qualquer informação publicitária inteira ou parcialmente falsa ou que omita dados essenciais, sendo capaz de induzir o consumidor em erro sobre características, preço ou qualidade.",
     "citacoes": [
      {
       "artigo": "cdc:37",
       "trecho": "É enganosa qualquer modalidade de informação ou comunicação de caráter publicitário, inteira ou parcialmente falsa, ou, por qualquer outro modo, mesmo por omissão, capaz de induzir em erro o consumidor a respeito da natureza, características, qualidade, quantidade, propriedades, origem, preço e quaisquer outros dados sobre produtos e serviços."
+     },
+     {
+      "artigo": "cdc:37",
+      "trecho": "Para os efeitos deste código, a publicidade é enganosa por omissão quando deixar de informar sobre dado essencial do produto ou serviço."
      }
     ]
    },
    {
     "tema": "Obrigatoriedade da oferta",
-    "texto": "A informação ou publicidade suficientemente precisa veiculada por qualquer meio obriga o fornecedor e passa a integrar o contrato que vier a ser celebrado.",
+    "texto": "Toda informação ou publicidade suficientemente precisa veiculada por qualquer meio obriga o fornecedor e passa a integrar o contrato que for celebrado.",
     "citacoes": [
      {
       "artigo": "cdc:30",
@@ -3444,7 +3416,7 @@
  },
  "perguntas-extras:14": {
   "versao_da_busca": "648e4e5f32cdb946",
-  "versao": "06e9e7ee95d85e63",
+  "versao": "b14f4a07b9426b68",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "O consumidor pode ser cobrado por uma dívida que já pagou?",
   "questoes": [
@@ -3471,8 +3443,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Cobrança indevida e devolução em dobro",
-    "texto": "O consumidor cobrado indevidamente por uma dívida já paga tem direito à devolução em dobro do valor pago a mais, com correção monetária e juros legais, a menos que ocorra engano justificável.",
+    "tema": "Restituição em dobro de cobrança indevida",
+    "texto": "O consumidor cobrado em quantia indevida pode exigir a devolução em dobro do valor pago em excesso, com correção monetária e juros legais, a menos que ocorra engano justificável.",
     "citacoes": [
      {
       "artigo": "cdc:42",
@@ -3487,7 +3459,7 @@
  },
  "perguntas-extras:15": {
   "versao_da_busca": "45c7f04e23c5eaa3",
-  "versao": "151f31e85211694b",
+  "versao": "329ebd0e084f2500",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Qual órgão pode ajudar o consumidor a resolver problemas com empresas?",
   "questoes": [
@@ -3513,11 +3485,21 @@
   "afirmacoes": [
    {
     "tema": "Órgãos de defesa do consumidor",
-    "texto": "O consumidor pode buscar atendimento nos órgãos federais, estaduais, distritais e municipais e nas entidades privadas, porque integram o Sistema Nacional de Defesa do Consumidor.",
+    "texto": "O consumidor pode contar com órgãos federais, estaduais, distritais, municipais e entidades privadas para solucionar problemas, pois eles integram a rede de proteção.",
     "citacoes": [
      {
       "artigo": "cdc:105",
       "trecho": "Integram o Sistema Nacional de Defesa do Consumidor (SNDC) os órgãos federais, estaduais, do Distrito Federal e municipais e as entidades privadas de defesa do consumidor."
+     }
+    ]
+   },
+   {
+    "tema": "Instâncias de apoio ao consumidor",
+    "texto": "O poder público disponibiliza instrumentos como Promotorias de Justiça de Defesa do Consumidor e Juizados Especiais para a solução de litígios.",
+    "citacoes": [
+     {
+      "artigo": "cdc:5",
+      "trecho": "instituição de Promotorias de Justiça de Defesa do Consumidor, no âmbito do Ministério Público;"
      }
     ]
    }
@@ -5388,7 +5370,7 @@
  },
  "casos-novos:1": {
   "versao_da_busca": "58beac4037cd5f16",
-  "versao": "db13372a7a39d18f",
+  "versao": "84d7e577a6fe5a9b",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Doutor, tenho uma conta no Banco Sul desde 2023. Abri a conta pelo aplicativo porque precisava receber meu salário e, na época, me disseram que não teria tarifa de manutenção.\nSó que, desde março de 2026, começaram a descontar R$ 42,90 por mês com a descrição 'Pacote Premium de Serviços'.\nNo dia 10 de abril, fui até uma agência e pedi explicações. A atendente disse que eu tinha contratado esse pacote pelo aplicativo, mas não conseguiu mostrar nenhum documento ou gravação autorizando a contratação.\nPedi o cancelamento e o banco cancelou, mas se recusou a devolver os valores anteriores, que já somam R$ 429,00.\nTenho os extratos desde o primeiro desconto. Queria saber como resolver isso.",
   "questoes": [
@@ -5419,12 +5401,12 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Cobrança de serviço não solicitado",
-    "texto": "O banco não pode cobrar por tarifas de serviços não solicitados pelo cliente, pois tais serviços equiparam-se a amostras grátis e não geram obrigação de pagamento. A regra depende de o banco não possuir comprovação de que o pacote foi autorizado.",
+    "tema": "Serviços bancários não solicitados",
+    "texto": "O Banco Sul não pode cobrar por serviços não contratados, porque fornecer qualquer serviço sem solicitação prévia equipara-se à amostra grátis, inexistindo obrigação de pagamento.",
     "citacoes": [
      {
       "artigo": "cdc:39",
-      "trecho": "enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, ou fornecer qualquer serviço"
+      "trecho": "enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, ou fornecer qualquer serviço;"
      },
      {
       "artigo": "cdc:39",
@@ -5433,8 +5415,8 @@
     ]
    },
    {
-    "tema": "Restituição em dobro de valores indevidos",
-    "texto": "O cliente pode exigir a restituição dos valores pagos indevidamente em dobro, acrescida de correção monetária e juros legais, por ter sido cobrado por quantia indevida. A devolução em dobro é afastada apenas em caso de engano justificável por parte do fornecedor.",
+    "tema": "Restituição em dobro",
+    "texto": "O cliente pode exigir a restituição em dobro dos R$ 429,00 pagos indevidamente, porque o consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, salvo hipótese de engano justificável.",
     "citacoes": [
      {
       "artigo": "cdc:42",
@@ -5443,15 +5425,13 @@
     ]
    }
   ],
-  "perguntas_ao_cliente": [
-   "O banco apresentou alguma justificativa por escrito para o erro na cobrança das tarifas?"
-  ],
+  "perguntas_ao_cliente": [],
   "sem_resposta": [],
   "problemas": []
  },
  "casos-novos:2": {
   "versao_da_busca": "15dd347fe5f6047c",
-  "versao": "90b6b4826bb11862",
+  "versao": "aa47087fc4a1e7ef",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Doutor, no dia 17 de novembro de 2026, recebi uma ligação de uma pessoa que se identificou como funcionário do setor de segurança do meu banco.\nEla sabia meu nome completo, os quatro últimos números do meu cartão e até o valor da última compra que eu tinha feito.\nDisse que havia uma tentativa de invasão na minha conta e que eu precisava fazer alguns procedimentos para bloquear o acesso.\nDurante a ligação, acabei realizando duas transferências via Pix, uma de R$ 3.800,00 e outra de R$ 2.200,00, para uma conta que a pessoa informou como sendo de segurança.\nQuando percebi que tinha caído num golpe, liguei para o banco imediatamente, cerca de 15 minutos depois.\nO banco abriu uma contestação, mas depois informou que não poderia devolver o dinheiro porque as transferências foram realizadas com minha senha pessoal.\nFiz boletim de ocorrência e tenho o número do protocolo. O banco realmente não tem nenhuma responsabilidade?",
   "questoes": [
@@ -5482,8 +5462,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Responsabilidade civil por falha de segurança",
-    "texto": "O banco pode ter que reparar o dano causado pela fraude, porque responde independentemente de culpa pelos defeitos relativos à prestação dos serviços. A responsabilidade só é afastada se o fornecedor provar que o defeito não existe ou que houve culpa exclusiva do consumidor ou de terceiro.",
+    "tema": "Responsabilidade civil por fraude bancária",
+    "texto": "O banco pode ter que reparar os danos causados por falhas na prestação dos serviços, respondendo independentemente da existência de culpa, a menos que comprove a culpa exclusiva do consumidor ou de terceiro.",
     "citacoes": [
      {
       "artigo": "cdc:14",
@@ -5491,22 +5471,18 @@
      },
      {
       "artigo": "cdc:14",
-      "trecho": "O fornecedor de serviços só não será responsabilizado quando provar:"
+      "trecho": "O fornecedor de serviços só não será responsabilizado quando provar: I - que, tendo prestado o serviço, o defeito inexiste; II - a culpa exclusiva do consumidor ou de terceiro."
      }
     ]
    }
   ],
-  "perguntas_ao_cliente": [
-   "O banco apontou em sua resposta formal alguma falha específica de segurança nos seus sistemas no momento das transferências?"
-  ],
-  "sem_resposta": [
-   "O direito à repetição do indébito por valores cobrados a maior em dívidas."
-  ],
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [],
   "problemas": []
  },
  "casos-novos:3": {
   "versao_da_busca": "68441918992a541a",
-  "versao": "f2836012ec3a3cf8",
+  "versao": "81f38435dd4b2f4e",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Eu tinha uma fatura de cartão de crédito de R$ 2.400,00 com vencimento em 8 de setembro de 2026.\nNo dia do vencimento, fiz um pagamento de R$ 2.000,00 pelo aplicativo e achei que o restante ficaria para a próxima fatura.\nSó que, em outubro, percebi que o banco tinha colocado os R$ 400,00 restantes em um parcelamento automático de 12 vezes, com juros, e o valor total passou de R$ 980,00.\nEntrei em contato e a atendente disse que o procedimento era automático e estava previsto no contrato.\nEu não recebi nenhuma explicação antes da contratação desse parcelamento e não concordei com as condições.\nAgora minha fatura está muito mais alta do que eu esperava.",
   "questoes": [
@@ -5541,66 +5517,57 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Conhecimento prévio e obrigatoriedade do contrato",
-    "texto": "O banco não pode obrigar o cliente ao parcelamento automático se não foi dada a oportunidade de tomar conhecimento prévio do conteúdo. Depende de o contrato ter sido redigido de modo a dificultar a compreensão ou omitido o acesso prévio.",
+    "tema": "Conhecimento prévio do contrato",
+    "texto": "O banco não obriga o cliente ao parcelamento se não foi dada a oportunidade de tomar conhecimento prévio do seu conteúdo.",
     "citacoes": [
      {
       "artigo": "cdc:46",
-      "trecho": "não obrigarão os consumidores, se não lhes for dada a oportunidade de tomar conhecimento prévio de seu conteúdo"
+      "trecho": "Os contratos que regulam as relações de consumo não obrigarão os consumidores, se não lhes for dada a oportunidade de tomar conhecimento prévio de seu conteúdo"
      }
     ]
    },
    {
-    "tema": "Informações prévias sobre operações de crédito",
-    "texto": "O banco tem o dever de informar prévia e adequadamente sobre juros e acréscimos antes de conceder crédito ou financiamento. Depende de o fornecedor não ter prestado essas informações obrigatórias antes da operação.",
+    "tema": "Informações sobre juros do crédito",
+    "texto": "A instituição financeira deve informar previamente sobre o montante dos juros e a soma total a pagar no financiamento.",
     "citacoes": [
      {
       "artigo": "cdc:52",
-      "trecho": "o fornecedor deverá, entre outros requisitos, informá-lo prévia e adequadamente sobre"
+      "trecho": "montante dos juros de mora e da taxa efetiva anual de juros;"
      }
     ]
    },
    {
-    "tema": "Vedação a serviços não solicitados",
-    "texto": "O fornecedor não pode realizar serviços sem solicitação prévia, sendo tal prática equiparada a amostras grátis sem obrigação de pagamento. Depende de o parcelamento ter sido ativado sem pedido expresso do cliente.",
+    "tema": "Serviço sem solicitação prévia",
+    "texto": "O cliente não tem obrigação de pagar por serviços fornecidos sem solicitação prévia, que se equiparam a amostras grátis.",
     "citacoes": [
      {
       "artigo": "cdc:39",
-      "trecho": "enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, ou fornecer qualquer serviço"
+      "trecho": "Os serviços prestados e os produtos remetidos ou entregues ao consumidor, na hipótese prevista no inciso III, equiparam-se às amostras grátis, inexistindo obrigação de pagamento."
      }
     ]
    },
    {
-    "tema": "Repetição de indébito em dobro",
-    "texto": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito em dobro, acrescido de correção monetária e juros legais. Depende de não se configurar a hipótese de engano justificável pela instituição.",
+    "tema": "Devolução em dobro de cobrança indevida",
+    "texto": "O consumidor cobrado em quantia indevida tem direito à devolução em dobro do que pagou em excesso, salvo hipótese de engano justificável.",
     "citacoes": [
      {
       "artigo": "cdc:42",
       "trecho": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável."
      }
     ]
-   },
-   {
-    "tema": "Nulidade de cláusulas abusivas",
-    "texto": "As cláusulas contratuais que coloquem o consumidor em desvantagem exagerada são nulas de pleno direito. Depende de a regra de parcelamento automático gerar onerosidade excessiva incompatível com a boa-fé.",
-    "citacoes": [
-     {
-      "artigo": "cdc:51",
-      "trecho": "estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada, ou sejam incompatíveis com a boa-fé ou a eqüidade"
-     }
-    ]
    }
   ],
   "perguntas_ao_cliente": [
-   "O cliente possui o comprovante do pagamento de R$ 2.000,00 realizado no dia 8 de setembro de 2026?",
-   "O banco enviou extrato ou comunicação prévia detalhando as condições do parcelamento antes de outubro?"
+   "O cliente já efetuou o pagamento dos valores cobrados a mais no parcelamento automático?"
   ],
-  "sem_resposta": [],
+  "sem_resposta": [
+   "A regra específica sobre o parcelamento automático de saldo de fatura de cartão de crédito."
+  ],
   "problemas": []
  },
  "casos-novos:4": {
   "versao_da_busca": "999c5358d32037cc",
-  "versao": "11c6753f73ea3a89",
+  "versao": "12cdba10b46e3bdf",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Doutor, viajei com minha esposa no dia 3 de outubro de 2026. Nosso voo saiu de Porto Alegre com conexão em São Paulo e destino final em Recife.\nQuando chegamos, percebemos que uma das malas não apareceu na esteira.\nFizemos o registro no balcão da companhia e recebemos um protocolo. A mala só foi entregue na nossa hospedagem quatro dias depois.\nDurante esse período, precisei comprar roupas, produtos de higiene e alguns medicamentos. Gastei aproximadamente R$ 1.350,00.\nQuando pedi o reembolso, a companhia ofereceu apenas R$ 300,00 e disse que não pagaria mais porque a mala foi localizada.\nTambém perdi um passeio que já estava pago porque precisei ficar disponível para receber a bagagem.\nTenho comprovantes de todas as despesas e documentos da viagem.",
   "questoes": [
@@ -5631,22 +5598,18 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Reparação por falha no serviço",
-    "texto": "A companhia aérea deve reparar os danos causados pelo extravio da bagagem e pela perda do passeio, pois responde independentemente de culpa por defeitos na prestação dos serviços. A empresa só não será responsabilizada se provar que o defeito não existe ou que houve culpa exclusiva do consumidor ou de terceiro.",
+    "tema": "Reparação por defeito na prestação do serviço",
+    "texto": "A companhia aérea deve reparar os prejuízos causados pela demora na entrega da bagagem independentemente de culpa, pois o fornecedor responde pelos defeitos na prestação dos serviços.",
     "citacoes": [
      {
       "artigo": "cdc:14",
       "trecho": "O fornecedor de serviços responde, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos relativos à prestação dos serviços"
-     },
-     {
-      "artigo": "cdc:14",
-      "trecho": "O fornecedor de serviços só não será responsabilizado quando provar: I - que, tendo prestado o serviço, o defeito inexiste; II - a culpa exclusiva do consumidor ou de terceiro."
      }
     ]
    },
    {
-    "tema": "Obrigatoriedade da oferta veiculada",
-    "texto": "A empresa fica vinculada a toda informação ou publicidade suficientemente precisa que tenha divulgado, sendo integrada ao contrato celebrado.",
+    "tema": "Obrigatoriedade de informação e publicidade",
+    "texto": "A empresa fica vinculada a toda informação ou publicidade suficientemente precisa que veicular, integrando o contrato que for celebrado.",
     "citacoes": [
      {
       "artigo": "cdc:30",
@@ -5655,15 +5618,13 @@
     ]
    }
   ],
-  "perguntas_ao_cliente": [
-   "O passeio perdido foi contratado diretamente com a companhia aérea ou com outro prestador de serviços?"
-  ],
+  "perguntas_ao_cliente": [],
   "sem_resposta": [],
   "problemas": []
  },
  "casos-novos:5": {
   "versao_da_busca": "6bb44007b544cf44",
-  "versao": "32fb163e019492bd",
+  "versao": "511213b85dd343ee",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Fiz uma reserva de hotel em Gramado no dia 12 de julho de 2026, para passar o Natal com minha família, entre os dias 23 e 27 de dezembro.\nPaguei R$ 3.200,00 antecipadamente pelo site do próprio hotel.\nNo dia 22 de dezembro, quando já estávamos organizando a viagem, recebi um e-mail informando que minha reserva tinha sido cancelada por um erro no sistema.\nLiguei para o hotel e disseram que não tinham mais quartos disponíveis, mas que poderiam devolver o dinheiro em até 20 dias úteis.\nO problema é que, naquela época, outros hotéis estavam cobrando mais de R$ 5.000,00 pelo mesmo período.\nAcabei pagando R$ 5.600,00 em outro estabelecimento para não perder a viagem.\nA empresa disse que o cancelamento foi um erro operacional e que não poderia fazer nada além de devolver o valor original.",
   "questoes": [
@@ -5695,7 +5656,7 @@
   "afirmacoes": [
    {
     "tema": "Rescisão e perdas e danos",
-    "texto": "O cliente pode rescindir o contrato e exigir a restituição monetariamente atualizada dos R$ 3.200,00 pagos, além de perdas e danos, porque o hotel recusou o cumprimento da oferta ao cancelar a reserva na véspera. Depende de o cliente optar por essa alternativa em vez do cumprimento forçado.",
+    "texto": "O consumidor pode rescindir o contrato e exigir a restituição dos R$ 3.200,00 pagos, monetariamente atualizados, além de perdas e danos, porque o hotel recusou o cumprimento da reserva.",
     "citacoes": [
      {
       "artigo": "cdc:35",
@@ -5705,7 +5666,7 @@
    },
    {
     "tema": "Obrigatoriedade da oferta",
-    "texto": "O hotel deve cumprir os termos da reserva feita pelo site, pois toda informação veiculada obriga o fornecedor e integra o contrato celebrado. Depende de a oferta ter sido suficientemente precisa.",
+    "texto": "A oferta veiculada obriga o hotel e integra o contrato celebrado para a hospedagem em Gramado.",
     "citacoes": [
      {
       "artigo": "cdc:30",
@@ -5714,36 +5675,25 @@
     ]
    },
    {
-    "tema": "Responsabilidade por defeito no serviço",
-    "texto": "O cliente pode exigir a reparação dos prejuízos causados pelo cancelamento, pois o fornecedor de serviços responde independentemente de culpa pelos defeitos relativos à prestação. Depende de o erro operacional no sistema caracterizar defeito no serviço.",
+    "tema": "Responsabilidade por defeito",
+    "texto": "O hotel responde independentemente de culpa pelos danos causados pelo erro operacional no cancelamento da reserva.",
     "citacoes": [
      {
       "artigo": "cdc:14",
       "trecho": "O fornecedor de serviços responde, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos relativos à prestação dos serviços"
      }
     ]
-   },
-   {
-    "tema": "Restituição imediata do valor",
-    "texto": "O cliente pode exigir a restituição imediata da quantia paga de R$ 3.200,00, monetariamente atualizada, sem prejuízo de eventuais perdas e danos, devido à falha na prestação do serviço. Depende de o vício ter diminuído o valor do serviço contratado.",
-    "citacoes": [
-     {
-      "artigo": "cdc:20",
-      "trecho": "a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos;"
-     }
-    ]
    }
   ],
-  "perguntas_ao_cliente": [
-   "Você possui o comprovante de pagamento do novo valor de R$ 5.600,00 pago no outro estabelecimento?",
-   "Você recebeu algum comprovante escrito ou e-mail de confirmação da reserva emitida pelo site do hotel no dia 12 de julho?"
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [
+   "O prazo de vinte dias úteis estipulado pelo hotel para a devolução do valor é legal?"
   ],
-  "sem_resposta": [],
   "problemas": []
  },
  "casos-novos:6": {
   "versao_da_busca": "33bbaeb7973bf909",
-  "versao": "bc43f1c2e8346d6d",
+  "versao": "83e11fc9ef38a1f9",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Tenho plano de saúde há aproximadamente seis anos e pago R$ 890,00 por mês.\nNo dia 4 de novembro de 2026, meu médico solicitou uma cirurgia para tratar um problema que vem causando bastante dor e dificuldade para realizar minhas atividades diárias.\nEnviei todos os documentos e exames para o plano, mas recebi uma negativa no dia 12 de novembro.\nA justificativa foi que o procedimento não atendia aos critérios de cobertura previstos pela operadora.\nMeu médico fez um relatório explicando a necessidade da cirurgia e informou que não existe uma alternativa adequada para o meu caso.\nEntrei em contato com o plano e disseram que eu poderia pagar a cirurgia particular, que custa aproximadamente R$ 18.000,00.\nEstou pagando corretamente as mensalidades e não entendi por que o procedimento foi negado.",
   "questoes": [
@@ -5774,55 +5724,35 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Responsabilidade por defeito na prestação de serviço",
-    "texto": "O plano de saúde responde pela reparação dos danos causados pela recusa do procedimento, pois o fornecedor responde independentemente de culpa pelos defeitos relativos à prestação. A empresa só se livra da responsabilidade se provar que o defeito não existe ou que houve culpa exclusiva do consumidor ou de terceiro.",
+    "tema": "Reparação de danos",
+    "texto": "O plano de saúde responde pela reparação dos danos causados pela recusa da cirurgia, porque o fornecedor responde independentemente de culpa pelos defeitos na prestação dos serviços.",
     "citacoes": [
      {
       "artigo": "cdc:14",
       "trecho": "O fornecedor de serviços responde, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos relativos à prestação dos serviços"
-     },
-     {
-      "artigo": "cdc:14",
-      "trecho": "O fornecedor de serviços só não será responsabilizado quando provar: I - que, tendo prestado o serviço, o defeito inexiste; II - a culpa exclusiva do consumidor ou de terceiro."
      }
     ]
    },
    {
-    "tema": "Restituição de valor pago por serviço",
-    "texto": "O consumidor pode exigir a restituição imediata da quantia paga caso precise arcar com o procedimento particular por vício de qualidade na prestação do serviço. O valor deve ser restituído com atualização monetária, sem prejuízo de eventuais perdas e danos.",
-    "citacoes": [
-     {
-      "artigo": "cdc:20",
-      "trecho": "a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos"
-     }
-    ]
-   },
-   {
-    "tema": "Nulidade de cláusula contratual abusiva",
-    "texto": "São nulas as cláusulas contratuais que impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor por vícios ou que coloquem o consumidor em desvantagem exagerada. Depende de a regra da operadora estar enquadrada nas hipóteses de abusividade previstas na lei.",
+    "tema": "Cláusula abusiva",
+    "texto": "A regra da operadora que nega o procedimento pode ser anulada, porque são nulas as cláusulas que colocam o consumidor em desvantagem exagerada.",
     "citacoes": [
      {
       "artigo": "cdc:51",
-      "trecho": "São nulas de pleno direito, entre outras, as cláusulas contratuais relativas ao fornecimento de produtos e serviços que: I - impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor"
-     },
-     {
-      "artigo": "cdc:51",
-      "trecho": "IV - estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada"
+      "trecho": "estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada, ou sejam incompatíveis com a boa-fé ou a eqüidade"
      }
     ]
    }
   ],
   "perguntas_ao_cliente": [
-   "Você já realizou e pagou pelo procedimento de forma particular para poder exigir o reembolso?"
+   "Você chegou a pagar o valor de R$ 18.000,00 pela cirurgia de forma particular?"
   ],
-  "sem_resposta": [
-   "A operadora pode se basear em critérios específicos de cobertura contratual para recusar o procedimento?"
-  ],
+  "sem_resposta": [],
   "problemas": []
  },
  "casos-novos:7": {
   "versao_da_busca": "f6df481e11204069",
-  "versao": "39cb8faee9151c94",
+  "versao": "fe603cdcab425aa9",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Doutor, meu plano de saúde custava R$ 640,00 por mês até agosto de 2026.\nEm setembro, recebi um boleto de R$ 998,00, sem ter recebido nenhuma comunicação clara sobre o aumento.\nLiguei para a operadora e disseram que houve um reajuste anual e também um reajuste por mudança de faixa etária.\nTenho 44 anos e não fui informado de que teria uma alteração desse tamanho.\nPedi uma cópia do cálculo utilizado, mas a atendente disse que esses dados eram internos da empresa.\nAgora estou com dificuldade para pagar o plano e tenho medo de ficar sem atendimento.",
   "questoes": [
@@ -5855,18 +5785,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Variação unilateral do preço",
-    "texto": "O cliente pode contestar o aumento, porque são nulas as cláusulas contratuais que permitam ao fornecedor a variação unilateral do preço. Depende de o reajuste não estar de acordo com os limites previstos.",
-    "citacoes": [
-     {
-      "artigo": "cdc:51",
-      "trecho": "permitam ao fornecedor, direta ou indiretamente, variação do preço de maneira unilateral"
-     }
-    ]
-   },
-   {
-    "tema": "Cobrança em valor indevido",
-    "texto": "O consumidor tem direito à restituição em dobro do valor pago a mais, com correção monetária e juros legais, porque a cobrança indevida gera direito à repetição do indébito. A devolução em dobro é afastada se houver engano justificável por parte da empresa.",
+    "tema": "Restituição em dobro de cobrança indevida",
+    "texto": "O cliente pode ter direito à restituição em dobro do valor pago a mais, porque o consumidor cobrado em quantia indevida tem direito à repetição do indébito, salvo hipótese de engano justificável.",
     "citacoes": [
      {
       "artigo": "cdc:42",
@@ -5875,28 +5795,37 @@
     ]
    },
    {
-    "tema": "Vinculação da oferta",
-    "texto": "O consumidor pode exigir o cumprimento da oferta, porque a informação precisa veiculada obriga o fornecedor e integra o contrato. Depende de existir propaganda ou proposta anterior com os valores cobrados originalmente.",
+    "tema": "Variação unilateral de preço",
+    "texto": "A operadora não pode alterar o valor da mensalidade de forma arbitrária, pois são nulas as cláusulas contratuais que permitem ao fornecedor variação do preço de maneira unilateral.",
     "citacoes": [
      {
-      "artigo": "cdc:30",
-      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
+      "artigo": "cdc:51",
+      "trecho": "permitam ao fornecedor, direta ou indiretamente, variação do preço de maneira unilateral"
+     }
+    ]
+   },
+   {
+    "tema": "Elevação sem justa causa",
+    "texto": "O reajuste exagerado sem justificativa é proibido, visto que é vedado elevar sem justa causa o preço de produtos ou serviços.",
+    "citacoes": [
+     {
+      "artigo": "cdc:39",
+      "trecho": "elevar sem justa causa o preço de produtos ou serviços."
      }
     ]
    }
   ],
   "perguntas_ao_cliente": [
-   "O contrato do plano de saúde possui cláusula prevendo os percentuais e as idades de reajuste?",
-   "Você guarda algum material publicitário ou proposta com os valores informados na contratação?"
+   "O contrato do plano de saúde possui alguma cláusula que autoriza o reajuste por faixa etária aos 44 anos?"
   ],
   "sem_resposta": [
-   "A operadora de saúde pode se recusar a fornecer o cálculo do reajuste alegando sigilo interno?"
+   "A operadora de saúde pode se recusar a fornecer o cálculo do reajuste alegando dados internos?"
   ],
   "problemas": []
  },
  "casos-novos:8": {
   "versao_da_busca": "0f8cbacaac160d3a",
-  "versao": "2fdb574984ad4177",
+  "versao": "7e1fa8cc1849c588",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "No dia 5 de maio de 2026, contratei internet residencial de uma operadora por R$ 109,90 mensais.\nEm agosto, comecei a receber mensagens de cobrança de um segundo contrato, no valor de R$ 79,90.\nLiguei para a empresa e descobri que existia uma segunda assinatura vinculada ao meu CPF, instalada em um endereço onde nunca morei.\nA operadora disse que a contratação foi feita por telefone e que existia uma gravação confirmando meus dados.\nPedi a gravação e me disseram que o prazo para disponibilização era de até 30 dias.\nMesmo sem reconhecer o contrato, começaram a cobrar os valores e ameaçaram negativar meu nome.\nJá são quatro cobranças, totalizando R$ 319,60.",
   "questoes": [
@@ -5931,22 +5860,22 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Cobrança de serviço não solicitado",
-    "texto": "O cliente não tem obrigação de pagamento pela assinatura de internet não solicitada, pois o serviço equivale a amostra grátis e a cobrança indevida deve ser suspensa em até quarenta e oito horas.",
+    "tema": "Serviço não solicitado",
+    "texto": "O cliente não tem obrigação de pagar pela internet residencial cobrada em endereço onde nunca morou, pois o fornecimento de serviço sem solicitação prévia equivale a amostra grátis.",
     "citacoes": [
      {
       "artigo": "cdc:39",
-      "trecho": "inexistindo obrigação de pagamento"
+      "trecho": "enviar ou entregar ao consumidor, sem solicitação prévia, qualquer produto, ou fornecer qualquer serviço"
      },
      {
-      "artigo": "sac:21",
-      "trecho": "o fornecedor deverá adotar providências imediatas para a suspensão do serviço ou da cobrança, de modo a assegurar a sua conclusão no prazo máximo de quarenta e oito horas"
+      "artigo": "cdc:39",
+      "trecho": "Os serviços prestados e os produtos remetidos ou entregues ao consumidor, na hipótese prevista no inciso III, equiparam-se às amostras grátis, inexistindo obrigação de pagamento"
      }
     ]
    },
    {
-    "tema": "Repetição de indébito e devolução em dobro",
-    "texto": "O consumidor tem direito à devolução em dobro do que pagou em excesso, com correção monetária e juros legais, exceto se houver engano justificável.",
+    "tema": "Cobrança indevida em dobro",
+    "texto": "O consumidor pode exigir a devolução em dobro do valor pago indevidamente, com correção monetária e juros legais, salvo nos casos de engano justificável.",
     "citacoes": [
      {
       "artigo": "cdc:42",
@@ -5955,18 +5884,22 @@
     ]
    },
    {
-    "tema": "Proibição de ameaça na cobrança",
-    "texto": "A operadora não pode submeter o consumidor a nenhum tipo de constrangimento ou ameaça durante a cobrança da dívida.",
+    "tema": "Suspensão de cobrança e ameaças",
+    "texto": "A operadora deve suspender a cobrança e o serviço não solicitado no prazo máximo de quarenta e oito horas, sendo proibido submeter o consumidor a constrangimento ou ameaça.",
     "citacoes": [
      {
+      "artigo": "sac:21",
+      "trecho": "Diante de demanda relativa a serviço não solicitado ou cobrança indevida, o fornecedor deverá adotar providências imediatas para a suspensão do serviço ou da cobrança, de modo a assegurar a sua conclusão no prazo máximo de quarenta e oito horas."
+     },
+     {
       "artigo": "cdc:42",
-      "trecho": "o consumidor inadimplente não será exposto a ridículo, nem será submetido a qualquer tipo de constrangimento ou ameaça."
+      "trecho": "Na cobrança de débitos, o consumidor inadimplente não será exposto a ridículo, nem será submetido a qualquer tipo de constrangimento ou ameaça."
      }
     ]
    },
    {
     "tema": "Prazo de resposta da demanda",
-    "texto": "A demanda não urgente do consumidor deve ser respondida no prazo de até sete dias corridos contados da data de seu registro.",
+    "texto": "A operadora deve responder às demandas não urgentes do consumidor no prazo de até sete dias corridos contados da data de seu registro.",
     "citacoes": [
      {
       "artigo": "sac:21",
@@ -5975,8 +5908,8 @@
     ]
    },
    {
-    "tema": "Correção de dados e cadastros",
-    "texto": "O consumidor pode exigir a imediata correção de informações inexatas em cadastros, devendo o arquivista comunicar a alteração no prazo de cinco dias úteis.",
+    "tema": "Correção de cadastro",
+    "texto": "O consumidor pode exigir a imediata correção de informações inexatas em cadastros, devendo o arquivista comunicar a alteração aos destinatários no prazo de cinco dias úteis.",
     "citacoes": [
      {
       "artigo": "cdc:43",
@@ -5986,15 +5919,14 @@
    }
   ],
   "perguntas_ao_cliente": [
-   "O cliente já realizou o pagamento dos valores cobrados referentes ao segundo contrato?",
-   "Em qual data exata o cliente registrou a reclamação na operadora sobre a cobrança indevida?"
+   "Você registrou formalmente a contestação e o pedido da gravação no SAC da operadora gerando um protocolo de atendimento?"
   ],
   "sem_resposta": [],
   "problemas": []
  },
  "casos-novos:9": {
   "versao_da_busca": "5d7b356081ea7c47",
-  "versao": "098ca7d225cc2840",
+  "versao": "999e1b990af52dd2",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Me matriculei num curso profissionalizante de tecnologia no dia 8 de fevereiro de 2026.\nO vendedor me garantiu que, ao concluir o curso, a escola encaminharia meu currículo para empresas parceiras e que havia grandes chances de contratação.\nPaguei R$ 4.800,00, divididos em 12 parcelas de R$ 400,00.\nDurante a matrícula, também assinei um contrato que dizia que a instituição não garantia emprego.\nSó descobri essa cláusula depois, quando comecei a cobrar os encaminhamentos prometidos.\nConcluí o curso em setembro, mas não recebi nenhum contato de empresa e a escola disse que a divulgação de oportunidades não fazia parte da obrigação contratada.\nTenho mensagens do vendedor e um áudio em que ele fala sobre a possibilidade de emprego.",
   "questoes": [
@@ -6025,19 +5957,13 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Vínculo da promessa do vendedor",
-    "texto": "A escola tem que cumprir o encaminhamento para empresas prometido, porque toda informação suficientemente precisa veiculada por qualquer meio obriga o fornecedor e integra o contrato. Depende de a promessa ter sido suficientemente precisa sobre a contratação.",
+    "tema": "Vinculação da escola à promessa do vendedor",
+    "texto": "O estudante pode exigir o encaminhamento para empresas parceiras conforme prometido pelo vendedor, porque a informação veiculada vincula o fornecedor e integra o contrato, sendo a escola solidariamente responsável pelos atos de seus representantes.",
     "citacoes": [
      {
       "artigo": "cdc:30",
       "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
-     }
-    ]
-   },
-   {
-    "tema": "Responsabilidade pelos atos do vendedor",
-    "texto": "A instituição deve responder pelo que foi anunciado pelo vendedor, porque o fornecedor é solidariamente responsável pelos atos de seus prepostos. Depende de o vendedor atuar como representante da escola.",
-    "citacoes": [
+     },
      {
       "artigo": "cdc:34",
       "trecho": "O fornecedor do produto ou serviço é solidariamente responsável pelos atos de seus prepostos ou representantes autônomos."
@@ -6045,31 +5971,35 @@
     ]
    },
    {
-    "tema": "Abusividade de cláusula contratual",
-    "texto": "A cláusula que afasta a garantia de emprego pode ser considerada nula se contrariar a oferta inicial, pois são inválidas as disposições que colocam o consumidor em desvantagem exagerada. Depende de a restrição ser incompatível com a boa-fé ou a equidade contratual.",
+    "tema": "Nulidade de cláusula que afasta responsabilidade",
+    "texto": "A cláusula contratual que isenta a instituição de garantir emprego é nula, porque são nulas as disposições que impossibilitam, exoneram ou atenuem a responsabilidade do fornecedor por vícios ou impliquem renúncia de direitos.",
     "citacoes": [
      {
       "artigo": "cdc:51",
-      "trecho": "São nulas de pleno direito, entre outras, as cláusulas contratuais relativas ao fornecimento de produtos e serviços que:"
-     },
+      "trecho": "São nulas de pleno direito, entre outras, as cláusulas contratuais relativas ao fornecimento de produtos e serviços que: I - impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor por vícios de qualquer natureza dos produtos e serviços ou impliquem renúncia ou disposição de direitos."
+     }
+    ]
+   },
+   {
+    "tema": "Cumprimento forçado da oferta anunciada",
+    "texto": "O aluno pode exigir o cumprimento forçado da obrigação nos termos da oferta, porque a escola recusou cumprir o que foi anunciado pelo vendedor.",
+    "citacoes": [
      {
-      "artigo": "cdc:51",
-      "trecho": "estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada, ou sejam incompatíveis com a boa-fé ou a eqüidade;"
+      "artigo": "cdc:35",
+      "trecho": "Se o fornecedor de produtos ou serviços recusar cumprimento à oferta, apresentação ou publicidade, o consumidor poderá, alternativamente e à sua livre escolha: I - exigir o cumprimento forçado da obrigação, nos termos da oferta, apresentação ou publicidade;"
      }
     ]
    }
   ],
-  "perguntas_ao_cliente": [
-   "As mensagens e o áudio do vendedor especificam quais são as empresas parceiras e as condições exatas para o encaminhamento?"
-  ],
+  "perguntas_ao_cliente": [],
   "sem_resposta": [
-   "A anulação do contrato motivada por erro essencial cometido pelo consumidor no momento da assinatura."
+   "O consumidor pode anular o contrato devido ao erro essencial causado pela promessa verbal divergente do documento escrito?"
   ],
   "problemas": []
  },
  "casos-novos:10": {
   "versao_da_busca": "0b212c80ffc61cfe",
-  "versao": "5d9f0546c93925f0",
+  "versao": "de7dc00fb3af15a5",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Comprei um curso online de preparação para concurso no dia 15 de março de 2026, por R$ 1.997,00.\nNo anúncio, o professor dizia que o curso teria aulas atualizadas, simulados semanais, correções individuais e acompanhamento até a prova.\nQuando comecei a assistir, percebi que muitas aulas eram gravadas em 2021 e que algumas matérias já estavam desatualizadas.\nOs simulados prometidos também não estavam disponíveis.\nFalei com o suporte no dia 20 de março e disseram que as aulas seriam atualizadas em breve.\nJá estamos em dezembro e praticamente nada mudou. Pedi o cancelamento, mas responderam que o prazo para desistência havia passado e que não fariam devolução.",
   "questoes": [
@@ -6100,8 +6030,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Obrigatoriedade do anúncio",
-    "texto": "O cliente pode exigir que o curso tenha todas as aulas atualizadas e os simulados prometidos, porque a publicidade suficientemente precisa obriga a empresa e integra o contrato celebrado.",
+    "tema": "Obrigação da oferta anunciada",
+    "texto": "O aluno pode exigir o cumprimento de tudo o que foi prometido, porque a publicidade suficientemente precisa veiculada pela empresa obriga o fornecedor e integra o contrato celebrado.",
     "citacoes": [
      {
       "artigo": "cdc:30",
@@ -6110,8 +6040,8 @@
     ]
    },
    {
-    "tema": "Rescisão e restituição do valor",
-    "texto": "O cliente pode rescindir o contrato e exigir a restituição imediata dos R$ 1.997,00 pagos, devidamente atualizados, porque a empresa recusou o cumprimento da oferta e o serviço apresentou falhas.",
+    "tema": "Rescisão e restituição por falha",
+    "texto": "O consumidor pode rescindir o contrato e exigir a restituição imediata dos R$ 1.997,00 pagos, porque o serviço apresentou vícios de qualidade e o fornecedor recusou o cumprimento da oferta.",
     "citacoes": [
      {
       "artigo": "cdc:35",
@@ -6120,23 +6050,25 @@
     ]
    },
    {
-    "tema": "Abusividade da negativa de reembolso",
-    "texto": "A empresa não pode recusar a devolução do dinheiro sob a alegação de que o prazo de desistência passou, pois é nula de pleno direito a cláusula que subtrai do consumidor a opção de reembolso nos casos previstos em lei.",
+    "tema": "Abusividade de cláusula restritiva",
+    "texto": "A empresa não pode usar o fim do prazo de 7 dias para negar o reembolso em caso de falha no serviço, porque são nulas as cláusulas que subtraem do consumidor o direito ao reembolso nos casos previstos em lei.",
     "citacoes": [
      {
       "artigo": "cdc:51",
-      "trecho": "subtraiam ao consumidor a opção de reembolso da quantia já paga, nos casos previstos neste código"
+      "trecho": "subtraiam ao consumidor a opção de reembolso da quantia já paga, nos casos previstos neste código;"
      }
     ]
    }
   ],
-  "perguntas_ao_cliente": [],
+  "perguntas_ao_cliente": [
+   "Você possui o anúncio impresso, captura de tela ou gravação da oferta com todas as promessas feitas pelo professor?"
+  ],
   "sem_resposta": [],
   "problemas": []
  },
  "casos-novos:11": {
   "versao_da_busca": "fd063beb1d4dce1a",
-  "versao": "5a17e0aea86b2c78",
+  "versao": "a5493317d903e71d",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Deixei meu carro numa oficina no dia 2 de setembro de 2026 porque estava apresentando problemas no câmbio.\nO mecânico fez uma avaliação e me passou um orçamento de R$ 2.800,00. Autorizei o serviço por mensagem.\nDepois de cinco dias, recebi uma ligação dizendo que tinham encontrado outros problemas e que o conserto passaria para R$ 6.900,00.\nEu disse que não tinha autorizado aquele valor e pedi para retirarem o carro.\nO responsável respondeu que já tinha comprado peças e iniciado o serviço, por isso eu teria que pagar R$ 2.500,00 mesmo sem querer continuar.\nQuando fui buscar o veículo, percebi que algumas peças estavam desmontadas e o carro não estava em condições de funcionar.\nA oficina disse que só entregaria o automóvel depois do pagamento.",
   "questoes": [
@@ -6175,18 +6107,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Alteração de orçamento prévio",
-    "texto": "A oficina deve manter o valor do orçamento aprovado de R$ 2.800,00, pois ele obriga os contraentes e só pode ser alterado por livre negociação. Depende de o consumidor não ter autorizado expressamente o novo valor.",
-    "citacoes": [
-     {
-      "artigo": "cdc:40",
-      "trecho": "Uma vez aprovado pelo consumidor, o orçamento obriga os contraentes e somente pode ser alterado mediante livre negociação das partes."
-     }
-    ]
-   },
-   {
-    "tema": "Cobrança de serviços não previstos",
-    "texto": "O consumidor não deve arcar com ônus por serviços ou peças extras não incluídos no orçamento prévio. Depende de os acréscimos não terem sido negociados livremente.",
+    "tema": "Cobrança não autorizada",
+    "texto": "O cliente não deve arcar com cobranças além do valor combinado, pois o consumidor não responde por acréscimos decorrentes de serviços não previstos no orçamento prévio.",
     "citacoes": [
      {
       "artigo": "cdc:40",
@@ -6195,8 +6117,8 @@
     ]
    },
    {
-    "tema": "Responsabilidade por danos no veículo",
-    "texto": "A oficina responde independentemente de culpa pela reparação dos danos causados ao veículo durante a prestação do serviço. Depende de o carro ter sido devolvido desmontado e sem condições de uso por falha na execução.",
+    "tema": "Responsabilidade por defeito no serviço",
+    "texto": "A oficina responde independentemente de culpa pelos danos causados e pelo veículo desmontado, já que o fornecedor de serviços responde pela reparação dos prejuízos relativos à prestação.",
     "citacoes": [
      {
       "artigo": "cdc:14",
@@ -6205,30 +6127,39 @@
     ]
    },
    {
-    "tema": "Serviço sem autorização expressa",
-    "texto": "É vedado ao fornecedor executar serviços sem a prévia elaboração de orçamento e autorização expressa do consumidor. Depende de não haver práticas anteriores entre as partes.",
+    "tema": "Opções do consumidor por serviço defeituoso",
+    "texto": "O cliente pode exigir a reexecução dos serviços sem custo adicional ou a restituição imediata da quantia paga, caso os serviços apresentem vícios que os tornem impróprios.",
     "citacoes": [
      {
-      "artigo": "cdc:39",
-      "trecho": "executar serviços sem a prévia elaboração de orçamento e autorização expressa do consumidor, ressalvadas as decorrentes de práticas anteriores entre as partes;"
+      "artigo": "cdc:20",
+      "trecho": "podendo o consumidor exigir, alternativamente e à sua escolha: I - a reexecução dos serviços, sem custo adicional e quando cabível; II - a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos;"
+     }
+    ]
+   },
+   {
+    "tema": "Prazo para reclamar de vício",
+    "texto": "O cliente tem o prazo de noventa dias para reclamar pelos vícios aparentes ou de fácil constatação, contados a partir do término da execução dos serviços.",
+    "citacoes": [
+     {
+      "artigo": "cdc:26",
+      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis."
+     },
+     {
+      "artigo": "cdc:26",
+      "trecho": "Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços."
      }
     ]
    }
   ],
   "perguntas_ao_cliente": [
-   "Você chegou a pagar os R$ 2.500,00 exigidos pela oficina para a retirada do veículo?",
-   "Houve alguma prestação de serviço anterior ou acordo prévio com essa oficina que justificasse a alteração?"
+   "O pagamento da taxa de R$ 2.500,00 exigida pela oficina chegou a ser realizado pelo cliente?"
   ],
-  "sem_resposta": [
-   "A legalidade específica da retenção de veículo pela oficina para cobrança de valores."
-  ],
-  "problemas": [
-   "trecho que não está em cdc:20: 'O fornecedor de serviços responde pelos vícios de qualidade que tornem os serviços impróprios ao consumo ou lhes diminuam o valor'"
-  ]
+  "sem_resposta": [],
+  "problemas": []
  },
  "casos-novos:12": {
   "versao_da_busca": "cf359cd02704cd04",
-  "versao": "31b49bfe117d7ea4",
+  "versao": "ed74149444e47ecb",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Levei meu notebook numa assistência técnica no dia 7 de outubro de 2026 porque ele estava desligando sozinho.\nO técnico disse que provavelmente seria necessário trocar uma peça da placa-mãe e cobrou R$ 650,00 pelo serviço.\nExpliquei que tinha arquivos importantes do meu trabalho salvos no computador e perguntei se existia algum risco de perder os dados.\nEle respondeu que não teria problema.\nNo dia 15, recebi o notebook de volta, mas percebi que todos os meus arquivos tinham desaparecido.\nO técnico disse que precisou formatar o equipamento porque o sistema estava corrompido e que não era possível recuperar os documentos.\nEu não autorizei a formatação. Entre os arquivos perdidos havia documentos profissionais e trabalhos de aproximadamente dois anos.\nA assistência disse que não se responsabiliza por dados armazenados nos equipamentos dos clientes.",
   "questoes": [
@@ -6261,28 +6192,22 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Responsabilidade por dados e serviços",
-    "texto": "O cliente pode exigir a reparação dos danos pela perda dos arquivos, porque a assistência responde independentemente de culpa por defeitos e informações inadequadas sobre riscos. Depende de o fornecedor não provar a culpa exclusiva do consumidor ou de terceiro.",
+    "tema": "Responsabilidade por perda de dados",
+    "texto": "O cliente pode exigir a reparação dos danos causados pela perda dos arquivos, porque a assistência técnica responde independentemente de culpa pelos defeitos na prestação do serviço, salvo se provar a culpa exclusiva do consumidor ou de terceiro.",
     "citacoes": [
      {
       "artigo": "cdc:14",
-      "trecho": "O fornecedor de serviços responde, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos relativos à prestação dos serviços, bem como por informações insuficientes ou inadequadas sobre sua fruição e riscos."
-     }
-    ]
-   },
-   {
-    "tema": "Obrigatoriedade de promessa do técnico",
-    "texto": "A assistência técnica deve cumprir o que o técnico afirmou sobre a segurança dos dados, porque toda informação veiculada com relação a serviços oferecidos obriga o fornecedor e integra o contrato. Depende de a informação ser suficientemente precisa.",
-    "citacoes": [
+      "trecho": "O fornecedor de serviços responde, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos relativos à prestação dos serviços"
+     },
      {
-      "artigo": "cdc:30",
-      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
+      "artigo": "cdc:14",
+      "trecho": "a culpa exclusiva do consumidor ou de terceiro."
      }
     ]
    },
    {
     "tema": "Prazo para reclamar do serviço",
-    "texto": "O cliente pode reclamar do vício do serviço no prazo de noventa dias, contados a partir da entrega efetiva do produto. Depende de o vício ser aparente ou de fácil constatação.",
+    "texto": "O cliente tem o prazo de noventa dias para reclamar dos vícios, contados a partir da entrega efetiva do produto no dia 15 de outubro.",
     "citacoes": [
      {
       "artigo": "cdc:26",
@@ -6293,18 +6218,25 @@
       "trecho": "Inicia-se a contagem do prazo decadencial a partir da entrega efetiva do produto ou do término da execução dos serviços."
      }
     ]
+   },
+   {
+    "tema": "Obrigatoriedade da promessa",
+    "texto": "A empresa fica vinculada ao que foi garantido pelo técnico de que os dados não correriam risco, pois a informação prestada integra o contrato celebrado.",
+    "citacoes": [
+     {
+      "artigo": "cdc:30",
+      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
+     }
+    ]
    }
   ],
-  "perguntas_ao_cliente": [
-   "O cliente possui alguma comprovação escrita ou testemunha da garantia dada pelo técnico de que não haveria risco de perda dos arquivos?",
-   "Houve alguma reclamação formal já registrada perante a assistência técnica?"
-  ],
+  "perguntas_ao_cliente": [],
   "sem_resposta": [],
   "problemas": []
  },
  "casos-novos:13": {
   "versao_da_busca": "a97232762feaa961",
-  "versao": "50e1c4f7b0f069f8",
+  "versao": "fb91a49f31692eea",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Comprei um computador numa loja virtual no dia 1º de novembro de 2026, pelo valor de R$ 5.200,00.\nO anúncio mostrava um kit completo, com computador, monitor, teclado, mouse e caixa de som.\nQuando a encomenda chegou, no dia 12 de novembro, encontrei apenas o computador e o teclado.\nEntrei em contato com a loja e o atendente disse que os demais itens eram vendidos separadamente, apesar de aparecerem juntos nas fotos.\nMostrei o anúncio e ele respondeu que as imagens eram apenas ilustrativas.\nDepois, percebi que a descrição do produto tinha sido alterada no site.\nFiz capturas de tela antes da alteração e tenho o pedido original, no qual aparece a descrição do kit completo.",
   "questoes": [
@@ -6335,22 +6267,22 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Escolha em caso de recusa da oferta",
-    "texto": "O cliente pode exigir o cumprimento forçado da obrigação de entregar o kit completo, aceitar outro produto equivalente ou rescindir o contrato com direito à restituição de R$ 5.200,00 atualizados e perdas e danos, porque a loja recusou o cumprimento da oferta.",
+    "tema": "Cumprimento de oferta e opções do consumidor",
+    "texto": "O cliente pode exigir o cumprimento forçado da entrega do kit completo, aceitar produto equivalente ou rescindir o contrato com a restituição atualizada do valor de R$ 5.200,00 e perdas e danos, porque a entrega parcial configura recusa de cumprimento da oferta.",
     "citacoes": [
      {
       "artigo": "cdc:35",
-      "trecho": "Se o fornecedor de produtos ou serviços recusar cumprimento à oferta, apresentação ou publicidade, o consumidor poderá, alternativamente e à sua livre escolha:"
+      "trecho": "exigir o cumprimento forçado da obrigação, nos termos da oferta, apresentação ou publicidade"
      },
      {
       "artigo": "cdc:35",
-      "trecho": "I - exigir o cumprimento forçado da obrigação, nos termos da oferta, apresentação ou publicidade;"
+      "trecho": "rescindir o contrato, com direito à restituição de quantia eventualmente antecipada, monetariamente atualizada, e a perdas e danos"
      }
     ]
    },
    {
-    "tema": "Obrigatoriedade da publicidade veiculada",
-    "texto": "A empresa é obrigada a entregar todos os itens prometidos no anúncio do computador, porque toda informação suficientemente precisa veiculada integra o contrato que foi celebrado.",
+    "tema": "Vinculação da oferta e publicidade",
+    "texto": "A loja é obrigada a entregar todos os itens anunciados no kit e não pode alegar que as imagens eram ilustrativas após alterar a descrição, porque a informação veiculada integra o contrato celebrado.",
     "citacoes": [
      {
       "artigo": "cdc:30",
@@ -6359,16 +6291,16 @@
     ]
    },
    {
-    "tema": "Nulidade de cláusula abusiva por desvantagem",
-    "texto": "A regra da loja de que as imagens eram apenas ilustrativas para retirar os itens do kit é nula de pleno direito, porque estabelece obrigações iníquas que colocam o consumidor em desvantagem exagerada.",
+    "tema": "Abusividade e exoneração de responsabilidade",
+    "texto": "A empresa não pode se eximir da entrega dos itens do kit sob a alegação de venda separada, porque são nulas as disposições que exoneram a responsabilidade do fornecedor ou colocam o consumidor em desvantagem exagerada.",
     "citacoes": [
      {
       "artigo": "cdc:51",
-      "trecho": "São nulas de pleno direito, entre outras, as cláusulas contratuais relativas ao fornecimento de produtos e serviços que:"
+      "trecho": "impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor por vícios de qualquer natureza dos produtos e serviços"
      },
      {
       "artigo": "cdc:51",
-      "trecho": "IV - estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada, ou sejam incompatíveis com a boa-fé ou a eqüidade;"
+      "trecho": "estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada"
      }
     ]
    }
@@ -6379,7 +6311,7 @@
  },
  "casos-novos:14": {
   "versao_da_busca": "0d37f6b105b86514",
-  "versao": "a2709c103383e6ed",
+  "versao": "5aa54f98b4341450",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Comprei um relógio numa loja internacional no dia 18 de agosto de 2026. O preço anunciado era de US$ 180,00, aproximadamente R$ 980,00 na época.\nQuando finalizei a compra, não apareceu nenhuma informação clara sobre outros custos além do preço e do frete.\nNo dia 25 de setembro, recebi uma notificação dos Correios informando que havia uma cobrança de R$ 620,00 referente a tributos e serviços de importação.\nA loja disse que os impostos eram responsabilidade do comprador e que isso estava nos termos de utilização.\nO problema é que não me lembro de ter visto essa informação durante a compra.\nO relógio está retido e, se eu não pagar, o produto poderá ser devolvido ao remetente.",
   "questoes": [
@@ -6412,8 +6344,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Informação sobre taxas extras",
-    "texto": "O cliente pode exigir que todas as despesas adicionais sejam informadas claramente no momento da compra, porque a oferta obriga a empresa. Depende de a cobrança não ter sido discriminada no preço.",
+    "tema": "Informação sobre despesas adicionais na compra",
+    "texto": "A loja internacional tem que discriminar no preço quaisquer despesas adicionais da compra, porque os sítios eletrônicos devem disponibilizar em local de destaque a discriminação, no preço, de quaisquer despesas adicionais ou acessórias, tais como as de entrega ou seguros.",
     "citacoes": [
      {
       "artigo": "comercio-eletronico:2",
@@ -6422,36 +6354,35 @@
     ]
    },
    {
-    "tema": "Rescisão por descumprimento da oferta",
-    "texto": "O cliente pode rescindir o contrato e exigir a restituição do valor pago atualizado e perdas e danos, porque a recusa em cumprir a oferta dá esse direito. Depende de a empresa não arcar com os custos não informados.",
+    "tema": "Obrigatoriedade da oferta anunciada",
+    "texto": "O que foi anunciado pela loja obriga o fornecedor e integra o contrato, já que toda informação ou publicidade suficientemente precisa veiculada por qualquer meio obriga quem a fizer.",
     "citacoes": [
      {
-      "artigo": "cdc:35",
-      "trecho": "rescindir o contrato, com direito à restituição de quantia eventualmente antecipada, monetariamente atualizada, e a perdas e danos"
+      "artigo": "cdc:30",
+      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
      }
     ]
    },
    {
-    "tema": "Cláusula abusiva nos termos de uso",
-    "texto": "A regra que impõe taxas extras escondidas é nula, porque coloca o consumidor em desvantagem exagerada. Depende de a restrição não ter sido informada de forma clara e ostensiva antes da finalização.",
+    "tema": "Rescisão do contrato e reembolso",
+    "texto": "O cliente pode rescindir o contrato com direito à restituição da quantia eventualmente antecipada, monetariamente atualizada, e a perdas e danos, porque o fornecedor recusou o cumprimento à oferta.",
     "citacoes": [
      {
-      "artigo": "cdc:51",
-      "trecho": "estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada, ou sejam incompatíveis com a boa-fé ou a eqüidade"
+      "artigo": "cdc:35",
+      "trecho": "rescindir o contrato, com direito à restituição de quantia eventualmente antecipada, monetariamente atualizada, e a perdas e danos."
      }
     ]
    }
   ],
   "perguntas_ao_cliente": [
-   "O valor de US$ 180,00 foi pago integralmente no dia 18 de agosto de 2026?",
-   "A informação sobre os tributos de importação estava visível em algum campo antes da conclusão do pedido?"
+   "O consumidor já efetuou o pagamento da taxa de importação cobrada pelos Correios?"
   ],
   "sem_resposta": [],
   "problemas": []
  },
  "casos-novos:15": {
   "versao_da_busca": "68ff76f8bd1684e1",
-  "versao": "622b55e3b4c7d079",
+  "versao": "171faf167977eaf4",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Assinei uma plataforma de edição de vídeos no dia 10 de janeiro de 2026, pelo valor de R$ 39,90 por mês.\nEm junho, resolvi cancelar porque não estava mais utilizando o serviço.\nEntrei no aplicativo, fiz o cancelamento e apareceu uma mensagem confirmando que a assinatura tinha sido encerrada.\nMesmo assim, no dia 10 de julho, houve uma nova cobrança no cartão.\nEntrei em contato com o suporte e disseram que eu tinha cancelado apenas a renovação de um recurso adicional, e não a assinatura principal.\nPedi que apresentassem o registro do cancelamento, mas só recebi uma resposta automática.\nJá foram seis cobranças depois da data em que solicitei o encerramento, totalizando R$ 239,40.",
   "questoes": [
@@ -6480,18 +6411,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Cancelamento pelo aplicativo",
-    "texto": "O cliente pode considerar o cancelamento efetivo desde junho, porque o pedido feito pelo aplicativo gera efeitos imediatos, salvo necessidade técnica expressamente justificada. Depende de a empresa não comprovar tal necessidade.",
-    "citacoes": [
-     {
-      "artigo": "sac:20",
-      "trecho": "os efeitos do pedido de cancelamento serão imediatos, independentemente do adimplemento contratual, exceto quando for justificada expressamente a necessidade de processamento técnico da demanda"
-     }
-    ]
-   },
-   {
-    "tema": "Devolução em dobro",
-    "texto": "O cliente pode exigir a restituição em dobro dos R$ 239,40 pagos após o pedido, porque a cobrança indevida dá direito ao valor em dobro com correção e juros. Depende de não haver engano justificável por parte da empresa.",
+    "tema": "Devolução em dobro de valores cobrados após o cancelamento",
+    "texto": "O cliente pode exigir a restituição em dobro do valor total pago indevidamente após o pedido de encerramento, acrescido de correção e juros, salvo se a empresa comprovar engano justificável.",
     "citacoes": [
      {
       "artigo": "cdc:42",
@@ -6500,26 +6421,35 @@
     ]
    },
    {
-    "tema": "Prazo de suspensão de cobrança",
-    "texto": "A empresa deve suspender a cobrança indevida no prazo máximo de quarenta e oito horas após a reclamação, pois a lei exige providências imediatas. Depende de a demanda ter sido registrada nos canais de atendimento.",
+    "tema": "Efeitos imediatos do cancelamento de serviço",
+    "texto": "O consumidor tem direito aos efeitos imediatos do cancelamento solicitado pelo aplicativo, pois a interrupção das cobranças deve ser imediata, exceto se houver justificativa expressa para processamento técnico.",
     "citacoes": [
      {
-      "artigo": "sac:21",
-      "trecho": "Diante de demanda relativa a serviço não solicitado ou cobrança indevida, o fornecedor deverá adotar providências imediatas para a suspensão do serviço ou da cobrança, de modo a assegurar a sua conclusão no prazo máximo de quarenta e oito horas."
+      "artigo": "sac:20",
+      "trecho": "os efeitos do pedido de cancelamento serão imediatos, independentemente do adimplemento contratual, exceto quando for justificada expressamente a necessidade de processamento técnico da demanda"
+     }
+    ]
+   },
+   {
+    "tema": "Comprovante eletrônico do pedido de cancelamento",
+    "texto": "A empresa tem a obrigação de encaminhar ao consumidor, por meio eletrônico, o comprovante do pedido de cancelamento realizado.",
+    "citacoes": [
+     {
+      "artigo": "sac:20",
+      "trecho": "o comprovante do pedido de cancelamento será encaminhado por meio eletrônico"
      }
     ]
    }
   ],
   "perguntas_ao_cliente": [
-   "Você possui o comprovante eletrônico ou print da mensagem de encerramento exibida pelo aplicativo em junho?",
-   "A empresa enviou por escrito a explicação detalhando que apenas um recurso adicional havia sido cancelado?"
+   "Qual foi a data exata em que o cancelamento foi solicitado no aplicativo em junho de 2026?"
   ],
   "sem_resposta": [],
   "problemas": []
  },
  "casos-novos:16": {
   "versao_da_busca": "5628f00c6ec9cb66",
-  "versao": "077b9694779183ab",
+  "versao": "ac5e807c43c99089",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Aluguei um carro para viajar no feriado de 7 de setembro de 2026. A locação custou R$ 780,00 por quatro dias.\nNa retirada do veículo, o funcionário fez uma vistoria rápida e me entregou a chave. Eu tirei algumas fotos do carro, inclusive de pequenos riscos na lateral.\nQuando devolvi o automóvel, no dia 11 de setembro, outro funcionário apontou um risco na mesma região e disse que eu teria causado o dano.\nA locadora cobrou R$ 1.850,00 pelo reparo e informou que descontaria o valor do meu cartão de crédito.\nMostrei as fotos feitas na retirada, mas disseram que elas não substituíam o laudo de vistoria oficial.\nTambém percebi que havia uma cobrança adicional de R$ 190,00 por limpeza, que não tinha sido mencionada na contratação.",
   "questoes": [
@@ -6550,37 +6480,55 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Cobrança de taxa não informada previamente",
-    "texto": "O cliente não deve arcar com a taxa de limpeza de R$ 190,00 se ela não foi informada na contratação, pois o fornecedor deve discriminar quaisquer despesas adicionais no preço. Depende de a cobrança realmente estar ausente das informações iniciais da oferta.",
+    "tema": "Cobrança de taxa de limpeza não informada",
+    "texto": "O cliente não precisa pagar a taxa de limpeza de R$ 190,00 porque o fornecedor deve discriminar no preço todas as despesas adicionais e prestar informações adequadas e claras.",
     "citacoes": [
      {
       "artigo": "comercio-eletronico:2",
       "trecho": "discriminação, no preço, de quaisquer despesas adicionais ou acessórias, tais como as de entrega ou seguros;"
+     },
+     {
+      "artigo": "cdc:6",
+      "trecho": "a informação adequada e clara sobre os diferentes produtos e serviços, com especificação correta de quantidade, características, composição, qualidade, tributos incidentes e preço"
      }
     ]
    },
    {
-    "tema": "Devolução em dobro por cobrança indevida",
-    "texto": "O cliente pode exigir a restituição em dobro do valor pago indevidamente, porque a cobrança por quantia indevida garante o direito à repetição do indébito com correção e juros. Depende de a cobrança não decorrer de engano justificável por parte da empresa.",
+    "tema": "Restituição de valor cobrado indevidamente",
+    "texto": "O consumidor pode receber de volta em dobro o valor pago indevidamente, acrescido de correção monetária e juros legais, salvo na hipótese de engano justificável.",
     "citacoes": [
      {
       "artigo": "cdc:42",
       "trecho": "O consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável."
      }
     ]
+   },
+   {
+    "tema": "Abusividade na cobrança por dano preexistente",
+    "texto": "A locadora não pode exigir o pagamento de R$ 1.850,00 por um risco que já existia na retirada, pois são vedadas e nulas as práticas e cláusulas que colocam o consumidor em desvantagem exagerada.",
+    "citacoes": [
+     {
+      "artigo": "cdc:51",
+      "trecho": "estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada, ou sejam incompatíveis com a boa-fé ou a eqüidade;"
+     },
+     {
+      "artigo": "cdc:6",
+      "trecho": "a proteção contra a publicidade enganosa e abusiva, métodos comerciais coercitivos ou desleais, bem como contra práticas e cláusulas abusivas ou impostas no fornecimento de produtos e serviços;"
+     }
+    ]
    }
   ],
   "perguntas_ao_cliente": [
-   "O valor do reparo e a taxa de limpeza já foram efetivamente descontados do seu cartão de crédito?"
+   "O valor cobrado pela locadora já foi efetivamente descontado do seu cartão de crédito?"
   ],
   "sem_resposta": [
-   "A locadora pode recusar as fotografias tiradas na retirada para cobrar por suposto dano preexistente?"
+   "Qual é o prazo legal para o consumidor contestar cobranças indevidas de danos em veículos alugados?"
   ],
   "problemas": []
  },
  "casos-novos:17": {
   "versao_da_busca": "e2e8f1ea8ef1a995",
-  "versao": "7de9964724b81394",
+  "versao": "224d10bfecae5071",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Estacionei meu veículo num estacionamento particular no dia 14 de dezembro de 2026, perto de um shopping.\nPaguei R$ 35,00 por aproximadamente três horas.\nQuando voltei, percebi que minha mochila tinha desaparecido do porta-malas. Dentro dela estavam um tablet de R$ 2.300,00, documentos e alguns objetos pessoais.\nProcurei o responsável pelo estacionamento e pedi acesso às imagens das câmeras.\nEle disse que o estabelecimento não se responsabilizava por objetos deixados dentro dos veículos e que essa informação estava escrita numa placa na entrada.\nSolicitei o registro da ocorrência e o acesso às gravações, mas o funcionário se recusou a fornecer qualquer informação naquele momento.\nFiz boletim de ocorrência e tenho o comprovante de pagamento do estacionamento.",
   "questoes": [
@@ -6613,8 +6561,8 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Responsabilidade civil por furto no estacionamento",
-    "texto": "O estacionamento particular responde pela reparação dos danos causados aos consumidores, porque o fornecedor de serviços responde independentemente da existência de culpa. Depende de o consumidor comprovar o prejuízo sofrido no dia 14 de dezembro de 2026.",
+    "tema": "Responsabilidade por danos no estacionamento",
+    "texto": "O estacionamento deve reparar os prejuízos causados aos consumidores, pois o fornecedor responde independentemente da existência de culpa pelos defeitos relativos à prestação dos serviços.",
     "citacoes": [
      {
       "artigo": "cdc:14",
@@ -6623,44 +6571,25 @@
     ]
    },
    {
-    "tema": "Nulidade de cláusula de isenção de responsabilidade",
-    "texto": "A regra informada na placa que exime o estabelecimento de responsabilidade é nula, porque são consideradas nulas as cláusulas que impossibilitam ou exoneram a responsabilidade do fornecedor. O estabelecimento só não será responsabilizado se provar a culpa exclusiva do consumidor ou de terceiro.",
+    "tema": "Nulidade de aviso de isenção",
+    "texto": "A regra de aviso que exime o estabelecimento de responsabilidade não tem validade jurídica, já que é vedada a estipulação contratual de cláusula que impossibilite, exonere ou atenue a obrigação de indenizar.",
     "citacoes": [
      {
-      "artigo": "cdc:51",
-      "trecho": "impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor"
-     },
-     {
-      "artigo": "cdc:14",
-      "trecho": "a culpa exclusiva do consumidor ou de terceiro."
-     }
-    ]
-   },
-   {
-    "tema": "Direito de acesso a registros e informações",
-    "texto": "O funcionário não pode impedir ou dificultar o acesso às informações e registros do consumidor, pois essa conduta configura crime punido com detenção ou multa. O direito abrange o acesso às informações arquivadas sobre o consumidor no estabelecimento.",
-    "citacoes": [
-     {
-      "artigo": "cdc:72",
-      "trecho": "Impedir ou dificultar o acesso do consumidor às informações que sobre ele constem em cadastros, banco de dados, fichas e registros"
-     },
-     {
-      "artigo": "cdc:43",
-      "trecho": "O consumidor, sem prejuízo do disposto no art. 86, terá acesso às informações existentes em cadastros, fichas, registros e dados pessoais e de consumo arquivados sobre ele"
+      "artigo": "cdc:25",
+      "trecho": "É vedada a estipulação contratual de cláusula que impossibilite, exonere ou atenue a obrigação de indenizar prevista nesta e nas seções anteriores."
      }
     ]
    }
   ],
-  "perguntas_ao_cliente": [
-   "Você possui nota fiscal ou comprovante de compra do tablet de R$ 2.300,00 e dos documentos que estavam na mochila?",
-   "O estabelecimento forneceu algum documento ou protocolo por escrito da recusa de atendimento no dia 14 de dezembro de 2026?"
+  "perguntas_ao_cliente": [],
+  "sem_resposta": [
+   "O direito de acesso às imagens das câmeras de segurança do estabelecimento."
   ],
-  "sem_resposta": [],
   "problemas": []
  },
  "casos-novos:18": {
   "versao_da_busca": "8e42d2877778ffde",
-  "versao": "4ae6eff1063b2ca9",
+  "versao": "d90826b7e52a3e37",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Doutor, aluguei um apartamento de uma pessoa física em março de 2025, por R$ 1.600,00 mensais.\nNo início do contrato, paguei R$ 4.800,00 de caução, equivalente a três meses de aluguel.\nEntreguei o imóvel no dia 30 de novembro de 2026, depois de dois anos de locação. Fiz a limpeza, pintei alguns cômodos e entreguei todas as chaves.\nO proprietário fez uma vistoria e disse que eu precisava pagar R$ 3.500,00 para pintura completa, troca de duas portas e reparos no piso.\nNão concordei porque alguns desses problemas já existiam quando entrei no imóvel.\nEle respondeu que só devolveria a caução depois que eu pagasse os reparos e apresentou três orçamentos feitos por profissionais escolhidos por ele.\nTenho fotos do apartamento do dia em que recebi as chaves e do dia em que entreguei.",
   "questoes": [
@@ -6694,7 +6623,7 @@
  },
  "casos-novos:19": {
   "versao_da_busca": "eb15a62a6252ceb6",
-  "versao": "063f0bfb84c26c4b",
+  "versao": "4c9f2c40ffa3f27e",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Comprei uma câmera profissional de uma pessoa que encontrei num grupo de fotografia no Facebook.\nO vendedor anunciou o equipamento por R$ 4.500,00 e disse que estava em perfeito estado.\nFiz o pagamento por Pix no dia 3 de dezembro de 2026 e combinamos de retirar a câmera pessoalmente.\nQuando cheguei em casa, percebi que o sensor apresentava manchas e que algumas funções não estavam funcionando.\nEntrei em contato com o vendedor e ele disse que não devolveria o dinheiro porque a câmera era usada e eu tinha tido a oportunidade de verificar o equipamento pessoalmente.\nEle também disse que não era loja, não era comerciante e que a venda tinha sido feita entre duas pessoas particulares.\nTenho os prints do anúncio, das conversas e o comprovante de pagamento.",
   "questoes": [
@@ -6721,14 +6650,55 @@
    "cdc:34",
    "cdc:12"
   ],
-  "afirmacoes": [],
-  "perguntas_ao_cliente": [],
+  "afirmacoes": [
+   {
+    "tema": "Direitos por defeito no produto",
+    "texto": "O comprador pode exigir a substituição do produto ou a restituição imediata da quantia paga de R$ 4.500,00 se o vício não for sanado no prazo máximo de trinta dias, ou de forma imediata caso o problema comprometa a qualidade da câmera.",
+    "citacoes": [
+     {
+      "artigo": "cdc:18",
+      "trecho": "Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha:"
+     },
+     {
+      "artigo": "cdc:18",
+      "trecho": "O consumidor poderá fazer uso imediato das alternativas do § 1º deste artigo sempre que, em razão da extensão do vício, a substituição das partes viciadas puder comprometer a qualidade ou características do produto, diminuir-lhe o valor ou se tratar de produto essencial."
+     }
+    ]
+   },
+   {
+    "tema": "Prazo para reclamar de vício oculto",
+    "texto": "O cliente pode reclamar do vício oculto da câmera em até noventa dias, contados a partir do momento em que o defeito ficou evidenciado.",
+    "citacoes": [
+     {
+      "artigo": "cdc:26",
+      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis."
+     },
+     {
+      "artigo": "cdc:26",
+      "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito."
+     }
+    ]
+   },
+   {
+    "tema": "Vinculação da oferta e publicidade",
+    "texto": "A informação ou publicidade suficientemente precisa veiculada pelo vendedor obriga-o e integra o contrato celebrado, caso seja configurada a relação de fornecimento.",
+    "citacoes": [
+     {
+      "artigo": "cdc:30",
+      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
+     }
+    ]
+   }
+  ],
+  "perguntas_ao_cliente": [
+   "O vendedor comercializa equipamentos fotográficos com frequência ou exerce atividade comercial profissional?"
+  ],
   "sem_resposta": [],
   "problemas": []
  },
  "casos-novos:20": {
   "versao_da_busca": "71cf67888623516f",
-  "versao": "729088cb89ca631c",
+  "versao": "5ae51412828d95ab",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Doutor, trabalhei durante 10 meses numa empresa de entregas, começando em fevereiro de 2026.\nA empresa me contratou como prestador de serviços e pagava R$ 2.500,00 por mês.\nEu tinha horário fixo de segunda a sábado, precisava cumprir metas diárias, utilizava uniforme da empresa e recebia ordens diretamente de um supervisor.\nNunca assinaram minha carteira de trabalho.\nQuando saí da empresa, no dia 10 de dezembro, pedi o pagamento dos valores que considerava pendentes, incluindo férias e décimo terceiro.\nO responsável respondeu que eu era apenas um prestador autônomo e que não tinha direito a esses pagamentos.\nTambém informou que descontaria R$ 800,00 porque alguns equipamentos utilizados durante o trabalho não foram devolvidos.\nTenho mensagens, comprovantes bancários, escalas e registros dos horários em que trabalhei.",
   "questoes": [

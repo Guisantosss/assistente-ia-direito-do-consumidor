@@ -48,7 +48,7 @@ from .responder import Assistente
 RESPOSTAS = PASTA / "respostas.json"
 USO = PASTA / ".uso-do-dia.json"
 JUIZ = "gemini-3.6-flash"
-POR_JULGAMENTO = 8
+POR_JULGAMENTO = 10
 EM_PARALELO = 2
 # O site no ar usa a mesma cota gratuita, de 500 pedidos por dia. A avaliação para antes do fim
 # dela para sobrar pelo menos 75 casos para os visitantes.
