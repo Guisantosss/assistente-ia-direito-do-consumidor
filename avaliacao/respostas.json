@@ -3603,7 +3603,22 @@
    "O consumidor possui a ordem de serviço ou comprovante de atendimento da assistência técnica informando as datas em que o aparelho foi deixado e retirado?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está devidamente amparada no artigo 18, §§ 1º e 3º, e no artigo 51 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reproduz com exatidão os prazos e regras de decadência previstos no artigo 26 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta orienta concretamente o consumidor sobre os prazos e opções legais para resolver o problema com o produto.",
+   "responde": true
+  }
  },
  "casos:2": {
   "versao_da_busca": "3c938eb2d5024967",
@@ -3676,7 +3691,26 @@
   "sem_resposta": [
    "O direito a indenização por danos morais decorrente do envio de produto com cor diferente."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está em perfeita consonância com o direito de arrependimento estabelecido no artigo 49 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está respaldada pelo artigo 49 do CDC e pelo artigo 5º do Decreto do Comércio Eletrônico.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação baseia-se na obrigação de vinculação da oferta expressa no artigo 30 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece objetivamente a ilegalidade da cobrança de frete e o direito ao cancelamento.",
+   "responde": true
+  }
  },
  "casos:3": {
   "versao_da_busca": "bd8e541962a2e7b1",
@@ -3763,7 +3797,30 @@
   "sem_resposta": [
    "A academia pode cobrar multa de fidelidade em caso de mudança de cidade por motivo de trabalho?"
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação fundamenta-se exatamente no artigo 42, parágrafo único, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reflete a regra de imediatismo do cancelamento prevista no artigo 20 do Decreto do SAC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reproduz o direito de correção de dados cadastrais conforme o artigo 43, § 3º, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação encontra-se em total acordo com a responsabilidade objetiva prevista no artigo 14 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta soluciona as dúvidas sobre ressarcimento, cancelamento imediato e restrições cadastrais.",
+   "responde": true
+  }
  },
  "casos:4": {
   "versao_da_busca": "b6e34c074f650711",
@@ -3816,7 +3873,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação apoia-se diretamente no artigo 35, inciso I, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está em conformidade com o princípio da vinculação da oferta constante do artigo 30 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta traz o dado concreto necessário para o consumidor exigir a compra pelo valor anunciado.",
+   "responde": true
+  }
  },
  "casos:5": {
   "versao_da_busca": "0ab0cdfdb528a386",
@@ -3898,7 +3970,26 @@
   "sem_resposta": [],
   "problemas": [
    "trecho que não está em cdc:39: 'prevalecer-se da fraqueza ou ignorância do consumidor, tendo em vista sua idade, saúde, conhecimento ou condição social, para impingir-lhe produtos ou serviços'"
-  ]
+  ],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação baseia-se no artigo 39, inciso III e parágrafo único, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está em consonância com a regra de repetição do indébito do artigo 42, parágrafo único, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reproduz adequadamente a responsabilidade objetiva insculpida no artigo 14 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece a ausência de obrigação de pagamento e o direito à devolução dos valores descontados.",
+   "responde": true
+  }
  },
  "casos:6": {
   "versao_da_busca": "32fb3715601a2bc0",
@@ -3976,7 +4067,26 @@
    "Você registrou por escrito a reclamação feita à revenda e a data em que ocorreu?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A exigência de que o defeito não decorra de mau uso adiciona uma condição não constante nos artigos citados.",
+     "sustentada": false
+    },
+    {
+     "motivo": "A afirmação restringe a nulidade da cláusula contratual a um requisito não previsto no artigo 51, inciso I, do CDC.",
+     "sustentada": false
+    },
+    {
+     "motivo": "A afirmação reproduz fielmente as regras de decadência para vício oculto do artigo 26 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta fundamenta a abusividade da cláusula de exoneração e os prazos de reclamação para o consumidor.",
+   "responde": true
+  }
  },
  "casos:7": {
   "versao_da_busca": "5f9cc6db923cabbc",
@@ -4065,7 +4175,30 @@
   "problemas": [
    "trecho que não está em cdc:20: 'podendo o consumidor exigir, alternativamente e à sua escolha: II - a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos; III - o abatimento proporcional do preço.'",
    "trecho que não está em cdc:35: 'Se o fornecedor de produtos ou serviços recusar cumprimento à oferta, apresentação ou publicidade, o consumidor poderá, alternativamente e à sua livre escolha: III - rescindir o contrato, com direito à restituição de quantia eventualmente antecipada, monetariamente atualizada, e a perdas e danos.'"
-  ]
+  ],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação fundamenta-se nas opções postas à disposição do consumidor pelo artigo 20 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reproduz corretamente os prazos e hipóteses de obstáculo da decadência previstos no artigo 26 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está amparada pela regra de vinculação da oferta contida no artigo 30 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação alinha-se com a proibição de cláusulas contratuais abusivas prevista no artigo 51, inciso IV, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa com precisão os caminhos legais disponíveis para contestar o descumprimento do contrato.",
+   "responde": true
+  }
  },
  "casos:8": {
   "versao_da_busca": "c71495914efab703",
@@ -4123,7 +4256,22 @@
    "Você tem os comprovantes dos gastos com medicamentos, transporte e consultas?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz com fidelidade a responsabilidade objetiva do fornecedor de serviços prevista no artigo 14 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A exigência de comprovação de danos no próprio local insere uma condição não constante nos artigos citados.",
+     "sustentada": false
+    }
+   ],
+   "motivo": "A resposta esclarece ao consumidor o direito ao ressarcimento com base na responsabilidade do estabelecimento.",
+   "responde": true
+  }
  },
  "casos:9": {
   "versao_da_busca": "f2101fa082b660e7",
@@ -4206,7 +4354,26 @@
   "sem_resposta": [],
   "problemas": [
    "trecho que não está em cdc:18: 'São impróprios ao uso e consumo: II - os produtos deteriorados, alterados, adulterados, avariados, falsificados, corrompidos, fraudados, nocivos à vida ou à saúde, perigosos ou, ainda, aqueles em desacordo com as normas regulamentares de fabricação, distribuição ou apresentação;'"
-  ]
+  ],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está inteiramente amparada no artigo 26, inciso II e parágrafos 1º e 2º, inciso I, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reflete com exatidão o disposto nos artigos 30 e 35, inciso I, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 18, parágrafo 1º, inciso II, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta fundamenta corretamente os direitos do consumidor com base nos artigos citados quanto ao prazo, cumprimento da oferta e restituição do valor.",
+   "responde": true
+  }
  },
  "casos:10": {
   "versao_da_busca": "ae8d5c9db536feb9",
@@ -4292,7 +4459,30 @@
   "sem_resposta": [
    "Como corrigir o nome no cadastro de inadimplentes caso ele já tenha sido enviado."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está em conformidade com o artigo 20, parágrafo 1º, inciso II, do Decreto do SAC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 14, caput, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 42, parágrafo único, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "O artigo 42 do CDC veda constrangimento e ameaça na cobrança, mas não menciona especificamente a proibição de ameaçar envio a órgãos de proteção ao crédito.",
+     "sustentada": false
+    }
+   ],
+   "motivo": "A resposta esclarece a situação do consumidor com base nos artigos apresentados sobre cancelamento, responsabilidade do fornecedor e cobrança.",
+   "responde": true
+  }
  },
  "casos:11": {
   "versao_da_busca": "2573f3ea61c39203",
@@ -4356,7 +4546,22 @@
    "Existe no contrato alguma previsão de taxa administrativa ou percentual de retenção em caso de rescisão?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação fundamenta-se devidamente no artigo 51, inciso IV e parágrafo 1º, inciso III, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "O artigo 42, parágrafo único, trata da repetição de indébito em cobranças indevidas de débitos, o que não se aplica à retenção contratual de sinal por cancelamento, além de inventar essa condição de enquadramento.",
+     "sustentada": false
+    }
+   ],
+   "motivo": "A resposta trata expressamente da abusividade da cláusula de retenção integral e da possibilidade de devolução de parte do valor pago.",
+   "responde": true
+  }
  },
  "casos:12": {
   "versao_da_busca": "432520e31722e6d4",
@@ -4425,7 +4630,22 @@
   "sem_resposta": [
    "A farmácia pode se recusar a registrar a reclamação do consumidor no estabelecimento físico?"
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O artigo 18 exige o decurso do prazo de trinta dias para a restituição imediata ou a caracterização de exceção, omitindo essa condição, além de afirmar regra sobre embalagem aberta/fechada não prevista na lei.",
+     "sustentada": false
+    },
+    {
+     "motivo": "A afirmação fundamenta-se com exatidão no artigo 26, inciso I e parágrafo 1º, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa os direitos do consumidor sobre o prazo para reclamar de produto vencido com base na legislação citada.",
+   "responde": true
+  }
  },
  "casos:13": {
   "versao_da_busca": "c33073acf37337ea",
@@ -4484,7 +4704,22 @@
   "sem_resposta": [
    "A responsabilidade civil específica por compras realizadas por menor de idade sem capacidade civil."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O artigo 39, parágrafo único, do CDC não impõe a condição de comprovar que a compra não foi autorizada pelo titular da conta para equiparar o produto/serviço não solicitado a amostra grátis.",
+     "sustentada": false
+    },
+    {
+     "motivo": "A afirmação encontra amparo direto no artigo 42, parágrafo único, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta analisa os direitos de contestação e repetição do indébito diante de cobranças não autorizadas de acordo com os artigos fornecidos.",
+   "responde": true
+  }
  },
  "casos:14": {
   "versao_da_busca": "94a57a1ef32b6fca",
@@ -4555,7 +4790,26 @@
    "Existe previsão de nova data de entrega formalizada pela construtora?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação encontra amparo exato no artigo 12, caput e parágrafo 3º, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "O artigo 35 do CDC, que trata das opções do consumidor diante da recusa de cumprimento da oferta, não consta na lista de artigos fornecidos para o caso.",
+     "sustentada": false
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 39, inciso XII, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta aborda a responsabilidade da construtora e a abusividade da falta de prazo definido com base nos artigos indicados.",
+   "responde": true
+  }
  },
  "casos:15": {
   "versao_da_busca": "06da01c52985fc12",
@@ -4622,7 +4876,26 @@
    "Houve alguma informação ou anúncio prévio do cinema sobre a proibição de entrada de alimentos?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O artigo 39, inciso I, do CDC proíbe a venda casada de forma objetiva, sem condicionar a ilicitude à exigência de vantagem excessiva.",
+     "sustentada": false
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 51, inciso IV, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação encontra amparo direto no artigo 30 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta avalia a abusividade da proibição de alimentos externos e a obrigatoriedade da oferta com apoio na legislação citada.",
+   "responde": true
+  }
  },
  "casos:16": {
   "versao_da_busca": "6337f5b805bbfbf1",
@@ -4705,7 +4978,26 @@
    "Você chegou a efetuar o pagamento da cobrança de R$ 389,90 exigida pela empresa?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação fundamenta-se adequadamente no artigo 21, parágrafo 3º, do Decreto do SAC e no artigo 39, parágrafo único, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação encontra amparo direto no artigo 43, parágrafo 3º, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 14, caput e parágrafo 3º, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta orienta detalhadamente o consumidor sobre a suspensão da cobrança, correção do cadastro e responsabilidade da empresa com base nos artigos fornecidos.",
+   "responde": true
+  }
  },
  "casos:17": {
   "versao_da_busca": "c4bb5ac6cf5d0562",
@@ -4776,7 +5068,26 @@
   "sem_resposta": [
    "A restituição em dobro de valores pagos que não decorrem de cobrança indevida de dívida."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação encontra amparo no artigo 20 do CDC, que garante ao consumidor a escolha entre a restituição imediata da quantia paga, a reexecução ou o abatimento proporcional do preço.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está em conformidade com o artigo 30 do CDC, segundo o qual a informação veiculada obriga o fornecedor e integra o contrato.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 51, inciso II, do CDC, que estabelece ser nula a cláusula que subtraia ao consumidor a opção de reembolso.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta soluciona o caso do consumidor fundamentando expressamente o direito à devolução dos valores com base nos artigos citados.",
+   "responde": true
+  }
  },
  "casos:18": {
   "versao_da_busca": "4d4a5e91afc1fdff",
@@ -4819,7 +5130,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz a regra do artigo 39, inciso IX, do CDC sobre a proibição de recusar venda a quem se disponha a pronto pagamento.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece a aplicabilidade da regra de pronto pagamento da lei consumerista ao problema apresentado pelo consumidor.",
+   "responde": true
+  }
  },
  "casos:19": {
   "versao_da_busca": "98a51423f0383293",
@@ -4902,7 +5224,30 @@
    "Você possui o anúncio da viagem e os comprovantes dos gastos extras de R$ 1.200,00?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação baseia-se no artigo 30 do CDC, que vincula o fornecedor à oferta veiculada.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação corresponde aos direitos previstos no artigo 35, incisos I e III, do CDC diante da recusa do cumprimento da oferta.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está respaldada no artigo 51, inciso I, do CDC, que invalida cláusulas de exoneração ou atenuação da responsabilidade do fornecedor por vícios.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação fundamenta-se no artigo 20, incisos II e III, do CDC, aplicáveis aos casos de disparidade com a oferta.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta analisa os descumprimentos do pacote contratado e apresenta as alternativas legais cabíveis ao consumidor.",
+   "responde": true
+  }
  },
  "casos:20": {
   "versao_da_busca": "dbf88f30357d20b2",
@@ -4993,7 +5338,30 @@
   "sem_resposta": [
    "A exigência do fabricante de envio prévio do produto para análise antes de avaliar a indenização."
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reflete com exatidão a responsabilidade objetiva do fabricante e suas excludentes previstas no artigo 12 e seu § 3º do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação corresponde ao prazo prescricional de cinco anos estipulado no artigo 27 do CDC para reparação de danos por fato do produto.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é amparada pelo artigo 26, inciso II e § 1º, do CDC, que fixa o prazo de noventa dias para vício de produtos duráveis a contar da entrega.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação está embasada no artigo 13 do CDC, que define as hipóteses de responsabilidade do comerciante.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta aborda perfeitamente a responsabilidade pelo acidente de consumo, prazos e a conduta da loja e do fabricante.",
+   "responde": true
+  }
  },
  "casos-novos:1": {
   "versao_da_busca": "58beac4037cd5f16",
