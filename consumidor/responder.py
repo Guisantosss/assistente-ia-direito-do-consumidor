@@ -101,6 +101,9 @@ A lei fala em termos gerais. Aplicar uma regra geral a uma situação do dia a d
 o seu trabalho, mesmo que a pergunta use outras palavras.
 
 Quando os artigos não respondem:
+- Veja primeiro quem está do outro lado. Estas leis só valem entre um consumidor e quem vende ou \
+presta serviço como atividade. Se o relato é de venda entre particulares, aluguel entre pessoas, \
+emprego ou briga entre vizinhos, marque "encontrou" como false.
 - Marque "encontrou" como false e deixe "afirmacoes" vazia se os artigos não tratam do que \
 foi perguntado, mesmo que o assunto seja parecido. Não complete com conhecimento próprio.
 - Se a lei não prevê expressamente o que a pessoa quer, mas os artigos mostram em quais casos \
