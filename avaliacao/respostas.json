@@ -2086,7 +2086,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está de acordo com o art. 54-C, II, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reproduz o disposto no art. 43, § 3º, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece expressamente que o banco não pode anunciar o empréstimo dessa forma.",
+   "responde": true
+  }
  },
  "perguntas:32": {
   "versao_da_busca": "f0650c2c0fda2005",
@@ -2161,7 +2176,26 @@
    "Você notificou a administradora do cartão com antecedência de pelo menos 10 dias contados da data de vencimento da fatura?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reflete precisamente as condições trazidas no art. 54-G, I, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reproduz a regra constante do art. 39, III e parágrafo único, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reproduz fielmente a regra do art. 42, parágrafo único, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma que o consumidor pode pagar a fatura deduzindo o valor contestado e indica o requisito legal.",
+   "responde": true
+  }
  },
  "perguntas:33": {
   "versao_da_busca": "a58fa8dab8a5dfe3",
@@ -2202,7 +2236,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação traduz exatamente o art. 101, I, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta afirma claramente que a ação pode ser proposta no domicílio do próprio consumidor.",
+   "responde": true
+  }
  },
  "perguntas:34": {
   "versao_da_busca": "aa582f2eec8d2976",
@@ -2259,7 +2304,22 @@
    "Em qual data você tomou conhecimento do dano e de sua autoria?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz a hipótese prevista no art. 13, I, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação reproduz a regra do prazo prescricional prevista no art. 27 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma expressamente a responsabilidade do comerciante quando o fabricante não puder ser identificado.",
+   "responde": true
+  }
  },
  "perguntas:35": {
   "versao_da_busca": "27da14b37c998538",
@@ -2320,7 +2380,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reflete o parágrafo único do art. 32 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação traz as regras sobre prazos decadenciais do art. 26 do CDC para produtos duráveis.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta atende à pergunta ao explicar a obrigação de manutenção de peças por período razoável de tempo.",
+   "responde": true
+  }
  },
  "perguntas:36": {
   "versao_da_busca": "9e96edfd74098c21",
@@ -2361,7 +2436,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação fundamenta-se corretamente no caput do art. 22 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece expressamente a obrigação de continuidade dos serviços essenciais.",
+   "responde": true
+  }
  },
  "perguntas:37": {
   "versao_da_busca": "ef1ca2f5d200ec50",
@@ -2406,7 +2492,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reflete o disposto no art. 2º, I e II, do Decreto de Comércio Eletrônico.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta afirma que o site de vendas deve exibir essas informações em local de destaque.",
+   "responde": true
+  }
  },
  "perguntas:38": {
   "versao_da_busca": "ca977425f7291fc4",
@@ -2447,7 +2544,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação traz exatamente a faixa horária e condições do art. 14, § 1º, do Decreto do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta indica com precisão o horário estabelecido pela norma legal.",
+   "responde": true
+  }
  },
  "perguntas:39": {
   "versao_da_busca": "a058f57c6c9a9402",
@@ -2490,7 +2598,18 @@
    "A ligação que caiu era um atendimento feito por pessoa humana?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz a regra expressa no art. 14, § 3º, do Decreto do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma a obrigação de retorno de chamada e detalha o prazo e requisitos.",
+   "responde": true
+  }
  },
  "perguntas:40": {
   "versao_da_busca": "70371c8642c46283",
@@ -2531,7 +2650,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação traduz o texto do caput do art. 21 do Decreto do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa objetivamente o prazo de 7 dias corridos para o atendimento da demanda.",
+   "responde": true
+  }
  },
  "perguntas:41": {
   "versao_da_busca": "d6f5d078a62f1358",
@@ -2572,7 +2702,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está totalmente amparada pelo caput do artigo 19 do Decreto do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa corretamente o prazo mínimo de noventa dias para guarda das gravações.",
+   "responde": true
+  }
  },
  "perguntas:42": {
   "versao_da_busca": "e8c396cfc8c50fde",
@@ -2613,7 +2754,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reflete com precisão a regra de gratuidade estabelecida no caput do artigo 8º do Decreto do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta confirma de forma direta que o acesso ao SAC não pode acarretar cobrança ao consumidor.",
+   "responde": true
+  }
  },
  "perguntas:43": {
   "versao_da_busca": "f9d2cd10021564d4",
@@ -2666,7 +2818,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação fundamenta-se no artigo 20, § 1º, I, do Decreto do SAC, que garante o cancelamento pelo mesmo canal da contratação.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pela proibição de exigir outro canal de atendimento prevista no artigo 20, § 1º, I, do Decreto do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece expressamente que a empresa não pode exigir o cancelamento por telefone se o serviço foi contratado por aplicativo.",
+   "responde": true
+  }
  },
  "perguntas:44": {
   "versao_da_busca": "a63214d72283f763",
@@ -2707,7 +2874,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz rigorosamente a proibição de veiculação de mensagens publicitárias contida no artigo 6º, I, do Decreto do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta responde diretamente à dúvida do consumidor, confirmando a proibição de mensagens publicitárias durante a espera.",
+   "responde": true
+  }
  },
  "perguntas:45": {
   "versao_da_busca": "8f586476c9f1a67d",
@@ -2752,7 +2930,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação está integralmente de acordo com o artigo 15, I e § 1º, do Decreto do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta fornece os tempos máximos de espera detalhados pela regulamentação do SAC.",
+   "responde": true
+  }
  },
  "perguntas:46": {
   "versao_da_busca": "e318ada4ee8ff9db",
@@ -2839,7 +3028,22 @@
   "sem_resposta": [
    "A companhia aérea é obrigada a fornecer hospedagem após atraso de quatro horas no voo?"
   ],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação é sustentada pelo disposto no artigo 30 do CDC referente ao caráter vinculante da informação precisa.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação encontra amparo no artigo 14 do CDC sobre a responsabilidade objetiva do fornecedor de serviços.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta não informa concretamente se o atraso de quatro horas gera obrigação de fornecimento de hotel.",
+   "responde": false
+  }
  },
  "perguntas:48": {
   "versao_da_busca": "8aaaa32f506399e8",
@@ -3272,7 +3476,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação corresponde integralmente ao texto do artigo 1º do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta define claramente o que é o Código de Defesa do Consumidor com base na legislação.",
+   "responde": true
+  }
  },
  "perguntas-extras:2": {
   "versao_da_busca": "1931dcc0e7bd4936",
@@ -3317,7 +3532,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação combina corretamente a definição de consumidor e sua equiparação contidas no artigo 2º e parágrafo único do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta define com precisão quem é considerado consumidor segundo a lei.",
+   "responde": true
+  }
  },
  "perguntas-extras:3": {
   "versao_da_busca": "87d5e321f6a2d612",
@@ -3358,7 +3584,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação resume de forma fiel a definição legal de fornecedor constante do caput do artigo 3º do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta conceitua adequadamente o fornecedor segundo o CDC.",
+   "responde": true
+  }
  },
  "perguntas-extras:4": {
   "versao_da_busca": "b77cf3a8814ee511",
@@ -3399,7 +3636,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação fundamenta-se no artigo 1º do CDC, que expressa o objetivo e a natureza das normas consumeristas.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta expõe o propósito central das normas do CDC conforme o texto legal.",
+   "responde": true
+  }
  },
  "perguntas-extras:5": {
   "versao_da_busca": "da327466dffc7669",
@@ -3480,7 +3728,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A afirmação reproduz corretamente os prazos e a forma de contagem inicial para vício oculto previstos no art. 26, I, II e § 3º, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta informa com precisão os prazos e o momento inicial da contagem para a reclamação de vícios ocultos.",
+   "responde": true
+  }
  },
  "perguntas-extras:7": {
   "versao_da_busca": "ca79dc8a340c528f",
@@ -3521,7 +3780,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O prazo de 7 dias contados da assinatura ou recebimento para desistência de compra fora do estabelecimento comercial está previsto no art. 49 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta indica expressamente o prazo de 7 dias para o exercício do direito de arrependimento em compras online.",
+   "responde": true
+  }
  },
  "perguntas-extras:8": {
   "versao_da_busca": "54ae0b46326f3add",
@@ -3562,7 +3832,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A caracterização da venda casada como prática abusiva proibida decorre do art. 39, I, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta define o conceito de venda casada e afirma expressamente que a conduta é vedada.",
+   "responde": true
+  }
  },
  "perguntas-extras:9": {
   "versao_da_busca": "b7ae306024220f24",
@@ -3627,7 +3908,22 @@
    "O defeito era aparente ou oculto?"
   ],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "As opções do consumidor após transcorrido o prazo de 30 dias para sanar o vício e as hipóteses de uso imediato constam no art. 18, §§ 1º e 3º, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "Os prazos de decadência e o termo inicial para vício oculto estão dispostos no art. 26, caput, § 1º e § 3º, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta explica as condições sob as quais a loja deve consertar ou efetuar a troca do produto com defeito.",
+   "responde": true
+  }
  },
  "perguntas-extras:10": {
   "versao_da_busca": "ab443780e967c3f2",
@@ -3700,7 +3996,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A possibilidade de escolha entre troca, devolução da quantia ou abatimento quando o vício não é sanado em 30 dias está prevista no art. 18, § 1º, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "Os prazos decadenciais de reclamação para produtos duráveis e não duráveis constam no art. 26, I, II e § 1º, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta traz com clareza as consequências legais aplicáveis quando o vício não é sanado no prazo limite.",
+   "responde": true
+  }
  },
  "perguntas-extras:11": {
   "versao_da_busca": "58767d69eb05d56e",
@@ -3795,7 +4106,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A vinculação da oferta e a integração das informações veiculadas ao contrato derivam do art. 30 do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "As alternativas para o descumprimento da oferta pelo fornecedor estão expressas no art. 35 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta esclarece que o fornecedor é obrigado a cumprir o valor divulgado e apresenta as opções do consumidor.",
+   "responde": true
+  }
  },
  "perguntas-extras:13": {
   "versao_da_busca": "a5cc5b3a44bd06c3",
@@ -3852,7 +4178,22 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A definição de propaganda enganosa por informação falsa ou por omissão de dado essencial fundamenta-se no art. 37, §§ 1º e 3º, do CDC.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A regra de vinculação da publicidade veiculada ao contrato decorre do art. 30 do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta conceitua propaganda enganosa conforme os critérios legais estabelecidos no CDC.",
+   "responde": true
+  }
  },
  "perguntas-extras:14": {
   "versao_da_busca": "648e4e5f32cdb946",
@@ -3895,7 +4236,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "O direito à repetição do indébito em dobro com juros e correção monetária encontra respaldo no art. 42, parágrafo único, do CDC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta indica qual a compensação cabível ao consumidor quando cobrado por valor já pago.",
+   "responde": true
+  }
  },
  "perguntas-extras:15": {
   "versao_da_busca": "45c7f04e23c5eaa3",
@@ -3940,7 +4292,18 @@
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": []
+  "problemas": [],
+  "juiz": "gemini-3.6-flash",
+  "julgamento": {
+   "afirmacoes": [
+    {
+     "motivo": "A composição do Sistema Nacional de Defesa do Consumidor e o destaque aos Procons encontram-se no art. 105 do CDC e no art. 22 do Decreto do SAC.",
+     "sustentada": true
+    }
+   ],
+   "motivo": "A resposta menciona expressamente quais entidades e órgãos públicos o consumidor pode acionar para resolver litígios.",
+   "responde": true
+  }
  },
  "casos:1": {
   "versao_da_busca": "e45a6af8ce316883",
@@ -7176,7 +7539,7 @@
  },
  "casos-novos:16": {
   "versao_da_busca": "5628f00c6ec9cb66",
-  "versao": "ac5e807c43c99089",
+  "versao": "6a6217221405beb5",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Aluguei um carro para viajar no feriado de 7 de setembro de 2026. A locação custou R$ 780,00 por quatro dias.\nNa retirada do veículo, o funcionário fez uma vistoria rápida e me entregou a chave. Eu tirei algumas fotos do carro, inclusive de pequenos riscos na lateral.\nQuando devolvi o automóvel, no dia 11 de setembro, outro funcionário apontou um risco na mesma região e disse que eu teria causado o dano.\nA locadora cobrou R$ 1.850,00 pelo reparo e informou que descontaria o valor do meu cartão de crédito.\nMostrei as fotos feitas na retirada, mas disseram que elas não substituíam o laudo de vistoria oficial.\nTambém percebi que havia uma cobrança adicional de R$ 190,00 por limpeza, que não tinha sido mencionada na contratação.",
   "questoes": [
@@ -7207,22 +7570,18 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Cobrança de taxa de limpeza não informada",
-    "texto": "O cliente não precisa pagar a taxa de limpeza de R$ 190,00 porque o fornecedor deve discriminar no preço todas as despesas adicionais e prestar informações adequadas e claras.",
+    "tema": "Cobrança de despesa adicional não informada",
+    "texto": "O cliente pode recusar o pagamento da taxa de limpeza de R$ 190,00 porque a oferta deve conter a discriminação no preço de quaisquer despesas adicionais ou acessórias.",
     "citacoes": [
      {
       "artigo": "comercio-eletronico:2",
-      "trecho": "discriminação, no preço, de quaisquer despesas adicionais ou acessórias, tais como as de entrega ou seguros;"
-     },
-     {
-      "artigo": "cdc:6",
-      "trecho": "a informação adequada e clara sobre os diferentes produtos e serviços, com especificação correta de quantidade, características, composição, qualidade, tributos incidentes e preço"
+      "trecho": "discriminação, no preço, de quaisquer despesas adicionais ou acessórias, tais como as de entrega ou seguros"
      }
     ]
    },
    {
     "tema": "Restituição de valor cobrado indevidamente",
-    "texto": "O consumidor pode receber de volta em dobro o valor pago indevidamente, acrescido de correção monetária e juros legais, salvo na hipótese de engano justificável.",
+    "texto": "O consumidor cobrado em quantia indevida tem direito à devolução do dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável.",
     "citacoes": [
      {
       "artigo": "cdc:42",
@@ -7231,50 +7590,44 @@
     ]
    },
    {
-    "tema": "Abusividade na cobrança por dano preexistente",
-    "texto": "A locadora não pode exigir o pagamento de R$ 1.850,00 por um risco que já existia na retirada, pois são vedadas e nulas as práticas e cláusulas que colocam o consumidor em desvantagem exagerada.",
+    "tema": "Proteção contra práticas comerciais abusivas",
+    "texto": "A locadora não pode exigir o pagamento de R$ 1.850,00 pelo risco já existente e fotografado na retirada, pois o consumidor tem direito à proteção contra métodos comerciais desleais e práticas abusivas.",
     "citacoes": [
      {
-      "artigo": "cdc:51",
-      "trecho": "estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada, ou sejam incompatíveis com a boa-fé ou a eqüidade;"
-     },
-     {
       "artigo": "cdc:6",
-      "trecho": "a proteção contra a publicidade enganosa e abusiva, métodos comerciais coercitivos ou desleais, bem como contra práticas e cláusulas abusivas ou impostas no fornecimento de produtos e serviços;"
+      "trecho": "proteção contra a publicidade enganosa e abusiva, métodos comerciais coercitivos ou desleais, bem como contra práticas e cláusulas abusivas ou impostas no fornecimento de produtos e serviços"
      }
     ]
    }
   ],
-  "perguntas_ao_cliente": [
-   "O valor cobrado pela locadora já foi efetivamente descontado do seu cartão de crédito?"
-  ],
+  "perguntas_ao_cliente": [],
   "sem_resposta": [
-   "Qual é o prazo legal para o consumidor contestar cobranças indevidas de danos em veículos alugados?"
+   "Qual é o prazo limite para o cliente contestar cobranças de danos apontados pela locadora na devolução?"
   ],
   "problemas": [],
   "juiz": "gemini-3.6-flash",
   "julgamento": {
    "afirmacoes": [
     {
-     "motivo": "A afirmação fundamenta-se no artigo 6º, III, do CDC e no artigo 2º, IV, do Decreto do Comércio Eletrônico.",
+     "motivo": "A exigência de discriminação de despesas adicionais no preço da oferta está expressa no art. 2º, IV, do Decreto do Comércio Eletrônico.",
      "sustentada": true
     },
     {
-     "motivo": "A afirmação está de acordo com o artigo 42, parágrafo único, do CDC.",
+     "motivo": "O direito à devolução do dobro do valor pago indevidamente está previsto no art. 42, parágrafo único, do CDC.",
      "sustentada": true
     },
     {
-     "motivo": "A afirmação encontra amparo nos artigos 6º, IV, e 51, IV, do CDC.",
+     "motivo": "O direito à proteção contra métodos desleais e práticas abusivas do fornecedor fundamenta-se no art. 6º, IV, do CDC.",
      "sustentada": true
     }
    ],
-   "motivo": "A resposta aborda a ilegalidade das cobranças indevidas de reparo e limpeza com base nos artigos apresentados.",
+   "motivo": "A resposta soluciona a cobrança indevida do reparo do risco pré-existente e a ausência de informação prévia da taxa de limpeza.",
    "responde": true
   }
  },
  "casos-novos:17": {
   "versao_da_busca": "e2e8f1ea8ef1a995",
-  "versao": "224d10bfecae5071",
+  "versao": "866a3d28fcfaa3f6",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Estacionei meu veículo num estacionamento particular no dia 14 de dezembro de 2026, perto de um shopping.\nPaguei R$ 35,00 por aproximadamente três horas.\nQuando voltei, percebi que minha mochila tinha desaparecido do porta-malas. Dentro dela estavam um tablet de R$ 2.300,00, documentos e alguns objetos pessoais.\nProcurei o responsável pelo estacionamento e pedi acesso às imagens das câmeras.\nEle disse que o estabelecimento não se responsabilizava por objetos deixados dentro dos veículos e que essa informação estava escrita numa placa na entrada.\nSolicitei o registro da ocorrência e o acesso às gravações, mas o funcionário se recusou a fornecer qualquer informação naquele momento.\nFiz boletim de ocorrência e tenho o comprovante de pagamento do estacionamento.",
   "questoes": [
@@ -7307,50 +7660,68 @@
   ],
   "afirmacoes": [
    {
-    "tema": "Responsabilidade por danos no estacionamento",
-    "texto": "O estacionamento deve reparar os prejuízos causados aos consumidores, pois o fornecedor responde independentemente da existência de culpa pelos defeitos relativos à prestação dos serviços.",
+    "tema": "Responsabilidade civil por furto no estacionamento",
+    "texto": "O estacionamento particular pode ter que indenizar o prejuízo causado, porque o fornecedor de serviços responde independentemente de culpa pelos defeitos relativos à prestação dos serviços. O estabelecimento só não será responsabilizado se provar que o defeito inexiste ou a culpa exclusiva do consumidor ou de terceiro.",
     "citacoes": [
      {
       "artigo": "cdc:14",
       "trecho": "O fornecedor de serviços responde, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos relativos à prestação dos serviços"
+     },
+     {
+      "artigo": "cdc:14",
+      "trecho": "O fornecedor de serviços só não será responsabilizado quando provar"
      }
     ]
    },
    {
-    "tema": "Nulidade de aviso de isenção",
-    "texto": "A regra de aviso que exime o estabelecimento de responsabilidade não tem validade jurídica, já que é vedada a estipulação contratual de cláusula que impossibilite, exonere ou atenue a obrigação de indenizar.",
+    "tema": "Validade de aviso ou cláusula de isenção",
+    "texto": "A regra que exime o estabelecimento de responsabilidade não tem validade jurídica, pois é expressamente vedada a estipulação contratual de cláusula que impossibilite, exonere ou atenue a obrigação de indenizar.",
     "citacoes": [
      {
       "artigo": "cdc:25",
       "trecho": "É vedada a estipulação contratual de cláusula que impossibilite, exonere ou atenue a obrigação de indenizar prevista nesta e nas seções anteriores."
      }
     ]
+   },
+   {
+    "tema": "Abusividade de regras limitativas",
+    "texto": "A regra utilizada pela empresa para afastar sua responsabilidade é nula de pleno direito, pois estabelece obrigações iníquas e abusivas que colocam o consumidor em desvantagem exagerada.",
+    "citacoes": [
+     {
+      "artigo": "cdc:51",
+      "trecho": "estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada, ou sejam incompatíveis com a boa-fé ou a eqüidade"
+     }
+    ]
    }
   ],
   "perguntas_ao_cliente": [],
   "sem_resposta": [
-   "O direito de acesso às imagens das câmeras de segurança do estabelecimento."
+   "O direito de acesso imediato às imagens das câmeras de segurança do estabelecimento."
   ],
   "problemas": [],
   "juiz": "gemini-3.6-flash",
   "julgamento": {
    "afirmacoes": [
     {
-     "motivo": "A afirmação está de acordo com o artigo 14, caput, do CDC.",
+     "motivo": "A afirmação reflete fielmente o disposto no caput e no § 3º do artigo 14 do CDC sobre a responsabilidade objetiva e suas excludentes.",
      "sustentada": true
     },
     {
-     "motivo": "A afirmação encontra respaldo no artigo 25 do CDC.",
+     "motivo": "A afirmação está totalmente amparada pelo artigo 25 do CDC, que proíbe cláusulas de exoneração ou atenuação da obrigação de indenizar.",
+     "sustentada": true
+    },
+    {
+     "motivo": "A afirmação é sustentada pelo artigo 51, inciso IV, do CDC, que prevê a nulidade de pleno direito de cláusulas abusivas.",
      "sustentada": true
     }
    ],
-   "motivo": "A resposta atende à dúvida sobre a validade da placa de isenção de responsabilidade do estacionamento.",
+   "motivo": "A resposta esclarece diretamente os direitos do consumidor frente ao furto no estacionamento e invalida a justificativa apresentada pelo estabelecimento.",
    "responde": true
   }
  },
  "casos-novos:18": {
   "versao_da_busca": "8e42d2877778ffde",
-  "versao": "d90826b7e52a3e37",
+  "versao": "ca22c651195a1ec8",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Doutor, aluguei um apartamento de uma pessoa física em março de 2025, por R$ 1.600,00 mensais.\nNo início do contrato, paguei R$ 4.800,00 de caução, equivalente a três meses de aluguel.\nEntreguei o imóvel no dia 30 de novembro de 2026, depois de dois anos de locação. Fiz a limpeza, pintei alguns cômodos e entreguei todas as chaves.\nO proprietário fez uma vistoria e disse que eu precisava pagar R$ 3.500,00 para pintura completa, troca de duas portas e reparos no piso.\nNão concordei porque alguns desses problemas já existiam quando entrei no imóvel.\nEle respondeu que só devolveria a caução depois que eu pagasse os reparos e apresentou três orçamentos feitos por profissionais escolhidos por ele.\nTenho fotos do apartamento do dia em que recebi as chaves e do dia em que entreguei.",
   "questoes": [
@@ -7384,7 +7755,7 @@
  },
  "casos-novos:19": {
   "versao_da_busca": "eb15a62a6252ceb6",
-  "versao": "4c9f2c40ffa3f27e",
+  "versao": "cbfdc879005a75e8",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Comprei uma câmera profissional de uma pessoa que encontrei num grupo de fotografia no Facebook.\nO vendedor anunciou o equipamento por R$ 4.500,00 e disse que estava em perfeito estado.\nFiz o pagamento por Pix no dia 3 de dezembro de 2026 e combinamos de retirar a câmera pessoalmente.\nQuando cheguei em casa, percebi que o sensor apresentava manchas e que algumas funções não estavam funcionando.\nEntrei em contato com o vendedor e ele disse que não devolveria o dinheiro porque a câmera era usada e eu tinha tido a oportunidade de verificar o equipamento pessoalmente.\nEle também disse que não era loja, não era comerciante e que a venda tinha sido feita entre duas pessoas particulares.\nTenho os prints do anúncio, das conversas e o comprovante de pagamento.",
   "questoes": [
@@ -7411,74 +7782,14 @@
    "cdc:34",
    "cdc:12"
   ],
-  "afirmacoes": [
-   {
-    "tema": "Direitos por defeito no produto",
-    "texto": "O comprador pode exigir a substituição do produto ou a restituição imediata da quantia paga de R$ 4.500,00 se o vício não for sanado no prazo máximo de trinta dias, ou de forma imediata caso o problema comprometa a qualidade da câmera.",
-    "citacoes": [
-     {
-      "artigo": "cdc:18",
-      "trecho": "Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha:"
-     },
-     {
-      "artigo": "cdc:18",
-      "trecho": "O consumidor poderá fazer uso imediato das alternativas do § 1º deste artigo sempre que, em razão da extensão do vício, a substituição das partes viciadas puder comprometer a qualidade ou características do produto, diminuir-lhe o valor ou se tratar de produto essencial."
-     }
-    ]
-   },
-   {
-    "tema": "Prazo para reclamar de vício oculto",
-    "texto": "O cliente pode reclamar do vício oculto da câmera em até noventa dias, contados a partir do momento em que o defeito ficou evidenciado.",
-    "citacoes": [
-     {
-      "artigo": "cdc:26",
-      "trecho": "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis."
-     },
-     {
-      "artigo": "cdc:26",
-      "trecho": "Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito."
-     }
-    ]
-   },
-   {
-    "tema": "Vinculação da oferta e publicidade",
-    "texto": "A informação ou publicidade suficientemente precisa veiculada pelo vendedor obriga-o e integra o contrato celebrado, caso seja configurada a relação de fornecimento.",
-    "citacoes": [
-     {
-      "artigo": "cdc:30",
-      "trecho": "Toda informação ou publicidade, suficientemente precisa, veiculada por qualquer forma ou meio de comunicação com relação a produtos e serviços oferecidos ou apresentados, obriga o fornecedor que a fizer veicular ou dela se utilizar e integra o contrato que vier a ser celebrado."
-     }
-    ]
-   }
-  ],
-  "perguntas_ao_cliente": [
-   "O vendedor comercializa equipamentos fotográficos com frequência ou exerce atividade comercial profissional?"
-  ],
+  "afirmacoes": [],
+  "perguntas_ao_cliente": [],
   "sem_resposta": [],
-  "problemas": [],
-  "juiz": "gemini-3.6-flash",
-  "julgamento": {
-   "afirmacoes": [
-    {
-     "motivo": "O artigo 18 do CDC aplica-se a relações de consumo com fornecedores, condição não verificada diretamente em venda entre particulares.",
-     "sustentada": false
-    },
-    {
-     "motivo": "O prazo decadencial do artigo 26 do CDC exige a caracterização de relação de consumo com fornecedor.",
-     "sustentada": false
-    },
-    {
-     "motivo": "A afirmação ressalva corretamente a necessidade de caracterização da relação de fornecimento nos termos do artigo 30 do CDC.",
-     "sustentada": true
-    }
-   ],
-   "motivo": "A resposta analisa os direitos alegados e a aplicabilidade das regras do CDC ao caso concreto.",
-   "responde": true
-  }
+  "problemas": []
  },
  "casos-novos:20": {
   "versao_da_busca": "71cf67888623516f",
-  "versao": "5ae51412828d95ab",
+  "versao": "fa7ad53eeceaf506",
   "modelo": "gemini-3.5-flash-lite",
   "pergunta": "Doutor, trabalhei durante 10 meses numa empresa de entregas, começando em fevereiro de 2026.\nA empresa me contratou como prestador de serviços e pagava R$ 2.500,00 por mês.\nEu tinha horário fixo de segunda a sábado, precisava cumprir metas diárias, utilizava uniforme da empresa e recebia ordens diretamente de um supervisor.\nNunca assinaram minha carteira de trabalho.\nQuando saí da empresa, no dia 10 de dezembro, pedi o pagamento dos valores que considerava pendentes, incluindo férias e décimo terceiro.\nO responsável respondeu que eu era apenas um prestador autônomo e que não tinha direito a esses pagamentos.\nTambém informou que descontaria R$ 800,00 porque alguns equipamentos utilizados durante o trabalho não foram devolvidos.\nTenho mensagens, comprovantes bancários, escalas e registros dos horários em que trabalhei.",
   "questoes": [
