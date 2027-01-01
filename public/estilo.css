@@ -276,7 +276,7 @@ mark { padding-block: 0.08em; background: linear-gradient(var(--amarelo), var(--
 .placar { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem 5rem; align-items: center; }
 .placar h2 { margin-bottom: 1.25rem; }
 .placar p + p { margin-top: 0.875rem; }
-.pontos { display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 0.5rem; }
+.pontos { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 0.5rem; }
 .pontos span { aspect-ratio: 1; border: 2px solid var(--lapis); }
 .pontos .certa { border-color: var(--texto); background: var(--amarelo); }
 figcaption { color: var(--lapis); font-size: 0.9375rem; }

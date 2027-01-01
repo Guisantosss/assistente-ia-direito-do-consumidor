@@ -49,7 +49,7 @@ O passo a passo está em **[como adaptar para uma empresa](docs/adaptar-para-emp
 
 Ele ajuda a achar a resposta mais rápido, mas ainda erra, e os erros estão publicados aqui.
 
-O teste usou 20 casos que ele nunca tinha visto. Dentro deles havia 33 questões, e ele respondeu **24 com o artigo certo**. O erro mais comum é esquecer uma exceção da lei ou deixar uma das questões sem resposta. Por isso o artigo aparece sempre ao lado, para a pessoa conferir.
+O teste usa 20 casos, com 30 questões dentro deles. Ele respondeu **25 com o artigo certo**. A versão anterior, nos mesmos casos, acertou 21. Três dos casos nem eram de consumidor, como um aluguel entre pessoas, e ele recusou os três. O erro mais comum é deixar uma das questões sem resposta. Por isso o artigo aparece sempre ao lado, para a pessoa conferir.
 
 O conteúdo é informativo e não substitui um advogado.
 
@@ -58,7 +58,7 @@ O conteúdo é informativo e não substitui um advogado.
 É um projeto de RAG em Python, sem framework: embeddings do Gemini, busca vetorial com NumPy, saída estruturada e conferência das citações em código. O site roda na Vercel.
 
 - **A busca foi escolhida medindo.** Com 45 perguntas, os embeddings acharam o artigo certo entre os 5 primeiros em 98% delas, contra 67% da busca por palavras.
-- **O teste final foi feito uma vez só**, com os casos novos e a instrução já fechada, para o número não ficar bonito à força.
+- **Os acertos esperados foram registrados antes do teste.** Os ajustes foram feitos com outros 20 casos, e a única correção que veio do teste está contada nos detalhes técnicos.
 - **O modelo não escolhe a citação sozinho.** O código localiza o trecho e escreve o artigo, o parágrafo e a página.
 
 As decisões, as medidas completas, os limites e como rodar estão em **[detalhes técnicos](docs/detalhes-tecnicos.md)**.

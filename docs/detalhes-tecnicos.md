@@ -76,7 +76,7 @@ O modelo é o `gemini-embedding-2`, com 768 dimensões. Cada parágrafo ou incis
 
 ### Casos: uma busca para cada questão
 
-Quem atende um cliente não recebe uma pergunta, recebe uma história com várias questões dentro. Um único vetor para o relato inteiro mistura todas. Por isso o `gemini-3.5-flash-lite` lê o relato e escreve de uma a quatro buscas com o vocabulário da lei. Os resultados se revezam com os do relato original até somar 8 artigos.
+Quem atende um cliente não recebe uma pergunta, recebe uma história com várias questões dentro. Um único vetor para o relato inteiro mistura todas. Por isso o `gemini-3.5-flash-lite` lê o relato e escreve de uma a quatro buscas com o vocabulário da lei. Os resultados se revezam com os do relato original até completar os artigos. Nas medidas desta seção eram 8. Hoje são 12, e o código acrescenta [buscas prontas para sete assuntos](#avaliação-das-respostas).
 
 Comparei dez jeitos de buscar com as 59 perguntas que têm resposta. Estes são os principais:
 
@@ -102,29 +102,30 @@ As diferenças no topo da tabela são pequenas demais para provar alguma coisa. 
 ```console
 $ python -m consumidor.responder "Escorreguei em um líquido derramado no corredor do supermercado e machuquei o braço..."
 
-1. Responsabilidade civil por acidente
-   O cliente pode exigir a reparação dos danos causados pela queda, pois o fornecedor responde
-   independentemente de culpa por defeitos relativos à segurança. O estabelecimento só não será
-   responsabilizado se provar que o defeito não existe ou que houve culpa exclusiva do consumidor
-   ou de terceiro.
+1. Responsabilidade por acidente no supermercado
+   O supermercado deve reparar os danos causados pela queda no piso molhado, pois o fornecedor de
+   serviços responde independentemente de culpa pelos defeitos relativos à segurança da prestação
+   dos serviços.
    > Lei 8.078/1990, art. 14, caput (p. 5): “O fornecedor de serviços responde, independentemente
      da existência de culpa, pela reparação dos danos causados aos consumidores [...]”
-   > Lei 8.078/1990, art. 14, § 3º (p. 5): “O fornecedor de serviços só não será responsabilizado
-     quando provar: [...]”
-[...]
-Perguntar ao cliente
-- Existe atestado ou laudo médico que comprove o afastamento do trabalho por cinco dias?
 
-Sem resposta nestes documentos
-- A lei não define os valores específicos de indenização por danos materiais e morais aplicáveis
-  ao caso.
+2. Direito à reparação de danos
+   O consumidor tem direito à efetiva reparação dos prejuízos patrimoniais sofridos em decorrência
+   do acidente no estabelecimento.
+   > Lei 8.078/1990, art. 6º, VI (p. 3): “a efetiva prevenção e reparação de danos patrimoniais e
+     morais, individuais, coletivos e difusos”
+
+3. Prazo para pleitear indenização
+   A pretensão à reparação pelos danos causados pelo acidente prescreve em cinco anos [...]
+   > Lei 8.078/1990, art. 27, caput (p. 8): “Prescreve em cinco anos a pretensão à reparação pelos
+     danos causados por fato do produto ou do serviço [...]”
 ```
 
 Este é o caso 8, com cortes marcados por `[...]`. A resposta inteira está em `avaliacao/respostas.json`.
 
-1. A busca por questões escolhe 8 artigos.
+1. A busca por questões escolhe 12 artigos.
 2. O `gemini-3.5-flash-lite` responde só com eles e copia, para cada afirmação, o trecho da lei que a sustenta. Ele também lista o que falta perguntar ao cliente e o que os documentos não resolvem.
-3. **O código confere** se o artigo estava entre os enviados e se o trecho está mesmo nele, palavra por palavra. Se não estiver, o modelo recebe o erro e tenta mais uma vez. Se errar de novo, o assistente recusa.
+3. **O código confere** se o artigo estava entre os enviados e se o trecho está mesmo nele, palavra por palavra. Se não estiver, o modelo recebe o erro e tenta mais uma vez. Se errar de novo, só saem as afirmações conferidas. Se nenhuma passar, o assistente recusa.
 4. **O código localiza** o trecho e escreve o dispositivo e a página. O modelo não escolhe o número do parágrafo, então não tem como errar esse número.
 
 Resposta que cita súmula ou tribunal também é recusada, porque nenhum dos dois está nos documentos.
@@ -133,23 +134,43 @@ A conferência garante que o trecho existe na lei. Ela não garante que a explic
 
 ### Avaliação das respostas
 
-| Medida | 75 perguntas já vistas | 20 casos novos | Meta |
+| Medida | 75 perguntas | 20 casos de ajuste | 20 casos de teste | Meta |
+| --- | --- | --- | --- | --- |
+| Cita um dos artigos esperados | 58 de 59 (98%) | 30 de 33 questões (91%) | **25 de 30 questões (83%)** | 85% |
+| Recusa o que os documentos não respondem | 15 de 16 (94%) | não se aplica | **3 de 3 casos** | 90% |
+| Fiel à lei, segundo outro modelo | 59 de 59 (100%) | 17 de 20 (85%) | **16 de 17 (94%)** | 90% |
+
+**O número que vale é o dos casos de teste.** As perguntas e os casos de ajuste serviram para corrigir a instrução, então um número alto neles só mostra que nada quebrou.
+
+#### O que mudou em relação à versão anterior
+
+A primeira versão acertou 24 de 33 questões nos casos que hoje são de ajuste. Os erros dela levaram a três mudanças:
+
+- **Uma lista fixa de assuntos.** O modelo marca quais destes aparecem no relato: defeito, diferença do prometido, multa ou regra contra o cliente, cobrança indevida, o que não foi pedido, nome negativado e prejuízo. Para cada um marcado, o código acrescenta uma questão e uma busca prontas. Antes o modelo esquecia assuntos.
+- **As questões vão junto com o caso.** A etapa de resposta recebe a lista e precisa passar por cada uma. Ela também recebe 12 artigos, e não 8.
+- **Uma citação errada não derruba a resposta inteira.** Se o modelo erra duas vezes, saem só as afirmações conferidas, e o assunto das outras aparece como sem resposta.
+
+Nos mesmos 20 casos de teste:
+
+| Versão | Questões com o artigo esperado | Fiéis à lei | Recusou os 3 casos fora do CDC |
 | --- | --- | --- | --- |
-| Cita um dos artigos esperados | 59 de 59 (100%) | 24 de 33 questões (73%) | 85% |
-| Recusa quando os documentos não respondem | 16 de 16 (100%) | não se aplica | 90% |
-| Fiel à lei, segundo outro modelo | 55 de 59 (93%) | 16 de 19 (84%) | 90% |
+| Anterior | 21 de 30 (70%) | 13 de 16 (81%) | sim |
+| Nova, primeira rodada | 24 de 30 (80%) | não medida | sim |
+| Nova, sem inventar condições | 23 de 30 (77%) | 15 de 18 (83%) | só 2 |
+| **Nova, final** | **25 de 30 (83%)** | **16 de 17 (94%)** | **sim** |
 
-**O número que vale é o dos casos.** As 75 perguntas ajudaram a corrigir a instrução, então 100% nelas não prova nada além de que nada quebrou. Os 20 casos foram respondidos uma única vez, depois de a instrução estar fechada, e nada foi ajustado com base neles. Eles ficaram abaixo da meta nas duas medidas.
+#### O que este teste não prova
 
-As 9 questões perdidas:
+- **Só a primeira rodada foi às cegas.** Os artigos esperados foram registrados antes dela. Depois, o juiz mostrou nos casos de ajuste que a instrução fazia o modelo inventar condições, e isso foi corrigido. A rodada seguinte tratou uma venda entre particulares como relação de consumo, e a instrução ganhou uma regra para recusar. Essa regra nasceu de um erro visto no próprio teste, então o "3 de 3" não é mais uma medida independente.
+- **A diferença é pequena.** São quatro questões a mais em 30, e o modelo varia um pouco de uma rodada para outra. O resultado aponta uma melhora, mas não garante o tamanho dela.
 
-- **3 na busca.** O prazo para reclamar (caso 1), o serviço que o consumidor não pediu (caso 5) e a correção do cadastro de inadimplentes (caso 16) não chegaram ao modelo.
-- **5 na resposta.** O artigo chegou, mas a questão ficou sem tratamento ou foi respondida por outro artigo (casos 2, 3, 7, 9 e 14). A multa de fidelidade foi perdida duas vezes.
-- **1 recusa errada.** O cinema que proíbe comida de fora (caso 15) tinha o art. 39 na mão, e o modelo recusou.
+#### O que ainda erra nos casos de teste
 
-Citar o artigo esperado também não é acertar tudo. No caso 6, do carro usado, a resposta conta o prazo de 90 dias a partir da entrega e não avisa que, em defeito oculto, ele começa quando o defeito aparece (art. 26, § 3º). O juiz deixou esse erro passar.
+- **4 questões na busca.** O artigo esperado não chegou ao modelo: o direito de saber como o reajuste foi calculado (caso 7), a formatação do computador sem autorização e o aviso "não nos responsabilizamos pelos dados" (caso 12), e o atendimento ao cancelamento feito pelo aplicativo (caso 15).
+- **1 questão na resposta.** No curso on-line (caso 10), o art. 49 chegou, mas o prazo para desistir ficou sem tratamento. Nesse caso, três afirmações também caíram na conferência das citações.
+- **1 resposta infiel.** No caso da bagagem (caso 4), a resposta promete o reembolso de despesas que o artigo citado não menciona.
 
-**As infidelidades são quase todas exceções esquecidas.** No caso 3, por exemplo, a resposta promete a devolução em dobro sem dizer que ela não vale para engano justificável.
+Nas perguntas, ele respondeu sobre atraso de voo, que é regra da Anac, e recusou a troca de produto sem defeito, que deveria explicar.
 
 **Raciocinar antes de responder** (`thinkingLevel` em `medium`) foi o que deu estabilidade. Sem isso, o mesmo modelo recusava ou respondia a mesma pergunta conforme a vez.
 
@@ -159,7 +180,7 @@ Citar o artigo esperado também não é acertar tudo. No caso 6, do carro usado,
 - A base não tem jurisprudência, Código Civil nem leis especiais. Quatro dos casos dependem delas em parte, e isso está anotado no campo `falta`.
 - Quem julga a fidelidade é o `gemini-3.6-flash`, outro modelo da mesma família, que também erra.
 
-As respostas estão em `avaliacao/respostas.json`, e `python -m consumidor.avaliar_respostas` mostra as medidas sem gastar cota. Com `--gerar`, ele refaz o que mudou. Com `--julgar`, pede ao `gemini-3.6-flash` os julgamentos que faltam.
+As respostas estão em `avaliacao/respostas.json`, e `python -m consumidor.avaliar_respostas` mostra as medidas sem gastar cota. Com `--gerar`, ele refaz o que mudou. Com `--julgar`, pede ao `gemini-3.6-flash` os julgamentos que faltam. A cota gratuita é a mesma do site, então `--gerar` para em 350 pedidos por dia, contando as tentativas que falham.
 
 ## Página web
 
@@ -202,6 +223,7 @@ Se a base ou as perguntas mudarem, `python -m consumidor.vetorizar` refaz os vet
 - [x] Gerar respostas com citação conferida
 - [x] Separar o caso em questões e citar o dispositivo exato
 - [x] Medir a fidelidade
-- [ ] Recuperar as questões que os casos mostraram, e medir com casos novos
+- [x] Recuperar as questões que os casos mostraram, e medir com casos novos
+- [ ] Medir de novo com casos que nenhuma versão viu
 - [x] Página web
 - [x] Publicar

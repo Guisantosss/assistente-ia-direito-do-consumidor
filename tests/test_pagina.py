@@ -168,7 +168,7 @@ def test_exemplos_sao_as_respostas_gravadas():
 
 
 def test_numeros_da_pagina_sao_os_da_avaliacao():
-    casos = [p for p in perguntas_de_todos() if "questoes" in p]
+    casos = [p for p in perguntas_de_todos() if p["conjunto"] == "Casos novos"]
     medidas = calcular(casos, ler_respostas())
     html = Path("public/index.html").read_text("utf-8")
     numeros = [int(n) for n in re.findall(r"\d+", html.split("<h2>Quanto acerta</h2>")[1].split("</p>")[0])]

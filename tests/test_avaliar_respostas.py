@@ -67,13 +67,17 @@ def test_respostas_gravadas_cobrem_as_perguntas_e_citam_a_lei():
         assert conferir(r, registros) == [], chave
     # Resultados publicados em docs/detalhes-tecnicos.md. Se mudarem, atualize os dois lugares.
     vistas = calcular([p for p in perguntas if "questoes" not in p], respostas)
-    assert vistas["Artigo certo"] == (59, 59)
-    assert vistas["Recusa certa"] == (16, 16)
-    assert vistas["Fidelidade"] == (55, 59)
-    casos = calcular([p for p in perguntas if "questoes" in p], respostas)
-    assert casos["Questões na busca"] == (30, 33)
-    assert casos["Questões cobertas"] == (24, 33)
-    assert casos["Fidelidade"] == (16, 19)
+    assert vistas["Artigo certo"] == (58, 59)
+    assert vistas["Recusa certa"] == (15, 16)
+    assert vistas["Fidelidade"] == (59, 59)
+    ajuste = calcular([p for p in perguntas if p["conjunto"] == "Casos"], respostas)
+    assert ajuste["Questões cobertas"] == (30, 33)
+    assert ajuste["Fidelidade"] == (17, 20)
+    teste = calcular([p for p in perguntas if p["conjunto"] == "Casos novos"], respostas)
+    assert teste["Questões na busca"] == (26, 30)
+    assert teste["Questões cobertas"] == (25, 30)
+    assert teste["Fora do CDC"] == (3, 3)
+    assert teste["Fidelidade"] == (16, 17)
 
 
 def test_avaliacao_para_antes_de_gastar_a_cota_do_site(tmp_path):
