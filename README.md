@@ -8,15 +8,21 @@ Projeto criado por **[Guilherme Santos](https://github.com/Guisantosss)**.
 
 [![Página inicial: a pergunta "Teve problema com uma compra?", seis tipos de problema para escolher e um quadro para contar o que aconteceu.](docs/tela.png)](https://consumidor-com-fonte.vercel.app)
 
-## O problema
+## As dores que ele resolve
 
-Quase toda empresa tem um documento que ninguém tem tempo de ler: a política de troca, o regimento, o manual, o contrato. A resposta está lá, mas achar demora. Aí cada pessoa responde de um jeito, ou pergunta sempre para o mesmo colega.
+Quase toda empresa tem um documento que ninguém tem tempo de ler: a política de troca, o regimento, o manual, o contrato. A resposta está lá, mas quem precisa dela não acha.
 
-Uma IA comum responde rápido, mas pode inventar. E, sem ver de onde veio a resposta, não dá para saber quando isso aconteceu.
+| A dor | O que muda com o assistente |
+| --- | --- |
+| Achar a regra certa demora, e o texto é difícil | A pessoa pergunta do jeito dela e recebe a resposta em português simples, em até 1 minuto |
+| Cada um responde de um jeito | Todos consultam o mesmo documento |
+| As mesmas dúvidas param sempre no mesmo colega | Esse colega só precisa entrar nos casos difíceis |
+| A IA comum pode inventar, e não dá para perceber | O trecho do documento aparece marcado ao lado, para conferir |
+| Mesmo sem saber, a IA comum costuma responder | Ele avisa quando não acha a resposta nos documentos |
 
-## A ideia
+## Como funciona
 
-Um assistente que só responde com base nos documentos que recebeu, e sempre mostra de onde tirou.
+Ele só responde com base nos documentos que recebeu, e sempre mostra de onde tirou.
 
 1. **A pessoa conta o que aconteceu**, do jeito dela, sem precisar saber o termo certo.
 2. **Ele procura nos documentos** e responde em português simples.
@@ -29,12 +35,13 @@ O exemplo daqui é o direito do consumidor, porque a lei é pública e quase tod
 
 ## Onde mais resolve
 
-O consumidor foi o primeiro caso. O problema se repete em todo lugar onde a regra está escrita, mas quem precisa dela não acha. Trocando a lei pelos documentos do lugar, a mesma ideia serve para outras dores:
+O consumidor foi o primeiro caso. A mesma dor aparece em todo lugar que tem regra escrita. Trocando a lei pelos documentos do lugar, a ideia serve para:
 
 | Onde | A dor | O que daria para perguntar |
 | --- | --- | --- |
 | **Condomínio** | Ninguém acha a regra no regimento, e tudo vai parar no síndico | "Posso fazer obra no sábado?" |
 | **Empresa grande** | Muita gente trabalha lá e não conhece as diretrizes | "Preciso de aprovação para esta compra?" |
+| **Funcionário novo** | Não sabe como as coisas são feitas ali, e a internet também não | "Qual é o passo a passo para pedir reembolso?" |
 | **Loja** | Cada vendedor explica a troca de um jeito | "O cliente abriu a caixa. Ainda posso trocar?" |
 | **RH** | As mesmas dúvidas chegam toda semana | "Quantos dias de licença eu tenho?" |
 | **Assistência técnica** | O técnico interrompe o serviço para abrir o manual | "O que significa o erro E4?" |
